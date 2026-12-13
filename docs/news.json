@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T15:35+00:00",
+ "maj": "2026-12-13T15:51+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -39,9 +39,8 @@
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 45
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -1896,5 +1895,10 @@
    "date": "2026-06-18T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   }
- ]
+ ],
+ "arrets": [],
+ "etat_arrets": {
+  "ok": false,
+  "erreur": "Clé JUDILIBRE_API_KEY absente : voir le README pour l'obtenir."
+ }
 }
