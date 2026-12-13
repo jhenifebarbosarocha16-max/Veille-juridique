@@ -71,6 +71,35 @@
   .actions button:hover,.actions button.on{opacity:1;filter:none}
   .vide{text-align:center;padding:60px 20px;color:var(--doux)}
   .plus{display:block;margin:18px auto;padding:12px 26px;border-radius:12px;border:0;background:linear-gradient(90deg,var(--ded),var(--ds));color:#fff;font-weight:700;cursor:pointer}
+
+  .onglets{display:flex;gap:8px;margin:22px 0 0}
+  .onglet{flex:1;border:0;border-radius:14px;padding:14px;font-size:1rem;font-weight:700;cursor:pointer;background:var(--carte);color:var(--doux);box-shadow:var(--ombre)}
+  .onglet.on{background:linear-gradient(90deg,var(--ded),#7A1FD1,var(--ds));color:#fff}
+  .seulArrets{display:none} body.vueArrets .seulArrets{display:inline-block}
+  .arret{padding:18px 20px 16px 24px}
+  .chip{font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:6px;background:var(--ligne);color:var(--texte)}
+  .chip.cass{background:#FFC400;color:#14161F} .chip.rejet{background:#14161F;color:#fff} body.sombre .chip.rejet{background:#ECEEF5;color:#14161F}
+  .chip.pub{background:#7A1FD1;color:#fff}
+  .titrage{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:var(--doux);margin:10px 0 6px;line-height:1.4}
+  .apport{font-size:1.08rem;font-weight:700;margin:4px 0 10px;line-height:1.35}
+  .bloc{border-radius:12px;padding:12px 14px;margin:8px 0;font-size:.93rem;line-height:1.5}
+  .art.ded .bloc{background:var(--ded-clair)} .art.ds .bloc{background:var(--ds-clair)}
+  .bloc b.t{display:block;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .art.ded .bloc b.t{color:var(--ded)} .art.ds .bloc b.t{color:var(--ds)}
+  body.sombre .art.ded .bloc b.t{color:#FF6B85} body.sombre .art.ds .bloc b.t{color:#6B9BFF}
+  .grille3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+  .portee{display:flex;align-items:center;gap:10px;margin:10px 0 4px;font-size:.88rem}
+  .etoiles{font-size:1.1rem;letter-spacing:2px;color:#FFB300}
+  .etoiles .off{color:var(--ligne)}
+  .portee .lib{font-weight:800}
+  .portee .exp{color:var(--doux);font-size:.82rem}
+  details.plie{margin-top:8px;font-size:.9rem}
+  details.plie summary{cursor:pointer;font-weight:600;padding:6px 0}
+  details.plie div{white-space:pre-wrap;color:var(--doux);line-height:1.5;padding:6px 0 4px 10px;border-left:3px solid var(--ligne)}
+  .lienCass{display:inline-block;margin-top:10px;font-weight:700;text-decoration:none;font-size:.9rem}
+  .art.ded .lienCass{color:var(--ded)} .art.ds .lienCass{color:var(--ds)}
+  .alerte{background:#FFF4CC;color:#5C4600;border-radius:12px;padding:14px 16px;margin:10px 0;font-size:.92rem}
+  body.sombre .alerte{background:#3A3000;color:#FFE38A}
   .plus[hidden]{display:none}
   footer{color:var(--doux);font-size:.8rem;text-align:center;padding:30px 10px}
   details.flux{margin-top:8px} details.flux li.ko{color:var(--ded)}
@@ -91,29 +120,37 @@
 </header>
 
 <main class="wrap" style="padding:0 16px">
-  <div class="stats">
-    <div class="stat tout actif" data-cat="tout"><div class="n" id="nTout">0</div><div class="l">Tous les articles</div></div>
+  <div class="onglets">
+    <button class="onglet on" data-vue="arrets">⚖️ Arrêts de la Cour de cassation</button>
+    <button class="onglet" data-vue="actus">📰 Actualités</button>
+  </div>
+  <div class="stats" style="margin-top:14px">
+    <div class="stat tout actif" data-cat="tout"><div class="n" id="nTout">0</div><div class="l" id="lTout">Tous</div></div>
     <div class="stat ded" data-cat="DED"><div class="n" id="nDED">0</div><div class="l">🔴 Entreprises en difficulté</div></div>
     <div class="stat ds" data-cat="DS"><div class="n" id="nDS">0</div><div class="l">🔵 Droit des sociétés</div></div>
     <div class="stat neuf" data-cat="neuf"><div class="n" id="nNeuf">0</div><div class="l">✨ Nouveaux depuis ma visite</div></div>
   </div>
 
   <div class="outils">
-    <input type="search" id="q" placeholder="🔎 Rechercher (ex. : sauvegarde accélérée, SAS, abus de majorité…)">
+    <input type="search" id="q" placeholder="🔎 Rechercher (ex. : sauvegarde accélérée, SAS, n° de pourvoi…)">
     <select id="periode">
       <option value="0">Toute la période</option>
       <option value="1">Dernières 24 h</option>
       <option value="7">7 derniers jours</option>
-      <option value="30" selected>30 derniers jours</option>
-      <option value="90">3 mois</option>
+      <option value="30">30 derniers jours</option>
+      <option value="90" selected>3 derniers mois</option>
+      <option value="365">12 derniers mois</option>
     </select>
     <select id="source"><option value="">Toutes les sources</option></select>
+    <select id="porteeMin" class="seulArrets"><option value="0">Toute portée</option><option value="2">★★ Notable et +</option><option value="3">★★★ Forte et +</option><option value="4">★★★★ Majeure</option></select>
+    <select id="solution" class="seulArrets"><option value="">Toutes solutions</option><option value="cassation">Cassation</option><option value="rejet">Rejet</option></select>
     <select id="tri"><option value="recent">Plus récents</option><option value="ancien">Plus anciens</option><option value="source">Par source</option></select>
     <button class="pilule" id="btnFav">⭐ Favoris</button>
     <button class="pilule" id="btnNonLu">👁 Non lus</button>
   </div>
 
   <div class="barre" title="Répartition DED / DS"><div id="barDED" style="background:var(--ded)"></div><div id="barDS" style="background:var(--ds)"></div></div>
+  <div id="alerte"></div>
   <div class="resultat" id="resultat"></div>
   <div class="liste" id="liste"></div>
   <button class="plus" id="plus" hidden>Afficher plus</button>
@@ -130,15 +167,19 @@ const LS = k => "veilleJur_" + k;
 const charge = (k, d) => { try { return JSON.parse(localStorage.getItem(LS(k))) ?? d; } catch { return d; } };
 const sauve = (k, v) => localStorage.setItem(LS(k), JSON.stringify(v));
 
-let donnees = INTEGRE || { maj: null, articles: [], flux: [] };
+let donnees = INTEGRE || { maj: null, articles: [], arrets: [], flux: [] };
 let favoris = new Set(charge("fav", [])), lus = new Set(charge("lus", []));
 const derniereVisite = charge("visite", null);
 sauve("visite", new Date().toISOString());
-const etat = { cat: "tout", fav: false, nonLu: false, limite: 40 };
+const etat = { vue: charge("vue", "arrets"), cat: "tout", fav: false, nonLu: false, limite: 30 };
 const $ = id => document.getElementById(id);
 const echap = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const sansAcc = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-const estNeuf = a => derniereVisite && a.ajoute > derniereVisite;
+const sansAcc = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const liste = () => (etat.vue === "arrets" ? donnees.arrets : donnees.articles) || [];
+// un arrêt est « nouveau » s'il est arrivé après la dernière visite (on mémorise les id déjà vus)
+const vusArrets = new Set(charge("arretsVus", []));
+const estNeuf = a => etat.vue === "arrets" ? (derniereVisite && !vusArrets.has(a.id)) : (derniereVisite && a.ajoute > derniereVisite);
+const LIB_PUB = { b: "Bulletin", r: "Rapport", l: "Lettre", c: "Communiqué", n: "Inédit" };
 
 function quand(iso) {
   const d = new Date(iso), s = (Date.now() - d) / 1000;
@@ -147,22 +188,77 @@ function quand(iso) {
   if (s < 7 * 86400) return `il y a ${Math.round(s / 86400)} j`;
   return d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
 }
+const dateLongue = iso => new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+
+function texteRecherche(a) {
+  return etat.vue === "arrets"
+    ? `${a.titrage} ${a.sommaire} ${a.reponse} ${a.numero} ${a.solution} ${a.ia ? Object.values(a.ia).join(" ") : ""}`
+    : `${a.titre} ${a.resume} ${a.source} ${(a.tags || []).join(" ")}`;
+}
 
 function filtrer() {
   const q = sansAcc($("q").value.trim()), jours = +$("periode").value, src = $("source").value;
   const min = jours ? Date.now() - jours * 86400e3 : 0;
-  let r = donnees.articles.filter(a =>
+  const pMin = +$("porteeMin").value, sol = $("solution").value;
+  let r = liste().filter(a =>
     (etat.cat === "tout" || (etat.cat === "neuf" ? estNeuf(a) : a.cat === etat.cat)) &&
     (!etat.fav || favoris.has(a.id)) && (!etat.nonLu || !lus.has(a.id)) &&
-    (!src || a.source === src) && (!min || new Date(a.date) >= min) &&
-    (!q || sansAcc(`${a.titre} ${a.resume} ${a.source} ${(a.tags || []).join(" ")}`).includes(q)));
+    (!min || new Date(a.date) >= min) && (!q || sansAcc(texteRecherche(a)).includes(q)) &&
+    (etat.vue === "arrets"
+      ? (!pMin || a.portee.etoiles >= pMin) && (!sol || sansAcc(a.solution).includes(sol))
+      : (!src || a.source === src)));
   const t = $("tri").value;
-  r.sort((a, b) => t === "ancien" ? a.date.localeCompare(b.date) : t === "source" ? a.source.localeCompare(b.source) || b.date.localeCompare(a.date) : b.date.localeCompare(a.date));
+  r.sort((a, b) => t === "ancien" ? a.date.localeCompare(b.date)
+    : t === "source" ? (etat.vue === "arrets" ? b.portee.etoiles - a.portee.etoiles : a.source.localeCompare(b.source)) || b.date.localeCompare(a.date)
+    : b.date.localeCompare(a.date));
   return r;
 }
 
+const actions = a => `<div class="actions">
+  <button data-act="fav" class="${favoris.has(a.id) ? "on" : ""}" title="Favori">⭐</button>
+  <button data-act="lu" class="${lus.has(a.id) ? "on" : ""}" title="Marquer lu / non lu">✅</button></div>`;
+
+function carteArret(a) {
+  const c = a.cat.toLowerCase(), sol = sansAcc(a.solution);
+  const etoiles = "★".repeat(a.portee.etoiles) + `<span class="off">${"★".repeat(4 - a.portee.etoiles)}</span>`;
+  const ia = a.ia;
+  return `<article class="art arret ${c} ${lus.has(a.id) ? "lu" : ""}" data-id="${a.id}">${actions(a)}
+    <div class="ligne1"><span class="badge ${c}">${a.cat}</span>${estNeuf(a) ? '<span class="nouveau">NOUVEAU</span>' : ""}
+      <span>🏛️ Cass. ${echap(a.chambre.replace(/^Chambre /i, "").replace(/ financière et économique/i, "") || "")}</span>
+      <span>📅 ${dateLongue(a.date)}</span><span>n° ${echap(a.numero)}</span>
+      ${a.solution ? `<span class="chip ${sol.includes("cassation") ? "cass" : sol.includes("rejet") ? "rejet" : ""}">${echap(a.solution.toUpperCase())}</span>` : ""}
+      ${a.publication.filter(p => p !== "n").map(p => `<span class="chip pub">${LIB_PUB[p] || p}</span>`).join("")}</div>
+    ${a.titrage ? `<div class="titrage">${echap(a.titrage)}</div>` : ""}
+    ${ia ? `<div class="apport">💡 ${echap(ia.en_une_phrase)}</div>` : ""}
+    <div class="portee"><span class="etoiles">${etoiles}</span><span class="lib">Portée ${a.portee.libelle.toLowerCase()}</span><span class="exp">${echap(a.portee.explication)}</span></div>
+    ${ia ? `<div class="grille3">
+        <div class="bloc"><b class="t">❓ Question posée</b>${echap(ia.probleme)}</div>
+        <div class="bloc"><b class="t">⚖️ Réponse de la Cour</b>${echap(ia.reponse)}</div>
+        <div class="bloc"><b class="t">🎯 Portée</b>${echap(ia.portee)}</div></div>` : ""}
+    ${a.sommaire ? `<div class="bloc"><b class="t">📌 Sommaire officiel de la Cour</b>${echap(a.sommaire)}</div>` : ""}
+    ${a.reponse ? `<details class="plie" ${!ia && !a.sommaire ? "open" : ""}><summary>⚖️ « Réponse de la Cour » — texte de la motivation</summary><div>${echap(a.reponse)}</div></details>` : ""}
+    ${a.dispositif ? `<details class="plie"><summary>📜 Dispositif</summary><div>${echap(a.dispositif)}</div></details>` : ""}
+    <a class="lienCass" href="${echap(a.lien)}" target="_blank" rel="noopener" data-act="ouvrir">Lire l'arrêt complet sur courdecassation.fr →</a>
+  </article>`;
+}
+
+function carteArticle(a) {
+  const c = a.cat.toLowerCase();
+  return `<article class="art ${c} ${lus.has(a.id) ? "lu" : ""}" data-id="${a.id}">${actions(a)}
+    <div class="ligne1"><span class="badge ${c}">${a.cat}</span>${estNeuf(a) ? '<span class="nouveau">NOUVEAU</span>' : ""}
+      <span>📰 ${echap(a.source)}</span><span>🕒 ${quand(a.date)}</span></div>
+    <h3><a href="${echap(a.lien)}" target="_blank" rel="noopener" data-act="ouvrir">${echap(a.titre)}</a></h3>
+    ${a.resume ? `<p>${echap(a.resume)}</p>` : ""}
+    <div class="tags">${(a.tags || []).map(t => `<button class="tag" data-tag="${echap(t)}">#${echap(t)}</button>`).join("")}</div>
+  </article>`;
+}
+
 function afficher() {
-  const A = donnees.articles, nDED = A.filter(a => a.cat === "DED").length, nDS = A.length - nDED;
+  document.body.classList.toggle("vueArrets", etat.vue === "arrets");
+  document.querySelectorAll(".onglet").forEach(o => o.classList.toggle("on", o.dataset.vue === etat.vue));
+  $("source").style.display = etat.vue === "arrets" ? "none" : "";
+  $("lTout").textContent = etat.vue === "arrets" ? "Tous les arrêts" : "Tous les articles";
+  const A = liste(), nDED = A.filter(a => a.cat === "DED").length, nDS = A.length - nDED;
   $("nTout").textContent = A.length; $("nDED").textContent = nDED; $("nDS").textContent = nDS;
   $("nNeuf").textContent = A.filter(estNeuf).length;
   $("barDED").style.width = (A.length ? nDED / A.length * 100 : 50) + "%";
@@ -170,42 +266,39 @@ function afficher() {
   document.querySelectorAll(".stat").forEach(s => s.classList.toggle("actif", s.dataset.cat === etat.cat));
   $("maj").textContent = donnees.maj ? "Mise à jour " + quand(donnees.maj) + " · " + new Date(donnees.maj).toLocaleString("fr-FR") : "En attente de la première collecte";
 
-  const r = filtrer();
-  $("resultat").textContent = `${r.length} article${r.length > 1 ? "s" : ""} affiché${r.length > 1 ? "s" : ""}`;
-  $("liste").innerHTML = r.length ? r.slice(0, etat.limite).map(a => {
-    const c = a.cat.toLowerCase();
-    return `<article class="art ${c} ${lus.has(a.id) ? "lu" : ""}" data-id="${a.id}">
-      <div class="actions">
-        <button data-act="fav" class="${favoris.has(a.id) ? "on" : ""}" title="Favori">⭐</button>
-        <button data-act="lu" class="${lus.has(a.id) ? "on" : ""}" title="Marquer lu / non lu">✅</button>
-      </div>
-      <div class="ligne1"><span class="badge ${c}">${a.cat}</span>${estNeuf(a) ? '<span class="nouveau">NOUVEAU</span>' : ""}
-        <span>📰 ${echap(a.source)}</span><span>🕒 ${quand(a.date)}</span></div>
-      <h3><a href="${echap(a.lien)}" target="_blank" rel="noopener" data-act="ouvrir">${echap(a.titre)}</a></h3>
-      ${a.resume ? `<p>${echap(a.resume)}</p>` : ""}
-      <div class="tags">${(a.tags || []).map(t => `<button class="tag" data-tag="${echap(t)}">#${echap(t)}</button>`).join("")}</div>
-    </article>`;
-  }).join("") : `<div class="vide">🤷 Aucun article ne correspond à ces filtres.</div>`;
+  const ea = donnees.etat_arrets;
+  $("alerte").innerHTML = etat.vue !== "arrets" ? "" :
+    (ea && !ea.ok ? `<div class="alerte">⚠️ Arrêts non mis à jour : ${echap(ea.erreur)}</div>` : "") +
+    (ea && ea.ok && !ea.ia ? `<div class="alerte">💡 Analyse « question / réponse / portée » par IA désactivée : ajoutez le secret ANTHROPIC_API_KEY (voir README). Le sommaire officiel, la motivation et l'indice de portée restent affichés.</div>` : "");
+
+  const r = filtrer(), mot = etat.vue === "arrets" ? "arrêt" : "article";
+  $("resultat").textContent = `${r.length} ${mot}${r.length > 1 ? "s" : ""} affiché${r.length > 1 ? "s" : ""}`;
+  $("liste").innerHTML = r.length ? r.slice(0, etat.limite).map(etat.vue === "arrets" ? carteArret : carteArticle).join("")
+    : `<div class="vide">🤷 Aucun ${mot} ne correspond à ces filtres.</div>`;
   $("plus").hidden = r.length <= etat.limite;
 }
 
 function remplirSources() {
   const sel = $("source"), cur = sel.value;
-  const srcs = [...new Set(donnees.articles.map(a => a.source))].sort((a, b) => a.localeCompare(b));
+  const srcs = [...new Set((donnees.articles || []).map(a => a.source))].sort((a, b) => a.localeCompare(b));
   sel.innerHTML = `<option value="">Toutes les sources (${srcs.length})</option>` + srcs.map(s => `<option>${echap(s)}</option>`).join("");
   sel.value = srcs.includes(cur) ? cur : "";
-  $("etatFlux").innerHTML = (donnees.flux || []).map(f => `<li class="${f.ok ? "" : "ko"}">${f.ok ? "✅" : "❌"} ${echap(f.nom)} ${f.ok ? `— ${f.lus} lus, ${f.nouveaux} nouveaux` : "— " + echap(f.erreur)}</li>`).join("");
+  const ea = donnees.etat_arrets;
+  $("etatFlux").innerHTML = (ea ? `<li class="${ea.ok ? "" : "ko"}">${ea.ok ? "✅" : "❌"} Judilibre (Cour de cassation) ${ea.ok ? `— ${ea.lus} arrêts publiés lus, ${ea.nouveaux} nouveaux, ${ea.analyses} analysés par IA` : "— " + echap(ea.erreur)}</li>` : "")
+    + (donnees.flux || []).map(f => `<li class="${f.ok ? "" : "ko"}">${f.ok ? "✅" : "❌"} ${echap(f.nom)} ${f.ok ? `— ${f.lus} lus, ${f.nouveaux} nouveaux` : "— " + echap(f.erreur)}</li>`).join("");
 }
 
 // ---- interactions
-document.querySelectorAll(".stat").forEach(s => s.onclick = () => { etat.cat = s.dataset.cat; etat.limite = 40; afficher(); });
-["q", "periode", "source", "tri"].forEach(id => $(id).addEventListener("input", () => { etat.limite = 40; afficher(); }));
+document.querySelectorAll(".onglet").forEach(o => o.onclick = () => { etat.vue = o.dataset.vue; sauve("vue", etat.vue); etat.cat = "tout"; etat.limite = 30; afficher(); });
+document.querySelectorAll(".stat").forEach(s => s.onclick = () => { etat.cat = s.dataset.cat; etat.limite = 30; afficher(); });
+["q", "periode", "source", "tri", "porteeMin", "solution"].forEach(id => $(id).addEventListener("input", () => { etat.limite = 30; afficher(); }));
 $("btnFav").onclick = e => { etat.fav = !etat.fav; e.currentTarget.classList.toggle("on", etat.fav); afficher(); };
 $("btnNonLu").onclick = e => { etat.nonLu = !etat.nonLu; e.currentTarget.classList.toggle("on", etat.nonLu); afficher(); };
-$("plus").onclick = () => { etat.limite += 40; afficher(); };
+$("plus").onclick = () => { etat.limite += 30; afficher(); };
 $("btnToutLu").onclick = () => { filtrer().forEach(a => lus.add(a.id)); sauve("lus", [...lus]); afficher(); };
 $("btnTheme").onclick = () => { const s = document.body.classList.toggle("sombre"); sauve("sombre", s); $("btnTheme").textContent = s ? "☀️" : "🌙"; };
 if (charge("sombre", false)) { document.body.classList.add("sombre"); $("btnTheme").textContent = "☀️"; }
+$("tri").innerHTML = '<option value="recent">Plus récents</option><option value="ancien">Plus anciens</option><option value="source">Par portée / source</option>';
 
 $("liste").addEventListener("click", e => {
   const art = e.target.closest(".art"); if (!art) return;
@@ -218,6 +311,8 @@ $("liste").addEventListener("click", e => {
   afficher();
 });
 
+function memoriserVus() { sauve("arretsVus", (donnees.arrets || []).map(a => a.id)); }
+
 // ---- mise à jour automatique : relit news.json toutes les 15 min (si la page est servie en ligne)
 async function rafraichir() {
   if (location.protocol === "file:") return;
@@ -228,9 +323,9 @@ async function rafraichir() {
     if (d.maj !== donnees.maj) { donnees = d; remplirSources(); afficher(); }
   } catch { /* hors ligne : on garde les données intégrées */ }
 }
-remplirSources(); afficher(); rafraichir();
+remplirSources(); afficher(); memoriserVus(); rafraichir();
 setInterval(rafraichir, 15 * 60e3);
-setInterval(() => $("maj").textContent && afficher(), 60e3 * 5);
+setInterval(afficher, 5 * 60e3);
 </script>
 </body>
 </html>

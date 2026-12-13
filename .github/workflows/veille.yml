@@ -16,7 +16,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Collecter les actualités
+      - name: Installer le SDK Anthropic (utilisé seulement si le secret ANTHROPIC_API_KEY existe)
+        run: pip install --quiet anthropic
+      - name: Collecter les arrêts et les actualités
+        env:
+          JUDILIBRE_API_KEY: ${{ secrets.JUDILIBRE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python veille.py
       - name: Publier la mise à jour
         run: |

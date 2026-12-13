@@ -1,6 +1,20 @@
 {
   "_aide": "Ajoutez ou retirez des flux RSS/Atom dans 'flux' ('categorie' : DED, DS ou auto). Un article n'est gardé que s'il contient au moins un mot-clé qui n'est pas dans 'mots_faibles'. 'sources_exclues' : sources à ignorer.",
   "jours_conserves": 180,
+  "arrets": {
+    "_aide": "Arrêts de la Cour de cassation (Judilibre). publications : b = Bulletin, r = Rapport, l = Lettre de chambre, c = communiqué, n = non publiés. L'analyse IA ne tourne que si le secret ANTHROPIC_API_KEY existe.",
+    "publications": [
+      "b",
+      "r",
+      "l",
+      "c"
+    ],
+    "jours": 45,
+    "jours_premiere_collecte": 90,
+    "jours_conserves": 730,
+    "ia_modele": "claude-opus-5-5",
+    "ia_max_par_collecte": 25
+  },
   "flux": [
     {
       "nom": "Google Actu – Entreprises en difficulté",

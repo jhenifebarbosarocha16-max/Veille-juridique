@@ -25,6 +25,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+import arrets as module_arrets
+
 ICI = Path(__file__).resolve().parent
 UA = "Mozilla/5.0 (compatible; VeilleJuridique/1.0)"
 MAINTENANT = datetime.now(timezone.utc)
@@ -163,10 +165,12 @@ def main():
 
     # historique
     fichier_json = sortie / "news.json"
-    ancien = {}
+    ancien, arrets_existants = {}, []
     if fichier_json.exists():
         try:
-            for a in json.loads(fichier_json.read_text(encoding="utf-8")).get("articles", []):
+            precedent = json.loads(fichier_json.read_text(encoding="utf-8"))
+            arrets_existants = precedent.get("arrets", [])
+            for a in precedent.get("articles", []):
                 cat, tags = pertinent(a)  # les changements de config.json s'appliquent aussi à l'historique
                 if cat:
                     a["cat"], a["tags"] = cat, tags
@@ -210,14 +214,24 @@ def main():
     articles = [a for a in ancien.values() if lire_date(a["date"]) and lire_date(a["date"]) >= limite]
     articles.sort(key=lambda a: a["date"], reverse=True)
 
-    donnees = {"maj": MAINTENANT.isoformat(timespec="minutes"), "flux": etat_flux, "articles": articles}
+    # arrêts de la Cour de cassation
+    def regles_texte(txt):
+        cat, _, nb_forts = classer({"titre": txt, "resume": ""}, regles, "auto")
+        return cat if nb_forts else None
+
+    arrets, etat_arrets = module_arrets.collecter(cfg.get("arrets", {}), arrets_existants, regles_texte)
+    limite_arrets = (MAINTENANT - timedelta(days=cfg.get("arrets", {}).get("jours_conserves", 730))).date().isoformat()
+    arrets = [a for a in arrets if a["date"] >= limite_arrets]
+
+    donnees = {"maj": MAINTENANT.isoformat(timespec="minutes"), "flux": etat_flux, "articles": articles,
+               "arrets": arrets, "etat_arrets": etat_arrets}
     fichier_json.write_text(json.dumps(donnees, ensure_ascii=False, indent=1), encoding="utf-8")
 
     gabarit = (ICI / "gabarit.html").read_text(encoding="utf-8")
     js = json.dumps(donnees, ensure_ascii=False).replace("</", "<\\/")
     (sortie / "index.html").write_text(gabarit.replace("/*__DONNEES__*/null", js), encoding="utf-8")
 
-    print(f"\n→ {nouveaux} nouveaux articles, {len(articles)} au total. Page : {sortie / 'index.html'}")
+    print(f"\n→ {nouveaux} nouveaux articles ({len(articles)} au total), {len(arrets)} arrêts. Page : {sortie / 'index.html'}")
 
 
 if __name__ == "__main__":
