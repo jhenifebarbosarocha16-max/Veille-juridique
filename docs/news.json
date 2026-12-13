@@ -1,317 +1,62 @@
 {
- "maj": "2026-12-13T15:34+00:00",
+ "maj": "2026-12-13T15:35+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 97
+   "nouveaux": 39
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
    "lus": 87,
-   "nouveaux": 79
+   "nouveaux": 69
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 80
+   "nouveaux": 62
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 23
+   "nouveaux": 18
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 100
+   "nouveaux": 4
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 65
+   "nouveaux": 29
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 85
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
    "ok": true,
    "lus": 100,
-   "nouveaux": 2
-  },
-  {
-   "nom": "Actu-Juridique",
-   "ok": false,
-   "erreur": "HTTP Error 403: Forbidden"
+   "nouveaux": 0
   },
   {
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 1
+   "nouveaux": 0
   }
  ],
  "articles": [
-  {
-   "id": "28f66274bd3f623b",
-   "cat": "DED",
-   "titre": "Les frontières maritimes entre le Cambodge et la Thaïlande devant la Cour Permanente d'Arbitrage. Par Vincent Ricouleau, Professeur de droit.",
-   "lien": "https://www.village-justice.com/articles/article-retenir-les-frontieres-maritimes-entre-cambodge-thailande-devant-cour,60522.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "resume": "Une procédure de conciliation est en cours devant la Cour Permanente d'Arbitrage, concernant la délimitation des frontières maritimes entre le Cambodge et la Thaïlande. Les enjeux énergétiques sont importants. Dans cet article, quelques explications sur la genèse du conflit et la procédure devant la CPA. Une affaire qui exige d'interpréter cartes et traités français, datant du protectorat sur le C",
-   "source": "Village de la Justice",
-   "tags": [
-    "conciliation"
-   ],
-   "date": "2026-12-13T16:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "38af138cf7d08ee3",
-   "cat": "DS",
-   "titre": "Extradition demandée pendant une peine en France : peut-on faire reporter la remise ?",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcEg5cEN2alJLbnE0SUJWNTdPWVdFYzFtM3JwdFdiQm9uZVEwRlNHTlFqbHFUNFlhLTNiRWZxTXh0UktnY1NLNDJKeW16N2I4azkwVVNiaGgyck9UaENPNEhwQU5ZUC1OVGNGQ0l1NXZsMGp4TGI0aWZZb3N4c3RIaDFGTXY?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T12:40+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "80cbae3cca85d4b5",
-   "cat": "DS",
-   "titre": "Comparution immédiate : comment demander une expertise psychiatrique avant le jugement",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVUzcVhheHduMlY3YnJXRlp0M0ZrWm9DdWJuam4zaWZxSVg2cTQtSkNTRjk5c1hmdjhBQ0QzOHp5akY1S0tnZVNVYmxVZFYzbXJtVTRsaXhCTlgyNWNKS1hfemV6YzBtajA4MkdsQmtibVo1Sm9OY1VIeWlwc0prN3ltbmVlTUtNOW9WMFRrcUNmcFpZdXBpUmlmNA?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T11:59+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "8b5a425392e76b8e",
-   "cat": "DS",
-   "titre": "Extorsion de fonds : comment se constituer partie civile quand on vous a imposé un paiement pour continuer à exploiter votre commerce",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnIzNWhLMnRpYmd6ZFZjTWpXU3N2ZERjTUpJTV9HaFc2WlZHMnFEeWFUMHRuS09SWmstMzNRRUVJSFp6Q2ZDNmhKQ2pCS01MM2FNcEFPeDdJWWVveV90YUVzZU9hQjVjclBLaEJCWXFHQzhZOVc2cFlxekd6dFRRcWVGX1U5RU9kUGc?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T10:59+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "918d07c5a2f8ed77",
-   "cat": "DS",
-   "titre": "Refus de prélèvement ADN en garde à vue : sanctions, FNAEG et voies de contestation",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2JjOVZqaWVySFhpN0JmNlFyNkhCNDdLVjBRcHpxQll0SXVhaGlSZ01JbGtIZ2t1TmtfZk1CUHVjQmp4OUx0emlWVjY0TnM2Q3AwY1EwMlRSVjdVamZEcFlvRlZwZ3FzblUwb2VQLW9xY0VpT25ERk9rQUxCXzhCT0l5OHRBZkR4YURtdzJNRG04Zw?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T10:11+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "3a9c64f49ccc164e",
-   "cat": "DS",
-   "titre": "Violences sur ascendant : si deux proches sont blessés, que doit prouver le tribunal pour chacun",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVl4UnZUVWtnSzg3azZJNzFpYUVNSDM5akhDRmpzWUs4cUEzLUxCTFhQbDlndjFlVmlENXhWM2toUmtsOHVDLWlEbGJpMGZSeUYwQUNDTjQzYVVYbGx4ZmYwWUloVTUxUnRSTG5aUk9GU09rbzA4OXhuVm1GaFAydG93a1RkQ1R6RDN5dGRJUE1EUmgzY012UVYwSHl5S0xwakUw?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T10:06+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9453865b4b08060d",
-   "cat": "DS",
-   "titre": "Légitime défense et violences conjugales : comment se défendre devant le tribunal si les deux conjoints sont blessés",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYV9YWjdSRThMdkt3U1hDcXFodWJpeHE0cVB4RVpFYjlacXpLQVZHLURHTVlEU055aEh0UXdjeWVTOGdCaWVZOXY3dU1kSjZfUG03X2JnSXY0V2NobHg0UldVci1mWVdONUpPTTlUdmJfZjhzRXBHdE9tSl9iWFVwdnJzTEhFajFvV1hqRVdNcGp4d3R5b1ZHbkxEVQ?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T06:58+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "c97137c4a1785cba",
-   "cat": "DS",
-   "titre": "DEETS après la réforme de 2026 : comment contester un refus de diplôme et faire reconnaître les domaines déjà validés",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEo3VEw1ZmxGZExzSDB2Z1VYRzlfeGwwYmk1UFRISnJUR01pVnZfRzhSSW14YV9zOWU5cWdPMVdoT0RtZjN0NmhjSi1zUkRmYzBuemVvVVJRZDZ4dVhWV3I4WnhGWEdHaWhYeTFrTE5NUVF4eTBDempjUTJLT0N1a0VYZFFXZ2c?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T06:19+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "7d96ddd59e15522d",
-   "cat": "DS",
-   "titre": "Parrainages des maires à la présidentielle 2027 : un adjoint ou un président d’intercommunalité peut-il signer",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUURZX05UTTNhS0tOd2hscEpaTXpFUWpnWDFZb3hMc19qNTN3ZzlKVkVERjdiaVd0Xy1KaWNNbl9mUG5hS0thRGdsTUc1b0E0a2cwVmFuYks3Qm4yc09pZzBsQUpUai1rWHRfWEdWamwzRXhNbXdoSVYzaFhRNlNlZFREd3Y3ZXRFSDZqdWhKQlVQT2c?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T06:16+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "10b0a80edb7250e5",
-   "cat": "DED",
-   "titre": "Agrément de mandataire judiciaire à la protection des majeurs suspendu ou retiré : comment contester",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXNhVTJqUThaLU9fRzN6N0hZQ3UxM0s5NlVjckZPVldLdEVwV2VyM1ZCcWcwMHlxRVNDRDFvT3hJSzZMcDQ2TF9kbG5Yck54cWVIMnRfaDc5TFBocE5HOVJwVTY2Q3VtTDlFTkpraXZ2djlYbGRLOWNEMno3bjJBR0MzWFM3OWljWXZhT2pHMUtXRVJMcUcwV21GWWZ6clFj?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [
-    "mandataire judiciaire"
-   ],
-   "date": "2026-12-13T05:08+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "efda5be06ff56994",
-   "cat": "DS",
-   "titre": "Salaire chauffeur livreur : quel minimum en véhicule léger et comment réclamer les heures de chargement",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUpvUEJXdjhmQ1dST2ZFZnRhaDJwNUI0WnhwTFVKUURjWEVxM2w4YU9JYlNWakhYYXFNLTBSQWNRanYxcWNLalAxU1V4SEhoRXJnVkNwenNkbmM2cGxpLVlmM29ReDQ1TEdDQk45U0dxWGM5UUFyQmR3M0lQWmluUjZjYTlYbXA1bUdfd3FrcF9rTm1OS1FR?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T05:05+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "466e3d79c85b4c48",
-   "cat": "DS",
-   "titre": "Présidentielle 2027 : Natacha Polony peut-elle geler les loyers plafonnés pendant cinq ans ?",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVFVRVJnTjcyZkJyenE4QUt1ejNRdTR2UVNITHlQbjZ4Q0l1NHRjR1V6SmVCeE1pekRfSmhkbkNocnRxNVVPSTF6T1hOYktDU3MzTHhsTEo2eV94cW56bHVqYVFJWDV1ZWpNdFdoS21Md3E4ZlM2T082S3dYY3FXN3FVSmVCTG41NElBWmdhYVJLa19M?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T04:15+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "a6e3f6f7bf97515a",
-   "cat": "DS",
-   "titre": "Comparution immédiate sous curatelle ou tutelle : quand demander un renvoi pour faire vérifier la mesure de protection",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0JUZi1fVklSQ19YOUF5dmFoa01jT1BSQTFDeGFEVkJoSFBlQnVJc2JCcm85T09RbUhURHRiQktxdjRqSlJVQngwck1YZ2h6cXFjTk5wYnJSZVJYZHNSSnJlVXVYVi0tN2pOVTZ5Wnh2M051ZFdfcXFkMzVPdFBJMm44N1BRTzN5Q3Zj?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T03:33+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "0f46f8f4fc289a50",
-   "cat": "DS",
-   "titre": "Séparation et logement acheté en tontine : qui paie l’assurance habitation quand l’enfant occupe le bien",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblVydTc0bExJUk1qNFFNR1BmczhyTExFV0tOaV9kRl9MeU10WTlrTlc1MUdHWTdzTUtPMlNfVlBJUVJUSlJQY3pSelprQkxlVmFXMmRBWHlDMjZhdzMxM2YwRFNPR0dkNzgwbDNMeXlGckx6OFR2czVFY0RfbjhiaHFXenJtV1ZSS3ZhdXln?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T03:24+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "22c3c702d6be0e1f",
-   "cat": "DS",
-   "titre": "Indemnisation par la CIVI : comment demander un complément si le jugement vous accorde davantage",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWENJeXBYODlnc0cxcE9zaUZDYzhPQVczXy0wZmhKdXhQVzlEY0lRalh4YmdoUkNnSGlzcjZZTnJKekZjMG9VbVdVOExqYTU2Q251ZFBSUkg3NjVzNThKcUswM2MxY21mTE10QjY1MFZSZ21GUTh4Vi1uX3VEVDBOR2l3bHpJcHNoNmM5TzltaUVCMTZiYWcyUA?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [],
-   "date": "2026-12-13T01:45+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "fb73d2b7ab016919",
-   "cat": "DS",
-   "titre": "[LE PODCAST DE LA SEMAINE] Revue trimestrielle de la transmission d'entreprise 3/ 26 - Edition spéciale PLF 2027",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGw2dEdsNEtTcjQ4eE9kUkd3SDRja1J0cFQxM0hzNWJqdDdUalBkekNmVlVzV200X2ZqTHNqNkYxSEJfWFhnMVFFWUt1ZHlqdS1OanpDdFRmSVp5aWxhQVBya0pkQ3JuT3JNOTA4R0xZYVVydU51Y3JVOE1RQVJtR2c0QTB6WG1OcUVtWFlzaXpzbEc0MFhMekRmN3lYb3Q3b2hWQ3B4TEI4MWhlU2Q5QVY5X0NwZmxlMVEtSTgyOHd2dkFuQ1VXb1AzQVpGTURjM1lMbnJtSmxQNG9JRGFqQXlUSlFxRkFmbDdrVDBB?oc=5",
-   "resume": "",
-   "source": "Éditions Francis Lefebvre",
-   "tags": [],
-   "date": "2026-12-12T00:49+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "2803bd60543ad52e",
-   "cat": "DS",
-   "titre": "Décret tertiaire 2030 : l’objectif de baisse de 40 % est-il modulable, et qui du bailleur ou du locataire commercial doit agir",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGd2SjlhMVV6azBCNUpHbE1QUEFTdVFmMy00OE1XdHhwaWZiUXhBUU5fd2VqYmdqX3JtOUQ2dDdLQ2tOT0tCTFBUaE81MkdlM2JIaGR4U3l3NUxaaVpuSlI3SGFEcE5iM0drMFo4NTJiRmpNRHhpVlQySHZaZ3Y5UDFBTVJIOVVFZkZieExoMy13UTVBLVhTdEF3Vkh6Tk04MVYtR0ZDRmpydw?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-08T13:34+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "394a0d13fe91d2c6",
-   "cat": "DS",
-   "titre": "Pacte d’associés : opposabilité aux tiers, exécution forcée et sanctions en cas de violation",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzVmRFd1ODV0di1HcWxyNEYtMW5LQnVzX1d2OVFCV2RHTVY1QlY4d0RfZDQ2dWFuaFNjTzFGQlpMRWNiT0EzZUFEdWhIdE52aktJeEFLaUpDcTY1THhhUUNhT3VZYlprcUhPeF9waG44bGYwakg2d25kNDNBWVk4S011WmpmZw?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés"
-   ],
-   "date": "2026-12-08T12:14+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "b4f7042cf4e692d6",
-   "cat": "DS",
-   "titre": "Location appartement Lyon : loyer plafonné prolongé jusqu'au 31 octobre 2027, ce que le bailleur peut exiger et les recours du locataire",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUTg5Z216SDNKRjAtWGpkVHhvMUc3aTdqd0M0YmRwM0JoMTFHaVo3bWRuSEVTbXF5YlZzdEpiYUd0YWRiQ3dRVTh1N29rb2p1UFBRU0JyZjdNRTF0SXBaa05ZamdJV3Z2QURmSmFoSTZxNWxKSmtNVnkwZ3kzU1lHeDNwNGI1R0k2UzNvdWJWSE9hbjJOOHplWFk5N0E4OEUtRmtMSzVuLV9BdDZsMl9PRVNkMDBTb2JRN3I4Mmo4ZUV4RFI5SVJUX3hMU3lnbzJa?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-08T09:14+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "d20821b7aad3f082",
-   "cat": "DED",
-   "titre": "Commission départementale de conciliation : le locataire demande la baisse d’un loyer encadré, que doit préparer le bailleur",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0pPdnVxMmxNWTcyd1FXRWtTanFGa2ZaN0tIeE1MQ0RxVnJ3U1dzUF9uUHF2TXdiUXUwaVhJMFpzOHFsTmhYTTNNSVFCeDFmcHhVZ1VCcmt2SWRkQUQ4ZUhpeUFERXp1T0JrN1JMcjZMc21zQTdHRWdYRUMyaVQzaWVrbVloQWFwb3Y3YW4yNExrUzdTNXNCSERTa1RrREM1MVpwT0dFdTExcy1VYjB6SFdYaWxSXzNW?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "conciliation"
-   ],
-   "date": "2026-12-08T08:42+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "880da1ba26f9acbb",
-   "cat": "DS",
-   "titre": "Faute dolosive en assurance habitation : gel, toiture non entretenue, tempête, quand l’assureur peut-il refuser de payer",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVhvdWFjWk5KbmxkenZJcXMxWjBqMDlhQmlZV3B0TlNFaV9WZzFKbl9GN0tsU3BXU2hia0tSWUdXQWRndjNxTzdab1hJRS1RZGc3SjZnSFE0ai1aMl9wNzFYeWZVb2Vfbm5jbXNBZW1RN003TWRMVTY1STNFZzZOUE5GYldnbmpFVUY3RTc2REdaNktzUjZCZlRMbENmWE0zeWR0M18xdF9Odw?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-07T22:56+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9c516b6ab5d04a4d",
-   "cat": "DS",
-   "titre": "Vitraux de Notre-Dame de Paris : l'État pouvait-il remplacer les vitraux d'un monument classé ? Autorisation, avis et recours",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdDdXbFRjRVh6c0IwSXNNbzl6SWlaM3U1QTE2VWtERVhJLUJUUUlad2VjR0t4cDVTSWhJUll0Q1N0ZzF5SjEzZmlSRU5OdkVIdUZIWFhxdVZ4SGVkaHkwUnNpYkFLbVBaelg4WlE0OHhxTWJCbWFkckVuUTVzdlliNHhLQUM4WUVOMGNCWmtSVTZXTHpZM2RnbDA2b1lCUk50M3V3bHI5cFVPRGN0WEZpTEtfZG5HY0hvMVAzczh5VzRkQ2Zqdk1Iag?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-07T11:58+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
   {
    "id": "ed2efae12f3d6da0",
    "cat": "DED",
@@ -323,61 +68,6 @@
     "entreprises en difficulté"
    ],
    "date": "2026-12-07T11:48+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "c3261dadf9dfe046",
-   "cat": "DS",
-   "titre": "Liste des communes en zone tendue en 2027 : le décret 2026-831 remplace celui de 2013, quelles conséquences pour les baux, les honoraires et les résidences secondaires",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbkV2N0FiTUlwc3pIQ0wwd082NVhuYTNkNDFVaGdQWXY4dWV1Yndkc3pjdENoX0NDWkhTQlhiTUJVbU5JNUF1cjdpNGhPeVJGaEVYa21scm9xc3FaRHdJMFloUXZRb0pRel9PU3VpRUNnRnNpRTFCWkpsc1pINlRkZE1fX3pWUVo3Z1M3eHVLWjRDQWIwbGNDcHRKQ2JiQ1pXOXBkTFdldG9MbGxuUTBMTWRsVmVxVHJrOVFZTllMbWoyeXJIN2NKUnBpN0Y1emszSmc?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-07T11:19+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "af325bf1cccc11ef",
-   "cat": "DS",
-   "titre": "Détecteur de monoxyde de carbone qui sonne : que faire, qui paie l’intervention et quels droits si le chauffage est coupé",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHg1aVZGR1FfaUt6cVp0X1pLVWZkdkZUTEF1Y3RPRnEyTXdDbDBQenRCd3pCTXFLZ1NPZWQxenlsczV3U0loa1NmS3BpZFBXQjJDLTZwWFJVY0ozVDlKU000YVJYTXRDNldwUmFyUG5TRml5N1ZxMnd2NlIzYWV6WUhxUy0zTzdKYmNZaHJTRTlFd2J4OWhoNi1OU0s5SWlDMEtsZWNzTk1ndk5uNXkwRmxn?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-07T01:22+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "f97de9f984cc91d8",
-   "cat": "DS",
-   "titre": "De l’imprescriptibilité de l’action en nullité pour illicéité de l’objet social",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVZ1cWNNZjJIQ1RiVzJSTkNjM0FyVnpmMW91R3lBbDVteGtqY2l3eXo4YkRCMHJBQm9QdHhGTE9OMGlnbEZQZERuamFjcTdsTlRlcDUyZ0YyZzJFZEJOa3l5NWhRQ25PMmt4eUt0NHg2RzQ0d0FFa2ltSTBmZE5IbVp1MTNoSmxaU1hfMW1zR05VcW1OUmtYc2NRTmpjbGxLNEs5VzBLWWQ2UndCSmFuX2p5QjdreW41?oc=5",
-   "resume": "",
-   "source": "Dalloz Actualité",
-   "tags": [],
-   "date": "2026-12-06T23:23+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "22c58808a491712e",
-   "cat": "DS",
-   "titre": "Contester une décision d’AG de copropriété : peut-on la suspendre en attendant le jugement",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZERiaTlZM3ExT0R4ZC1yVy1iTXpXaXdhMTVKVkNiT090R2hKMkRZVkJ0amdBMVp0X0k0dTBpRWJUUFI2UEpZVnNNLU9hSU00WmlBWklOMG1QRGEtOG4tcEU1d2FrVWk1WFJwN28tT2l1Zm9FZm55Q3ROaGtjcXdERXpBa3gyNElqa2tVd0lDTXFWcUR2dF9RN3Q3NHE?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-06T16:47+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "d975f33a840b1a5e",
-   "cat": "DS",
-   "titre": "Vol de fromage, de récolte ou de stock à la ferme : l’assurance rembourse-t-elle et comment prouver la perte",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaW5hTExQM1R1SG9qZ0E2bG1TM1VUTjU5bUZjeVVzdGZ3WmxmWmNwTmFnQVY5UDdhbHVOdWNFbnpvMHVXNDR3VFJybzRsRUVjc1BTcWdrUUdkd180VENpYUh3SmtCYU9mTkRvclNBbXNoZ3pBeERtbEpPVjBQbkhKN1Nwby1lLTFlcGZ4UDhVMTVlbHdZNGw4UFhrdGhBSlloSG9XSi11QQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-12-06T16:03+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -405,30 +95,6 @@
     "SARL"
    ],
    "date": "2026-12-04T09:16+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "626552b038f5cd3a",
-   "cat": "DED",
-   "titre": "Boché Dobelle renforce ses équipes et ouvre un bureau à Neuilly-sur-Seine",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVB1TVo4V1BWZkpkLWV6WHpxM2ZZSFZDWXJxMTBqX0tCOW1HZE92WXNkWnlycXppZjdyMUtmTFgwRVpvMEJwbU9FSWVsVGNkX2h6bUxlUFQ5ZGQybjh1SXVzUGJ0NnpYS2Itcmh6Uk5ValVfV3htR21lVWx1b3RFbC1jb29YTnRKNThkZmRqMnduNTMyR1E0NUc0dXVrVmJFTXpqRmNXWkdWTm5VVjV3NFhqSjVyU1JKRzNNSWd4b3hEa0R0REd6SmpFbjU?oc=5",
-   "resume": "",
-   "source": "Le Monde du Droit",
-   "tags": [],
-   "date": "2026-12-03T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9d1b056d6e312872",
-   "cat": "DED",
-   "titre": "L’étrange seconde vie de Surcouf après sa faillite",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR1SkdwWmMtalFDZkxRa25sTG9nbUhkVnlDX1hDdGM3MEFLZTQ0LVBYSU1WYndadjlYQ1k2a0N0XzR6WUtERVI0bVhIbzFveEt4WDRqaFRITkUta3g2SmtWNUlRTEtyQnlOX3lrNDZlNHl5NTFidnl6Ni1EcXhKeXpJQXBPUlpBajBoX3JGTzFwejVPVTlabGh0Z2FtVFRhcmFyTE1R?oc=5",
-   "resume": "",
-   "source": "Le Quotidien des Entreprises",
-   "tags": [
-    "faillite"
-   ],
-   "date": "2026-12-03T07:31+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -470,19 +136,6 @@
     "procédures collectives"
    ],
    "date": "2026-11-29T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "b482a64315d24ca6",
-   "cat": "DS",
-   "titre": "Administrateur provisoire de société : blocage entre associés, péril imminent et mission confiée par le juge des référés",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDEtbGFNWHBxT0ljZzNic1hGUUtWSzZTeC1oUk9CZUhwMTRPRW9aZ19NRXdFMURpQ2hWekJIVjRIdmVrc1ZKYkJKRGxyOFEzM2VXSWVsS2tKN3NmWTlyVFQ0RWNvdWlQZzRVVEJWdWJzLWhfWjI4elFWOE5mRkNjaC1kSFRRVVEycjB0ZVdhMkhrUFczc05RTGx6SzVVNVBzSllGMFZuNUxPbzB3czdUZVFTQ0lyWXBWd1p5OEw1QQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés"
-   ],
-   "date": "2026-11-28T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -607,17 +260,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "36bc8584b6cbca66",
-   "cat": "DED",
-   "titre": "Le sort des buy-back en cas de difficulté du concessionnaire",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDA4eXFCMFN5ajVLZjVkTWVvYm52SWhRZkpNci1NVmFJUTlBTnFUUHZOSEJacVRHdS0wbVE3TWlIV1NZaHlIeWItc3pWTWZnYlp1M3V1Q2RUbDJhZ2RCNjcxNUxpVTVWeDRhMTFJMWFTX0tmeGZFUWg4ZFA2X3VNVGZhbTZudUlkUDlVQkVPZGJrU0lpTWFCQU9fSzN6LVE?oc=5",
-   "resume": "",
-   "source": "Le Journal de l'Automobile",
-   "tags": [],
-   "date": "2026-11-24T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "e2e3ff01e409a1f5",
    "cat": "DS",
    "titre": "SARL : une infraction pénale intentionnelle peut engager la responsabilité personnelle du gérant",
@@ -629,17 +271,6 @@
     "SARL"
    ],
    "date": "2026-11-24T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "7d7be00913b6f89a",
-   "cat": "DED",
-   "titre": "[Tribune] Affaire Koutoubia : à quoi sert un droit censé sauver les entreprises lorsqu’elles finissent par s’effondrer",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNXA0c0llSkphaWlwbnF1cDgzcXdPcFdmaWJlWkZEQS1ubTZmc0xVYVVQOG1VRUxfZXRqS1dwX0hiTGtYSGtXWVN6MWFiNG1pVXp1WlFGenlXWDlORVUzQmdOMUUwOUU4LTVxN3FuNHRnRDQ1MVVaZmlxelRoY2tXSHJUYlNuaEZBeUNTRUZnU1hlMDV4YkFTY0JMdk1xNjFSeU13OWE0UEZrT2VBVm5jSDk4UlBSdUE2dFpHeGk2SjJiUTF2Z1k3ZkxzSE5zMVI0U1pjRjNPZVNacEFxMUFlc1lEejJVSnZTM2ppVFRB?oc=5",
-   "resume": "",
-   "source": "Telquel.ma",
-   "tags": [],
-   "date": "2026-11-23T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -686,17 +317,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "d50b64b040c9cf57",
-   "cat": "DS",
-   "titre": "Arceau avocats : une nouvelle boutique de droit des affaires se lance",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMWVROGFIUlhFWjAtcDFQTy1HRW5XdjZ3SXJZT253NVB5QkFra3ZZSnBsQnFXeWZGaG1ibFREVzZjbGdIMDlOa25HV29YTXNDOUZ3V25PeVh5bnlHMmd5Tk90WVIzbWUxQzFCRTNpbHNpVVZncFNDMDVna1NLVFZuMjFNNFhVdkFwbFN1Y3RkT1ZPWDkydjdrb0IyUkRHenVnamN3cnNVNHNnVlQxYVYwemVJTWpsSFlaWHRydXB5ZUxRNWxz?oc=5",
-   "resume": "",
-   "source": "l'Informé",
-   "tags": [],
-   "date": "2026-11-20T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "c6a3e0df3ea234fa",
    "cat": "DS",
    "titre": "Rémunération du gérant de SARL : le procès-verbal régulier, seule preuve admise de l’autorisation des associés",
@@ -722,19 +342,6 @@
     "entreprises en difficulté"
    ],
    "date": "2026-11-18T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "5b4f112d09ce02a2",
-   "cat": "DED",
-   "titre": "Latham & Watkins nomme un associé et six counsels",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczg1TGFsTFhjN0lyNlUtR0xKRUJmSzVyR05GeUhCX1BfX2RFc3k3OVhyNTJSa1BQZ29vSVZhd3EyNnFtUWpHQ2ZiMGpBeTdsZEJsTTBCNmt2TFZfc0tZT3k0WTZyMGk0TTBCUGRmQWRidjdtaWNvYlJUWTN4SGhiTTNScG9CRms2My1OWXdab1NUVHZVbTRKNUVSQ0h2QVUwdmlMMGFraWRnRjlLTUxLV3ZuUXR2d0hBS0Z0aQ?oc=5",
-   "resume": "",
-   "source": "Décideurs Juridiques",
-   "tags": [
-    "associé"
-   ],
-   "date": "2026-11-17T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -778,17 +385,6 @@
     "SARL"
    ],
    "date": "2026-11-16T08:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "2e0d5bbd24c24bb1",
-   "cat": "DED",
-   "titre": "Préserver nos TPE / PME",
-   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iblc3QXgzV0wxSm82MF9EaUFhVGFHMFh3Z1k1bGI0d0tjeWVCb1dsbzl4Nk5qcWhPYXpQXy11SDE5c3I4X1pMbTRDUFJzajNMbmVGTlZmcTRnMnhk?oc=5",
-   "resume": "",
-   "source": "www.cci-paris-idf.fr",
-   "tags": [],
-   "date": "2026-11-13T17:55+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -897,17 +493,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "49173e7fc0dc6e46",
-   "cat": "DS",
-   "titre": "Les lettres du CREDA publiées en 2025",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80cXdKNWNFbnVUR0JpTEZvZjllNkwtS0J6b1ZJX2RVR1dkQTdjQ3VMQmJReDlTN0dZRVJRS0trYTJmbmZiZXN1aXpyenhmQTk1aXhTaDNEVXR6X3dCMDBsOUVUVkdjUnA5VjhRbFcyb0Y3MXpy?oc=5",
-   "resume": "",
-   "source": "www.cci-paris-idf.fr",
-   "tags": [],
-   "date": "2026-11-07T02:32+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "06c0ce21dae1dfc9",
    "cat": "DS",
    "titre": "Couderc Dinh & Associés muscle sa pratique droit des sociétés et M&A avec Renée Kaddouch-Kulbach",
@@ -935,20 +520,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "7b20019249227cc9",
-   "cat": "DS",
-   "titre": "Publicité et accès aux registres des actionnaires de SA : la CJUE rappelle les évidences",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMWV5ZVNJNGg1d3NfelZyckRraWROS2oyYlZDNG9GMFlhV0NqdHR3ZXRjODl0TGhzNVdCZ2lUMDZfODJ5YWRrakdHenp0bXdaY2hBV0ZfRW5ndVdzMzFPU1JqR3RGZHFuOHdCcTN1ckFOMUZKUkNOb2xXd2NtZHlMZ0JjOVF3cmRLUHNPeDZyenJTdw?oc=5",
-   "resume": "",
-   "source": "www.cci-paris-idf.fr",
-   "tags": [
-    "actionnaires",
-    "SA"
-   ],
-   "date": "2026-11-04T12:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "2fb2d4d575c67a2d",
    "cat": "DED",
    "titre": "Pillages d’octobre 2026 : solliciter le tribunal des activités économiques peut vous sauver",
@@ -972,17 +543,6 @@
     "entreprises en difficulté"
    ],
    "date": "2026-11-03T15:48+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "09a6c73306e41e7a",
-   "cat": "DS",
-   "titre": "Loi lutte contre les fraudes sociales et fiscales : mesures diverses en droit des affaires (L. n° 2026-534, 25 juin 2026 : JO, 26 juin)",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWGkwZU5URHR4LUgzS2Z6aTYxaXdoeGxGZzhxMnRuMnItQlBWZWRpdC00VFdkVm1NN2JtWmlrSlJ4ZzhBclRIVVI4X2ZKVng4Y0Z1dm5fS1hfc1RCeXNPOFN0VlRiaUsyNHJnalhqOHlBSkV5UDhjUnRld0tmeTVKN2lEbUlzaEJnMU9uanBHLWRDaHUtRmM0cUllUktEMk9sMVFWMXJuYm1HckxGOUJmZThYVFYwNEtTREJSY1VjWVZlRGRJZktGMWc4ZUxkaFVWU1ZCZ2xNNThQNEphcVJVU09rbFpGaGl4a29taHJzZWlScXhqYVBKdkFDTQ?oc=5",
-   "resume": "",
-   "source": "Lefebvre Dalloz Compétences",
-   "tags": [],
-   "date": "2026-11-03T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -1052,31 +612,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "c428d6f17d1dcc4d",
-   "cat": "DS",
-   "titre": "Surtaxe des grandes entreprises rejetée : impôt sur les sociétés…",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbTlzSjNGWlRGMWFtc1labHFyd0ZxVVhYOUJxM1p3Njd5ZHJvVkZKTDh5dENPRUY4UEdhOFllT2trVktJcUVZbUhvS0dySG5BQVZ4bTRjaU1uT3ctbnJkc2g1YWV5QkR5el95aXV3RE5JT1NUZ0EyZG9EU0VQakhYQ1U4SjZ2ZkRhRkhfNVZ6YS1rX3UyLUt5R1NIRjBHZXVQb0QzNXp4Yl9CTGd3bUltUXFVTnh2aTA?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-10-28T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "c5e595084b0fa42a",
-   "cat": "DS",
-   "titre": "Coût dissolution SCI par notaire : comment vérifier le devis avant de payer ?",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGN5U1B4WUlKQlJZN0doMGdaTG9zMmJ6NHFUQXBhaHk2M0FfWHIzMG1xYUMwUl9xNkJKN2ZrSkZUUzNGY29VbG96YkZCLU5uN2U0VldrVjRXcW1Xa2R3UU9Dd24zdmZ6c3dZbkhTWkV5YnpqQVFmajVMUkxjS004ZzgwMnFjRlVoSTA5R2xmcUFlZzYxQXA0UQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "dissolution",
-    "SCI"
-   ],
-   "date": "2026-10-26T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "b8ac27881afcfc64",
    "cat": "DS",
    "titre": "Convocation d'assemblée générale par email non reçue : faire annuler les décisions (SARL, SAS)",
@@ -1132,17 +667,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "bea3aa08a61c6308",
-   "cat": "DED",
-   "titre": "Panthéon Avocats, quand le droit des affaires devient un levier stratégique",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTFoWlF1b2tWV1V1MlNHLU1rSkJZRFE0VE1kN3IyT0ZQQXNQSS1Ram9RUEFZbmNRbWJmQThJUWpLc0gyb0VKelBNR1NRWVpVVTNvM1V2ZWdmVElndUpRVENTLXJQaU51NDNHZnA0WjVoREduTGpFQzBRSDZPWHYxeWxOX24zbWwydlh4V2ZrSFhaZ1F4ckg3SjJFVDQySXJRb0hJdnZ6eHpQdFc5S0NIT2MwRkJpR00?oc=5",
-   "resume": "",
-   "source": "Le Figaro",
-   "tags": [],
-   "date": "2026-10-16T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "691425e7ca821666",
    "cat": "DS",
    "titre": "SARL : le fisc peut maintenant vous réclamer, à titre personnel, les impôts que votre société n’a pas payés",
@@ -1153,28 +677,6 @@
     "SARL"
    ],
    "date": "2026-10-14T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "0cee0d841be1fc08",
-   "cat": "DS",
-   "titre": "28e régime : comprendre le projet qui veut changer les règles des entreprises",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUmsyOUhOYWYzRjE3OTNFdk5rVEhSNzlEQkpxd2oxRFBBX3RIU0ZEajhvQ2dDQ1dXclpNbFRhZTdkajUxcjlOUS1HdGZhNjFEcVlhTUluMDdBeFkzR19nSElrdFVnUUVqTEc3bGM2Skd5LTNoSk9wVl95UkRNQUlwSmRZUUZ2Y0hHNkFoeWpKV0tfeUJvaXhQdGJickRYNHhUTDZFc193Wmt0aDRrNVFZZm1fWXZjbW1ubkFxZE5rMDlQcjd1Szk0TGYzOW9nMmdCVDBBYQ?oc=5",
-   "resume": "",
-   "source": "CGT",
-   "tags": [],
-   "date": "2026-10-13T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "8d37cda8a9c83d22",
-   "cat": "DED",
-   "titre": "Richelieu Avocats renforce son pôle contentieux des affaires avec Ca...",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeDJ4Mnh0M2gxdTFUM1JwemZDSlZDSDNIc1pNR3duQXJUMHYzOWpPaV9pV3ZNOXlBc2ZYMXdOWFZobUF3ejc0U1NqX3NPRzJPZ3RiZlZ2ZTlwNkdNdGthYnZERDFmdXU5SG00VVVrdFF2ZFJYOG1Kc1BWbjJuRGFZWW1yUWtEb1QtT3V2SHNOUXJwd2FGQlNsdVIyanZKUEtna0ViX0dCQkhEV21WQ01PNmstTk9ycnY1R3d6eERGbUlFd1QtblRTZW5rTkFFdnNzYmVSX3dUOS1WRDJVQjJhR3pvaHlMdTRqaTRuczRmcktqdw?oc=5",
-   "resume": "",
-   "source": "DECIDEURS JURIDIQUES",
-   "tags": [],
-   "date": "2026-10-12T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -1232,20 +734,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "7b82db111e99da6a",
-   "cat": "DS",
-   "titre": "Gérant de SCI : l’abus de biens sociaux vous concerne-t-il ?",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2kxbmlRWExwRmZuYzlJYW8xc1FFNG1OUHpHV2d1VWo1RGlYMGxvVEVtY2hNMFNDOXk2Sm9mT0x0eVVDcFo1UXFOZXJwMjVSdzlxM0loM05iRTRnMUR1YTRFdlhMVDV0TlhoY1hTWFNfU2xrM0lLR3hERkU2ZGRqUnVqVE9udHhfYnVZd0pfY3d4Y3lGaExYSkJnWm5OR2dtSjNhekJCMFE1TU9RaGR4Z3lJUFhfcU8wc2c?oc=5",
-   "resume": "",
-   "source": "Hassan KOHEN",
-   "tags": [
-    "gérant",
-    "SCI"
-   ],
-   "date": "2026-10-05T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "c9c59b8a9211265a",
    "cat": "DED",
    "titre": "Entreprises en difficulté : à Montpellier, la prévention veut intervenir avant qu’il ne soit trop tard",
@@ -1285,17 +773,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "01ed3874f5915aa8",
-   "cat": "DED",
-   "titre": "King & Spalding accueille Julie Chapuy comme associée à Paris",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHlwUGRocHNjajloYlU0Mm1KVXNqNUdKMUFJSlZtOFMyV3MyTjJRS2dnOU1ZUEVkV0xSX18wU2MtRVpVX1JCNUptQmFiWmxaaVN0dmhFNEF5MHdjSjFZd1RselNwQk9OREthVUtnaEdrU2hxc3RuTlF3MFlJZkh4dUF1Z011QUhRU2dlX0hwaENLWFc3RGRObXF5UnBRZDRwdGxDNWlMNVQ0YmZ2WDZuN0RXWlB6cGVnV0I0QVdnTDU1MVk4a09DU2Nn?oc=5",
-   "resume": "",
-   "source": "DECIDEURS JURIDIQUES",
-   "tags": [],
-   "date": "2026-10-02T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "4ae5412d8e723769",
    "cat": "DS",
    "titre": "À Monaco, la réforme du droit des sociétés passée au crible par les experts-comptables et les avocats",
@@ -1309,17 +786,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "a78e68446b138fe3",
-   "cat": "DS",
-   "titre": "Nouvelles mesures pour les entreprises : entre simplification et sécurisation",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxZUmIxZVZpMW1KTzRxb0g2clNiZFdBcHJ5RFpkVjBaV2o3WWhfMTdrc0VhR1J6TlhTeHpCb0lZMFFwM041QU1jUmFaRVdZa0tqVW1VTFB0MV8wNjFvY1d4bTJQR19SQ2JVN204eFA1bmg5V3ViRG9xMWwtdXpJdjFKbUVnaWVuOEJyOGs2VjBuLUFEdE1oZzdBUzduRzVtaGFYelV1d0x1ZlRXWmZrVmFFU0I5Zw?oc=5",
-   "resume": "",
-   "source": "La Vie Nouvelle",
-   "tags": [],
-   "date": "2026-10-01T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "765b705baf9dadb9",
    "cat": "DED",
    "titre": "La contestation de l'assignation en redressement judiciaire",
@@ -1330,28 +796,6 @@
     "redressement judiciaire"
    ],
    "date": "2026-09-30T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "d3bd195a53a878d7",
-   "cat": "DED",
-   "titre": "Excès de pouvoir et recours restauré : la chambre commerciale resserre-t-elle l’étau ?",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkVEOTFBVEhIUHJXRXU3emx1U2lZZXBLTGtzT2NPTzhKM2gwYmQ2cTFRc2QzcHREVjhjMVhWNEVZYzdaeDhiWGZYLUlWV2pJRExGRUJSdzZtWURCUVJqMmNHSDBaLVp6WUJmd3BMOTRNcXh2dEhtMlVpODdyLXhYOHJ5LUxIRDUwbUxheHRnZ1BIU2dSMG1KQ0hIUzRjN3BvX21pSTVZaENoMmlkcnc4aE1DWjhpRDJQ?oc=5",
-   "resume": "",
-   "source": "Dalloz Actualité",
-   "tags": [],
-   "date": "2026-09-29T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "7b3a2ccc25e0ca79",
-   "cat": "DS",
-   "titre": "EU Inc. : quand le droit européen devient un choix",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUnBXY2I0WGhSQ1VRX2xNOHgyZmQzNW12VjlYNmJBZG45a0tfTHJHcVV6YW43RE5KYXc2YVlGVHNGbURmOEJtRmwxbGkydzQ0dXV4b3d0TDI2M2dxQVExdU8yaGNzVnhqSllDcGkweGtXZ052Ul8zSWllUl9QZw?oc=5",
-   "resume": "",
-   "source": "Le Taurillon",
-   "tags": [],
-   "date": "2026-09-29T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -1369,7 +813,7 @@
   },
   {
    "id": "c4859c0b26965bf0",
-   "cat": "DED",
+   "cat": "DS",
    "titre": "Le coup d’accordéon au Maroc : quand le droit des sociétés devient un instrument de sauvetage économique",
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUDhIZ2JrYlAzaUt0cWlXb192a2RsRGZfb2VlSTZKOGVNNXNxa1F1ZFRaWUFSNHlPLUVldXgxTXVucUV4UllJY0l1Z0twUUJSNGFHWUtBQTFKX3VKVVR2S1NQRnhtRkxSemtJdkFBcFc5NVdWazNnMGx6cktya3JzSllrT0JVT0VrQzlYYko0YWRNMnI0bjl3bm9xa05fZF8xU0MzSEhpWWpMaEVLeDI0RG9rbndUR2tKZmpUenpBa3RIYjdsVWlDa3kwZGdGaDZxSmlqbHR0a3dXZw?oc=5",
    "resume": "",
@@ -1448,17 +892,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "ab62ef2aa3eebbb0",
-   "cat": "DED",
-   "titre": "Dépôt de bilan : je ne peux plus payer, que faire dans les 45 jours pour sauver ma société et protéger mes biens (2026)",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzhJa3Jidm5HaS1LMk5DSF9kX2E0RFN4WkQ0eHRtbjNtNEE3TVV4NXNRSGFYT0xGY2xBUmZsbENFRkl4SFc1RDYwSlhua05JVy1GVlNoRko0a0FhNTkzLTZaeFRNY29USXBUcGg3NDNSYU5tWWtiS3NUZTBobnVDZEpCeDJ4RDZWY2tMbF9ROFVvaEtVeWdKYlBuTTFMYVA3Y1pxY3J1WVRBRlJHLWZRcw?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-09-25T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "1451b6f3cd156f5d",
    "cat": "DS",
    "titre": "SOCIETES – SAS : les droits sociaux de l’héritier non agréé s’évaluent au jour du décès",
@@ -1481,17 +914,6 @@
    "tags": [
     "droit des sociétés"
    ],
-   "date": "2026-09-24T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "ab747c6dc1e77e4a",
-   "cat": "DS",
-   "titre": "La reprise des actes accomplis pour le compte d'une société en formation : régime légal, commune intention des parties et effets de l'immatriculation",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRnlCSDhPRXZvTG4ycWx5bFkyOHJxRDRaR1AwalB6Q240cTFTVDBJRDJZclctY1ItRGYxY05aanlrcVpQVnhFYUVDbzdDX1ZtS202LXp2cnpLOURibFFRZWd1V25aMDR6ajdPc2tYUDlPdHRzR3F0b0VLekFnTTZTcjdCZjUxMVpQU1BwR2tIVk1KNGhtZ1pOa0FVTFpuRGsydHBjTVpYaXpYMWJ0aGtHMHQ1S3ptc2YyY01yUE9mcC1FWnRlcGc?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
    "date": "2026-09-24T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
@@ -1520,31 +942,6 @@
     "entreprises en difficulté"
    ],
    "date": "2026-09-21T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "3cb92c427151c4fa",
-   "cat": "DS",
-   "titre": "Mésentente entre associés : dissolution de la société et sortie, que faire en 2026",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWN0X1FmbjZLMkdkRTB2N2Z2RjJRamhtZmRmdGdlMEpYQmcwSzNSbWVVa2dBcDlrNlh3UVd4QTQyenlRbkQ2TVI2dEFnMTI0MjRaenVxYy1LQ2xqMEZGUG1YX2hpaWNnVXM4dzkwWVdQRTA3aUw0Y2VpX1JWLUc2NUticmM0TVZOaFFYODZUTWNIRTV1dzJIdVBB?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés",
-    "dissolution"
-   ],
-   "date": "2026-09-21T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "033de917617ac521",
-   "cat": "DED",
-   "titre": "Jeune entreprise de moins de 3 ans en difficulté en 2026",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlFBWHVpajg2S2Q5V0M1MEpjaWVfVUd6ZXEzeVNJNXNXY2g4VTUweUloaG1HSkowVFNQQ3czLW5ZMWVycndFZzk0bncxVkZna3hSRGtvbjJQLUZNY2hHN2I0V2tGQkJ5SmQ3MEY5Y2V2U1RFTlNsTkNsY25vOHozVHZXYjZ6VGVCUUdLdnZ2MGRycXRpclpBSW9rT00zVnE5M3pncUFOSG9QMFd5ODFnUjhEN0FFekxT?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-09-20T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -1577,17 +974,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "848f5f36cea68ee3",
-   "cat": "DED",
-   "titre": "Vague de promotions chez Bruzzo Dubucq",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3VtbVFVNWJDeFczMmpBMnllbDl0dEEwME5Gbm5IX2pkQ0ROQkhHNlhvQWRZUndCczZPV2VfbmVneGdKa2tJbXdEZHROZHdHMjdTbDhIVk9oYl9CZ182WVVqR3pWUGNxR3psLWZwRG5NcVVPWWJEMWdzcXQzT2dFTXpFMzZobWlMVnBSRm02UExVQXEtZ3Q4c21MSlh3QUFSOXF6Wnk2QWZ0Vk1ZZkE?oc=5",
-   "resume": "",
-   "source": "Décideurs Juridiques",
-   "tags": [],
-   "date": "2026-09-18T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "e5d268b79c6b9e8e",
    "cat": "DS",
    "titre": "L'évaluation des droits sociaux de l'héritier non agréé en SAS",
@@ -1609,20 +995,6 @@
    "source": "Reda KOHEN",
    "tags": [
     "procédure collective"
-   ],
-   "date": "2026-09-17T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "88978ed91996492f",
-   "cat": "DS",
-   "titre": "La révocation du dirigeant sur incident de séance en droit…",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2VqOFo5N3d1MFBQdDU5XzVncG9ncVBHZEtiT3dPMkQ5T3p2STdXZGFHS3RVWnpKc21CVEc4eEJDV0dnVnlqWW1WU2w1WDRjblhxYjQtdmE0XzFpbGd1aFlHaklSMm9NNEpwLWFuZ1RuNTZjZEhWc09CZUJDTFdmOUFWajZ2cHU4b0hONmRIVEx2WGNVdW5wWVM5WEF1aGhtUUxHdlc2ZDNZQQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "dirigeant",
-    "révocation"
    ],
    "date": "2026-09-17T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
@@ -1806,30 +1178,6 @@
     "SARL"
    ],
    "date": "2026-09-08T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "b4830f6ca064c713",
-   "cat": "DS",
-   "titre": "La nullité des actes et délibérations des sociétés commerciales : régime de l'article L. 235-1 du Code de commerce, exclusion des clauses statutaires et prescription triennale de l'article L. 235-9 (2023-2026)",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEJtamljNUNCcXVOWmhBMDFMRXhHdEVBSnQyNXE1bkRkaG5FOERsM1ZRVTRPcUd1VVZrbXZMeXllSjRjOE9pX2ZxY1F6clAtRnpIZ3lHeFhub0ttU01VaXUwSHZlbGwzUE15N2VEZFVxN1htZ1Eya2NSeFdTSGdTdEV2eUVHbmRXY3RsQW5xckc5Sm55NVRCUWZ0Zl9sRmR3bF80S00zcXYxOVlSUFZGOGNGTnZ4T3MtZHRETXlzMjFuRXM1ZE9nbjFhZFo?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-09-06T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "56739c97afae4fb9",
-   "cat": "DS",
-   "titre": "La responsabilité solidaire des associés de société en nom…",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdFZGZXBXRHU2T1lUS2ZuQ0I5UVB1MVY1V2VDLUp2QW1zdkhZRjRkbDk0QTdkRzdCZDVLWVVkWXYyT3h0b3liUlRZY0lfbzdzem45QkNVR20wYUlFSkJSRU45NzJFZHI5UDVNejN1M0o2b1hDN1F1aDZKUTVCam53TGk3TDI3dmVqYi1yWUtRN0dsOGItZThrNFdFbGpTTUlhYVZxdWtzbUZUSDc5bFZTQlJiQ1JvQQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés"
-   ],
-   "date": "2026-09-06T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -2050,30 +1398,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "8cce39b4fda1fa74",
-   "cat": "DS",
-   "titre": "L'apport en nature dans les sociétés commerciales : évaluation des biens, rapport du commissaire aux apports, responsabilité solidaire des associés et contentieux (2022-2026)",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNW5DTVFUM0hkNTJCdVJ3TE1qNC0wWWZSU29Tcjl4Q184NFpKLU0ya013VE5GUVFwZUdTdGhVbm9Jb0ZHeTJSSWF5ek4xU3k5bS15NmhQQm9hZzVXVUlpbEZ1dHNDS05JdV9FWkJ2Z2NRb0piZ3FmY3gzNXNiaURDMWxINFhMQkhHYUxZT2ZQVkZJZ1pRRm1TR28zbFA0RTU3cWZvdGRKaFotZ3JZQ2RFYmlTcmo0LXItUl9RRkNiT2xyYVUtOE5uSlJJbVlEdw?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés"
-   ],
-   "date": "2026-08-21T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "b67c9a0f00029140",
-   "cat": "DS",
-   "titre": "L'échange d'informations sensibles entre concurrents en droit…",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlhKMGJ3T3NQelg0NGdyODFReERDY1dRUVk4akZYZmptYWhuUk1Da2N4QWs1ZERsbl9TRGxlRWp4UGNQZElZRlp3RzQyckQ1ZHpiMG82NGdGS0t3dDA3TE56bFIxbGVKMU05bzMzWlRGZktpeUdGeDhIejNDcF9BZ1d3SmtXQ2tFb2p1Q0QtZTA0TUtaUUx2WW9ZVHFmWVJ3SEo4Tg?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-08-21T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "5b2526e86b26f35a",
    "cat": "DS",
    "titre": "Le pacte d'associés dans les sociétés civiles immobilières (SCI) : validité, exécution forcée et jurisprudence récente",
@@ -2144,20 +1468,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "32988c4be58aa27e",
-   "cat": "DS",
-   "titre": "Le préjudice moral des sociétés commerciales : la réparation de l'atteinte à la réputation de la personne morale, du dirigeant et de l'associé dans la jurisprudence récente de la chambre commerciale (2024-2026)",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ3B3X0RfQnlEYXV4Nm5ST2NHdWphN21fNjhCWW5fcUszZTNCV0hTWERLdjkwNzgxb3ZHQllsOGlnaHQ4VVM5YklYN3NqbXdUb2ZyRHhQWkxYUkZ2MTNvQ3JtZVRVZmwtUnYwTk53MDFjTU42OElzYm9IYXFGRnpSTjZkWWJXc0ZzaEJjemtHOXpDelcyQ0szNmxXajliM0oteUkwSjRSN1NBNHN3NkdpaFJRRWFVY1o1bi1TTmdiRUlkRkdRQzhjSTJqVU9YN1ltbklUS0Q2NXhhY3BwWU52QUlkYUVLUEZiVlpZQkx3?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associé",
-    "dirigeant"
-   ],
-   "date": "2026-08-14T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "771e68edcc709ac6",
    "cat": "DS",
    "titre": "L'assemblée générale fictive et la délibération inexistante",
@@ -2171,20 +1481,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "5c12c7a21d6bd645",
-   "cat": "DS",
-   "titre": "La révocation du dirigeant de société : régime juridique",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmV2T3NMNldrSm1tdkk1VWZRdEl3WERneVltTUZkT1pDXzBxTXRqYjEwTkRLMlhzakFpbWNMN2I3aWJ3d2Q4STMxN1l5VFJYcVNFTHlZU1Vkbm9pbzhGWHN3bC1LcUxab0NWWi0wV1NOQUZPdldOTENaV29vVnNkQkxnOFB6UlFYNVdKbjBGWFpjZ2RhQnZQeHJyZEwxbEhWOC1MY0UyLUJlUXBwV2syMnBRempEMXBibHlXZnowVW9xRXZtODBhMg?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "dirigeant",
-    "révocation"
-   ],
-   "date": "2026-08-12T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "cf7c0ec10fb90dc1",
    "cat": "DED",
    "titre": "La compensation des créances connexes dans les procédures collectives : l'exigence d'un ensemble contractuel unique et le sort du recours subrogatoire de la caution (Cass. com., 6 mai 2026, n° 23-23.937, publié au Bulletin)",
@@ -2193,19 +1489,6 @@
    "source": "Reda KOHEN",
    "tags": [
     "procédures collectives"
-   ],
-   "date": "2026-08-11T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "bb05fa0f94591552",
-   "cat": "DS",
-   "titre": "Gouvernance des sociétés cotées en 2026 : que vérifier après la recommandation AMF du 4 août",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRHloMWVDaDZKWEV2Q0l1NkNLUGFiVEF3NDBpMGNlM3dnNjdCTUR3QjFhb0Y1ajE4Wk94dDlLc08yWk8yOFNoMDliR3BJZlhORVpBbVltWTZOeGk3eU5IQ3pVLXFTUGpXbmhzU05jX0htSDVuNkNUWHpKYjd1MGtoUjV4aVV2Y0c5WTdNWnFlS2Q?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "gouvernance"
    ],
    "date": "2026-08-11T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
@@ -2277,30 +1560,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "4a088f558d8d0f3b",
-   "cat": "DS",
-   "titre": "La transmission universelle de patrimoine dans les sociétés…",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWmJRVGg0TGMxU1BLbF9YOVFqSnFOeXNJeHlfcHBYbnhhUGpUUkNfSV9jVDVjTGFFUGdCYTl4bGFETThFMHdaSGlyOUJmcllFbG5QcEllclIxbVd1ZEFuejZRWGZUM3JHMUZxOHQ0b1kyTVVMSWtPbnZKZFRtOGx3VExTekdfZTYwZmFHX2RPZ3B2b09DV0N1UV8tZkJHcTVDLTFyaVBncGhKNWNvb3hUQWdZb0xoZ1ZpNjFwcTYxTU10SW9YOWtJ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-08-03T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9f7ba8ebde5d63d2",
-   "cat": "DED",
-   "titre": "Le privilège de new money dans les procédures amiables : la consolidation jurisprudentielle des apports d'argent frais en conciliation (2022-2026)",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGtNVlZQd1E3YmpsM0JQQVVqZ3hyUzdGSGdUd1BhZk53ak5KZ3NSbkNUdWFYUGZYZWhNZ3hzSjZYc3VFT1JkOVAtYUVEak5JZ0JsZm1scVNmYzE3ZldyVXRSeTE5Y3ZEMHkwamJ2LXFkZ3BwRExKS3JDcGp0N20wakZFOUFhaGVsT0xVM1p3NndBdzlvVndlTVl1R3RoZEdlYVVOdWFVSElPQlQ4eGd5bFFwd0FrcUhPSUE?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "conciliation"
-   ],
-   "date": "2026-08-02T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "3de8f674e5a19e88",
    "cat": "DED",
    "titre": "Annoncer la fin d’un concurrent en liquidation judiciaire et de ses produits peut constituer un dol",
@@ -2366,17 +1625,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "8f36bb3e6aa4c170",
-   "cat": "DS",
-   "titre": "L’opposabilité aux tiers des limitations statutaires de pouvoirs des dirigeants dans les sociétés commerciales",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEdOY29ob0pObzJib0ZfZF9FUGtzeUR4dFdSa2VJYjJ0aFd5Z3ZiSFBBWXd1bDdNWGItNlVDVXVFVG9lekhkVDlYS0sxOE1Pb2xackZtYWc5NnV0TTdHdjNtcl9lYlRxQ3dVLU1Zd0FHWDQxcm9fcUFxQTl2U0ZMcWRmd253SzJZX1UxRDY0M1ZHTVNkdk1YQ3pHam5pTU1oemZVV2tud2lQNFlHTEwwbWdkV3dKMEFYVUNzNXFOaXJMUQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-07-24T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "5d95bf12a7a61163",
    "cat": "DS",
    "titre": "L'abus de majorité en droit des sociétés : la consécration du point de départ glissant de la prescription de l'action indemnitaire par la chambre commerciale",
@@ -2388,20 +1636,6 @@
     "droit des sociétés"
    ],
    "date": "2026-07-22T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "3386e98b637dfeb1",
-   "cat": "DS",
-   "titre": "Marseille : Jérémy Bornet, nouvel associé du cabinet Bollet & Associés",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXRLcFAyRndEOWY4VHNXc0dyWlZnRDVTWWJ1ZmFEUUl5Z0tYektxRHBHT2s4ZEVLcDM2R1Rpa1ViU3JDRnBNS19CZ3RLX2JIeF90Wl9saTFONV9kWWQ0bGxFdl8ycVlXOGtlbVFZRmlyZlFSbzBjdVFJb25adVlBZ0l6R3ZyQmNPNGIwbEJ1SU9QMEo0SVlPTTZhZHAwWWs0VjVqV0FPUERQQ0drMS15SjI0MVdlak0?oc=5",
-   "resume": "",
-   "source": "mesinfos",
-   "tags": [
-    "associé",
-    "associés"
-   ],
-   "date": "2026-07-21T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -2449,31 +1683,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "87066bac6f55c6c2",
-   "cat": "DS",
-   "titre": "Le transfert international du siège social des sociétés…",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR2lUeTc2T05Jb1hIUUc1d1gwZEdLd1RBR21JWWdnMlRXNEJaX3NLbFU2Z2xlY0lIc2hIRjFjYk5aR2ZXUXBuWTZJaEp2ekl3aWhCTHJjMUJncDRfQkJqLVNvaUpuQVI0MEJDZkZBanVWa2k3T05QRzNrQWhiTGVYNC1IbWVKeGZhU1FHRmJPUHBETWdDUXhMWXB2engwa0NJQTFhdTgtMmtJSGlrNHpMdDc1MGFQUWtqN3JpVkJBRQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-07-15T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "cec41c2b89f4cf5d",
-   "cat": "DS",
-   "titre": "La protection du droit de vote de l'associé dans les sociétés…",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXZxV2U3b3NfQTZsc3Z1ejROSGhlWXBOYlN2V2RwN1pGcGNDb2V1UV96NHBVQ3ZaZ3pFRy0wX2o4dVBsdHFUanFJMkZaa051MTZpOTgxRzdiQVFscWptNEIycUs2VEFRLWM4aGJwdDZMMW5CcXFkTkdmOWNZdHBFSVNlV0V2UHc5X1c3S3d4a01DZGMwVVdhVHpINzFCMmRMX1YtTTg5R2prOVRpVUUxX2s5MEhBdzll?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associé",
-    "droit de vote"
-   ],
-   "date": "2026-07-09T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "b0444c4c537045ce",
    "cat": "DS",
    "titre": "La notion de contrôle en droit des sociétés",
@@ -2509,17 +1718,6 @@
    "tags": [
     "droit des sociétés"
    ],
-   "date": "2026-07-08T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "04c34a0a187d43ba",
-   "cat": "DS",
-   "titre": "Le droit pénal des sociétés commerciales : panorama des incriminations et évolution de la jurisprudence (2023-2026)",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDlXUlBIVG9aTnBMRkdwWl9BZ3dqRTZFeGZfbHRuelVsWk55TXoyZVVXWVdlaElQRTVpR3g0MThhdXNjd3AtTXc0cEgxaUpoSGliTG1BbHpvYk1DQW1UVTVFR1JtQzQ1YUl0U1dhLUtzWDFEQ1gxZmxveDhEOXBUUjN2U2w4SGl0ZkNYekhKT2IyV2dEckpKVm9RVmlYZjQxZ0NPMU9aV0xrTW9SS0V2c1QxMk5BYzht?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
    "date": "2026-07-08T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
@@ -2565,30 +1763,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "a29be355199c1efc",
-   "cat": "DED",
-   "titre": "Romain du Plantier, l’avocat qui sauve les entreprises",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmozcG1rN3FKQVY4VDFGSUdRbmpscmZwZ3JnYUZGVFJGaldSeEdJaHFHOXVNT2t5NVF5WTV2Y2tUX1Rlam1KS2NMU1MxREw0Q05WdXNaSVFpVzF4ODhHaWFyWmV5WEh3cjdWM1lFWEFSMXhVYTlQekoteTExRVZuLThoN1BlMVJleXgxNlhYbmVwSFBMTTNHQVl1aw?oc=5",
-   "resume": "",
-   "source": "Le Figaro",
-   "tags": [],
-   "date": "2026-07-03T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9faf19725634e88d",
-   "cat": "DS",
-   "titre": "L'obligation aux dettes sociales des associés de sociétés…",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnZ0Rjk4cUJxOWkxMWtrU0w5NjJpcnI2Z0dPREJ1eGs0NjAybXFFRzhvdDFWUnNyWE9KdUlTeWZBZzdUYnU2UHpVa1Rha1N3WWxqajRJdlAtU3R5RGt2elhieUFzR0dwZlE2cUpObk5iRVZGak51U29ndzAtSjNVdVo4cVhqSDBhLTFnQWhOQ1ZkT0VsNDNkSGRRLWlSaVJ3TVlENWVZaE9xNV9GZmpuQ3FTdVZaaGM?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés"
-   ],
-   "date": "2026-07-03T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "0b2c6fe94fc31389",
    "cat": "DS",
    "titre": "Gaillac. L’assemblée générale de l’ADDAH a reconduit le bureau",
@@ -2599,19 +1773,6 @@
     "assemblée générale"
    ],
    "date": "2026-07-03T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "8bf2c1ced06b7da2",
-   "cat": "DS",
-   "titre": "Dans un pacte d’associés, le silence n’est plus une porte de sortie",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmdzV1k2ZVkyTHhDQ0c4eHBKbjFnNFFlekJRalBxdjkyYjBzOVVSb0JQdXgxM3VoVlFUVUZtRlgtQ3cxdERzSXBNZVg3aUJob0dnWEhaV0JPeE9kUDJrRjdkWE41RFQteUJNd2g1aE9GZnpaR3J0VXNLUDhqemZXME14X01VdjRlQVBnZA?oc=5",
-   "resume": "",
-   "source": "Journal Spécial des Sociétés",
-   "tags": [
-    "associés"
-   ],
-   "date": "2026-07-02T08:11+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -2638,17 +1799,6 @@
     "droit des sociétés"
    ],
    "date": "2026-07-02T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "b28d5bb965ff4141",
-   "cat": "DS",
-   "titre": "La sanction des actes et délibérations contraires à l'intérêt…",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOVpPSl9tNlFuNXhCS29td3FoT0tyZW5wbHVLb3hpT1hxNXEydmQtMUhDZmJCWGYwcXkwQklkOFI0TWtHZjRXemxqeUYzazYwd3YyWkJpbGJfWFMwekxFLXU4VjdCVW4zbUFHOThvU0hXSFg0dkRYOXRuWVpQeXN2X29YclNRYTFrMXY2RFVLem5DNHRaeUtqSVM1U0V1SDh2WEFCbVpCbkRBZVJ1SjluNHA3TjFsS05NMkU1bVFR?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
-   "date": "2026-06-29T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
@@ -2679,32 +1829,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "2b48f14d2aafe124",
-   "cat": "DS",
-   "titre": "La création d’une société concurrente par le gérant caractérise une violation de son obligation de loyauté",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY1lKOWI2dnM1TW5hUmV3ZDFqVnVXbWl0aEhhS3BXbWRaNkY1QWNqU2RmcEJYVFRUQ2pUTU0xa0t6SjZpa2xPRy1KTmRwU0lHcnRNNi0zNEd2WU40bS1IWEp1ODJEaUdwd1VPNEVybjNSWEdobFFvNl9CaWo5aGQzeG9rWTBoYTlvOHhhY2lVSVgzaW5JQWdQM3BydnJXc3NVMmN6T0dSa0xTem1OZXo4THBuOTNTR19tc1dCc09fUWVyLTBnem8zMURLNFVENXNsSlFzZV9yZnAzVVFHanQ0Zmt6Zw?oc=5",
-   "resume": "",
-   "source": "LE MAG' JURIDIQUE",
-   "tags": [
-    "gérant"
-   ],
-   "date": "2026-06-26T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "42e0aad75f550f72",
-   "cat": "DED",
-   "titre": "Suivi & conciliation : tout comprendre des procédures",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX29ycG8zTWE0dVpJRE9uUEhubHlqWk9GdGJ2eHdxV280cnk1VWxhS1FjaGFYT05fOWZzM3VDTi10Y0ltdXdwTGVaR0NLTFBtNDBLa0RYclVicl9uUThLamJBZUhYM3hLeHRObW53blpYSHdQNzdwYXI4S3VMSmhVWmUtYmp2X21RQmpyNGY3VmVUOHhmbzZN?oc=5",
-   "resume": "",
-   "source": "Lita.co",
-   "tags": [
-    "conciliation"
-   ],
-   "date": "2026-06-25T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "51ad99e63f249d4d",
    "cat": "DS",
    "titre": "Loi de simplification de la vie économique : la réforme des sanctions pénales en droit des sociétés",
@@ -2714,17 +1838,6 @@
    "tags": [
     "droit des sociétés"
    ],
-   "date": "2026-06-25T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "5bb6210ced1c0d95",
-   "cat": "DS",
-   "titre": "L'usage dans la vie des affaires en droit des marques",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVNZclRzN0MycWpFcl9HRFhzN0JsZElLRzRHVGQ2Z21hSzMyNml4SE1yYTJqWFpHU3RCems1dXhEd2F5TnJ3NGEzajhqcTFwZVlZcWdVdE00ZDJsOW1TV2xUN2EzQmVUcjdMWDBINUFLZTZiZF8xbjFhZFFqVDdYcVFkc1RNZ21yV0w3SGhfZ3EyaXVOZm5oSlI4WUZWaU52QTlsV2o0NTd6OTgy?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [],
    "date": "2026-06-25T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
@@ -2743,17 +1856,6 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
-   "id": "cf34bc6ec3a31b40",
-   "cat": "DS",
-   "titre": "Droit des associations, une offre de réforme",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1E3WlE0Z3RxeENMWkJOVy1PcG5keGx2SkhYNTlDZXk1T3hFY1A5bUNFNWN6MUNiM2l5V1lyckFXTDU3VmtuVDJNREJZMldIdERyM1l6bU5jaUgxZ1ppeEpMMzZ0NlYzWFUtQ2JIV3l5aURaZWJLUEQwRXhzSlowVG16UVNERTFtRFpTaFQ1MUVWQzlRR2ZB?oc=5",
-   "resume": "",
-   "source": "Actu-Juridique",
-   "tags": [],
-   "date": "2026-06-24T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
    "id": "ec9eb76d249d3221",
    "cat": "DS",
    "titre": "L'extension de l'abus de majorité au conseil d'administration",
@@ -2765,17 +1867,6 @@
     "conseil d'administration"
    ],
    "date": "2026-06-24T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "08aec230381c7cf4",
-   "cat": "DED",
-   "titre": "Bruzzo Dubucq, à la guerre comme à la guerre",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUnVjYmMxYzVwZEVUMUxLZHJ1WlRhSHAtejdvZlRZN2hTdVNiMDA0YlFFMkNyVVQ1ZDk3UVZDTlNIZl83WWVTclc4U3BPSjdyZjZHS0E3eE9mTnNiMzZwMUMwOE5UVGNkT28wYS1QWkFsQTQxMGZNZURqVVJXT1d0cTYzLWhLSHJFMXZWUzgzTF9PdHRYY1c3c0pBTFRaaC1oTVRxSXJFLW5vZzZHaEpmSEtn?oc=5",
-   "resume": "",
-   "source": "DECIDEURS JURIDIQUES",
-   "tags": [],
-   "date": "2026-06-22T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
