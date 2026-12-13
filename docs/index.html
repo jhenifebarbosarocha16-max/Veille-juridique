@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille juridique – Entreprises en difficulté & Sociétés</title>
+<style>
+  :root{
+    --ded:#E8002D; --ded-clair:#FFE3E8; --ded-fonce:#A3001F;
+    --ds:#0057FF;  --ds-clair:#E0EBFF;  --ds-fonce:#003DB3;
+    --fond:#F4F6FB; --carte:#FFFFFF; --texte:#14161F; --doux:#5B6175; --ligne:#E3E6EF;
+    --ombre:0 2px 10px rgba(20,22,31,.07);
+  }
+  body.sombre{
+    --fond:#0E1017; --carte:#181B25; --texte:#ECEEF5; --doux:#9AA0B4; --ligne:#2A2E3B;
+    --ded-clair:#3A0C16; --ds-clair:#0C1A3A; --ombre:0 2px 10px rgba(0,0,0,.4);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:var(--texte);transition:background .2s}
+  header{background:linear-gradient(110deg,var(--ded) 0%,var(--ded) 38%,#7A1FD1 50%,var(--ds) 62%,var(--ds) 100%);color:#fff;padding:28px 20px 70px}
+  .wrap{max-width:1100px;margin:0 auto}
+  h1{margin:0;font-size:clamp(1.4rem,3.4vw,2.1rem);letter-spacing:-.02em}
+  .sous{opacity:.92;margin-top:6px;font-size:.95rem}
+  .maj{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:rgba(255,255,255,.18);padding:5px 12px;border-radius:99px;font-size:.85rem}
+  .point{width:8px;height:8px;border-radius:50%;background:#3DFF8A;box-shadow:0 0 0 0 rgba(61,255,138,.7);animation:pouls 2s infinite}
+  @keyframes pouls{70%{box-shadow:0 0 0 8px rgba(61,255,138,0)}100%{box-shadow:0 0 0 0 rgba(61,255,138,0)}}
+  .haut-droite{float:right;display:flex;gap:8px}
+  .haut-droite button{background:rgba(255,255,255,.2);border:0;color:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;font-size:.9rem}
+  .haut-droite button:hover{background:rgba(255,255,255,.32)}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:-48px}
+  .stat{background:var(--carte);border-radius:16px;padding:16px 18px;box-shadow:var(--ombre);cursor:pointer;border:3px solid transparent;transition:transform .15s,border-color .15s}
+  .stat:hover{transform:translateY(-2px)}
+  .stat .n{font-size:2rem;font-weight:800;line-height:1}
+  .stat .l{color:var(--doux);font-size:.85rem;margin-top:4px}
+  .stat.ded .n{color:var(--ded)} .stat.ds .n{color:var(--ds)}
+  .stat.tout .n{background:linear-gradient(90deg,var(--ded),var(--ds));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat.neuf .n{color:#00B86B}
+  .stat.actif.ded{border-color:var(--ded)} .stat.actif.ds{border-color:var(--ds)} .stat.actif.tout{border-color:#7A1FD1} .stat.actif.neuf{border-color:#00B86B}
+
+  .outils{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px;align-items:center}
+  .outils input,.outils select{background:var(--carte);color:var(--texte);border:1px solid var(--ligne);border-radius:12px;padding:10px 14px;font-size:.95rem}
+  .outils input[type=search]{flex:1;min-width:220px}
+  .pilule{border:1px solid var(--ligne);background:var(--carte);color:var(--texte);border-radius:99px;padding:9px 14px;cursor:pointer;font-size:.9rem}
+  .pilule.on{background:#FFC400;border-color:#FFC400;color:#14161F;font-weight:600}
+  .barre{height:10px;border-radius:99px;overflow:hidden;display:flex;background:var(--ligne);margin-bottom:18px}
+  .barre div{transition:width .4s}
+  .resultat{color:var(--doux);font-size:.88rem;margin-bottom:10px}
+
+  .liste{display:grid;gap:12px}
+  .art{background:var(--carte);border-radius:14px;box-shadow:var(--ombre);padding:16px 18px 14px 22px;position:relative;overflow:hidden;transition:transform .12s,opacity .2s}
+  .art:hover{transform:translateX(3px)}
+  .art::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px}
+  .art.ded::before{background:var(--ded)} .art.ds::before{background:var(--ds)}
+  .art.lu{opacity:.55}
+  .ligne1{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.8rem;color:var(--doux)}
+  .badge{font-weight:800;font-size:.72rem;letter-spacing:.06em;padding:3px 9px;border-radius:6px;color:#fff}
+  .badge.ded{background:var(--ded)} .badge.ds{background:var(--ds)}
+  .nouveau{background:#00D17A;color:#fff;font-weight:800;font-size:.68rem;padding:3px 7px;border-radius:6px;animation:clignote 1.6s infinite}
+  @keyframes clignote{50%{opacity:.55}}
+  .art h3{margin:8px 0 6px;font-size:1.06rem;line-height:1.35}
+  .art h3 a{color:inherit;text-decoration:none}
+  .art.ded h3 a:hover{color:var(--ded)} .art.ds h3 a:hover{color:var(--ds)}
+  .art p{margin:0 0 8px;color:var(--doux);font-size:.92rem;line-height:1.45}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.75rem;padding:3px 9px;border-radius:99px;cursor:pointer;border:0}
+  .art.ded .tag{background:var(--ded-clair);color:var(--ded)} .art.ds .tag{background:var(--ds-clair);color:var(--ds)}
+  body.sombre .art.ded .tag{color:#FF6B85} body.sombre .art.ds .tag{color:#6B9BFF}
+  .actions{position:absolute;top:12px;right:12px;display:flex;gap:4px}
+  .actions button{background:none;border:0;cursor:pointer;font-size:1.15rem;padding:4px;border-radius:8px;opacity:.5;filter:grayscale(1)}
+  .actions button:hover,.actions button.on{opacity:1;filter:none}
+  .vide{text-align:center;padding:60px 20px;color:var(--doux)}
+  .plus{display:block;margin:18px auto;padding:12px 26px;border-radius:12px;border:0;background:linear-gradient(90deg,var(--ded),var(--ds));color:#fff;font-weight:700;cursor:pointer}
+  .plus[hidden]{display:none}
+  footer{color:var(--doux);font-size:.8rem;text-align:center;padding:30px 10px}
+  details.flux{margin-top:8px} details.flux li.ko{color:var(--ded)}
+  @media (max-width:600px){.haut-droite{float:none;margin-bottom:12px}.art{padding-right:70px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="haut-droite">
+      <button id="btnTheme" title="Mode sombre">🌙</button>
+      <button id="btnToutLu" title="Tout marquer comme lu">✔ Tout lu</button>
+    </div>
+    <h1>⚖️ Veille juridique</h1>
+    <div class="sous"><b style="background:#fff;color:var(--ded);padding:1px 8px;border-radius:6px">DED</b> Droit des entreprises en difficulté &nbsp;·&nbsp; <b style="background:#fff;color:var(--ds);padding:1px 8px;border-radius:6px">DS</b> Droit des sociétés</div>
+    <div class="maj"><span class="point"></span><span id="maj">—</span></div>
+  </div>
+</header>
+
+<main class="wrap" style="padding:0 16px">
+  <div class="stats">
+    <div class="stat tout actif" data-cat="tout"><div class="n" id="nTout">0</div><div class="l">Tous les articles</div></div>
+    <div class="stat ded" data-cat="DED"><div class="n" id="nDED">0</div><div class="l">🔴 Entreprises en difficulté</div></div>
+    <div class="stat ds" data-cat="DS"><div class="n" id="nDS">0</div><div class="l">🔵 Droit des sociétés</div></div>
+    <div class="stat neuf" data-cat="neuf"><div class="n" id="nNeuf">0</div><div class="l">✨ Nouveaux depuis ma visite</div></div>
+  </div>
+
+  <div class="outils">
+    <input type="search" id="q" placeholder="🔎 Rechercher (ex. : sauvegarde accélérée, SAS, abus de majorité…)">
+    <select id="periode">
+      <option value="0">Toute la période</option>
+      <option value="1">Dernières 24 h</option>
+      <option value="7">7 derniers jours</option>
+      <option value="30" selected>30 derniers jours</option>
+      <option value="90">3 mois</option>
+    </select>
+    <select id="source"><option value="">Toutes les sources</option></select>
+    <select id="tri"><option value="recent">Plus récents</option><option value="ancien">Plus anciens</option><option value="source">Par source</option></select>
+    <button class="pilule" id="btnFav">⭐ Favoris</button>
+    <button class="pilule" id="btnNonLu">👁 Non lus</button>
+  </div>
+
+  <div class="barre" title="Répartition DED / DS"><div id="barDED" style="background:var(--ded)"></div><div id="barDS" style="background:var(--ds)"></div></div>
+  <div class="resultat" id="resultat"></div>
+  <div class="liste" id="liste"></div>
+  <button class="plus" id="plus" hidden>Afficher plus</button>
+
+  <footer>
+    Page régénérée automatiquement · les favoris et articles lus sont mémorisés dans ce navigateur.
+    <details class="flux"><summary>État des sources</summary><ul id="etatFlux" style="text-align:left;display:inline-block"></ul></details>
+  </footer>
+</main>
+
+<script>
+const INTEGRE = {"maj": null, "flux": [], "articles": []};
+const LS = k => "veilleJur_" + k;
+const charge = (k, d) => { try { return JSON.parse(localStorage.getItem(LS(k))) ?? d; } catch { return d; } };
+const sauve = (k, v) => localStorage.setItem(LS(k), JSON.stringify(v));
+
+let donnees = INTEGRE || { maj: null, articles: [], flux: [] };
+let favoris = new Set(charge("fav", [])), lus = new Set(charge("lus", []));
+const derniereVisite = charge("visite", null);
+sauve("visite", new Date().toISOString());
+const etat = { cat: "tout", fav: false, nonLu: false, limite: 40 };
+const $ = id => document.getElementById(id);
+const echap = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const sansAcc = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const estNeuf = a => derniereVisite && a.ajoute > derniereVisite;
+
+function quand(iso) {
+  const d = new Date(iso), s = (Date.now() - d) / 1000;
+  if (s < 3600) return `il y a ${Math.max(1, Math.round(s / 60))} min`;
+  if (s < 86400) return `il y a ${Math.round(s / 3600)} h`;
+  if (s < 7 * 86400) return `il y a ${Math.round(s / 86400)} j`;
+  return d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
+}
+
+function filtrer() {
+  const q = sansAcc($("q").value.trim()), jours = +$("periode").value, src = $("source").value;
+  const min = jours ? Date.now() - jours * 86400e3 : 0;
+  let r = donnees.articles.filter(a =>
+    (etat.cat === "tout" || (etat.cat === "neuf" ? estNeuf(a) : a.cat === etat.cat)) &&
+    (!etat.fav || favoris.has(a.id)) && (!etat.nonLu || !lus.has(a.id)) &&
+    (!src || a.source === src) && (!min || new Date(a.date) >= min) &&
+    (!q || sansAcc(`${a.titre} ${a.resume} ${a.source} ${(a.tags || []).join(" ")}`).includes(q)));
+  const t = $("tri").value;
+  r.sort((a, b) => t === "ancien" ? a.date.localeCompare(b.date) : t === "source" ? a.source.localeCompare(b.source) || b.date.localeCompare(a.date) : b.date.localeCompare(a.date));
+  return r;
+}
+
+function afficher() {
+  const A = donnees.articles, nDED = A.filter(a => a.cat === "DED").length, nDS = A.length - nDED;
+  $("nTout").textContent = A.length; $("nDED").textContent = nDED; $("nDS").textContent = nDS;
+  $("nNeuf").textContent = A.filter(estNeuf).length;
+  $("barDED").style.width = (A.length ? nDED / A.length * 100 : 50) + "%";
+  $("barDS").style.width = (A.length ? nDS / A.length * 100 : 50) + "%";
+  document.querySelectorAll(".stat").forEach(s => s.classList.toggle("actif", s.dataset.cat === etat.cat));
+  $("maj").textContent = donnees.maj ? "Mise à jour " + quand(donnees.maj) + " · " + new Date(donnees.maj).toLocaleString("fr-FR") : "En attente de la première collecte";
+
+  const r = filtrer();
+  $("resultat").textContent = `${r.length} article${r.length > 1 ? "s" : ""} affiché${r.length > 1 ? "s" : ""}`;
+  $("liste").innerHTML = r.length ? r.slice(0, etat.limite).map(a => {
+    const c = a.cat.toLowerCase();
+    return `<article class="art ${c} ${lus.has(a.id) ? "lu" : ""}" data-id="${a.id}">
+      <div class="actions">
+        <button data-act="fav" class="${favoris.has(a.id) ? "on" : ""}" title="Favori">⭐</button>
+        <button data-act="lu" class="${lus.has(a.id) ? "on" : ""}" title="Marquer lu / non lu">✅</button>
+      </div>
+      <div class="ligne1"><span class="badge ${c}">${a.cat}</span>${estNeuf(a) ? '<span class="nouveau">NOUVEAU</span>' : ""}
+        <span>📰 ${echap(a.source)}</span><span>🕒 ${quand(a.date)}</span></div>
+      <h3><a href="${echap(a.lien)}" target="_blank" rel="noopener" data-act="ouvrir">${echap(a.titre)}</a></h3>
+      ${a.resume ? `<p>${echap(a.resume)}</p>` : ""}
+      <div class="tags">${(a.tags || []).map(t => `<button class="tag" data-tag="${echap(t)}">#${echap(t)}</button>`).join("")}</div>
+    </article>`;
+  }).join("") : `<div class="vide">🤷 Aucun article ne correspond à ces filtres.</div>`;
+  $("plus").hidden = r.length <= etat.limite;
+}
+
+function remplirSources() {
+  const sel = $("source"), cur = sel.value;
+  const srcs = [...new Set(donnees.articles.map(a => a.source))].sort((a, b) => a.localeCompare(b));
+  sel.innerHTML = `<option value="">Toutes les sources (${srcs.length})</option>` + srcs.map(s => `<option>${echap(s)}</option>`).join("");
+  sel.value = srcs.includes(cur) ? cur : "";
+  $("etatFlux").innerHTML = (donnees.flux || []).map(f => `<li class="${f.ok ? "" : "ko"}">${f.ok ? "✅" : "❌"} ${echap(f.nom)} ${f.ok ? `— ${f.lus} lus, ${f.nouveaux} nouveaux` : "— " + echap(f.erreur)}</li>`).join("");
+}
+
+// ---- interactions
+document.querySelectorAll(".stat").forEach(s => s.onclick = () => { etat.cat = s.dataset.cat; etat.limite = 40; afficher(); });
+["q", "periode", "source", "tri"].forEach(id => $(id).addEventListener("input", () => { etat.limite = 40; afficher(); }));
+$("btnFav").onclick = e => { etat.fav = !etat.fav; e.currentTarget.classList.toggle("on", etat.fav); afficher(); };
+$("btnNonLu").onclick = e => { etat.nonLu = !etat.nonLu; e.currentTarget.classList.toggle("on", etat.nonLu); afficher(); };
+$("plus").onclick = () => { etat.limite += 40; afficher(); };
+$("btnToutLu").onclick = () => { filtrer().forEach(a => lus.add(a.id)); sauve("lus", [...lus]); afficher(); };
+$("btnTheme").onclick = () => { const s = document.body.classList.toggle("sombre"); sauve("sombre", s); $("btnTheme").textContent = s ? "☀️" : "🌙"; };
+if (charge("sombre", false)) { document.body.classList.add("sombre"); $("btnTheme").textContent = "☀️"; }
+
+$("liste").addEventListener("click", e => {
+  const art = e.target.closest(".art"); if (!art) return;
+  const id = art.dataset.id, tag = e.target.dataset.tag, act = e.target.dataset.act;
+  if (tag) { $("q").value = tag; afficher(); return; }
+  if (act === "fav") { favoris.has(id) ? favoris.delete(id) : favoris.add(id); sauve("fav", [...favoris]); }
+  else if (act === "lu") { lus.has(id) ? lus.delete(id) : lus.add(id); sauve("lus", [...lus]); }
+  else if (act === "ouvrir") { lus.add(id); sauve("lus", [...lus]); }
+  else return;
+  afficher();
+});
+
+// ---- mise à jour automatique : relit news.json toutes les 15 min (si la page est servie en ligne)
+async function rafraichir() {
+  if (location.protocol === "file:") return;
+  try {
+    const r = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) return;
+    const d = await r.json();
+    if (d.maj !== donnees.maj) { donnees = d; remplirSources(); afficher(); }
+  } catch { /* hors ligne : on garde les données intégrées */ }
+}
+remplirSources(); afficher(); rafraichir();
+setInterval(rafraichir, 15 * 60e3);
+setInterval(() => $("maj").textContent && afficher(), 60e3 * 5);
+</script>
+</body>
+</html>
