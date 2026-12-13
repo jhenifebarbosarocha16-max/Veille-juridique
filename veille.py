@@ -129,7 +129,11 @@ def classer(article, regles, indice):
     if scores[meilleur] == 0:
         return None, [], 0
     tags = sorted(set(trouves["DED"] + trouves["DS"]), key=str.lower)[:8]
-    return meilleur, tags, sum(len(v) for v in trouves.values())
+    forts = [m for m in tags if m.lower() not in FAIBLES]
+    return meilleur, tags, len(forts)
+
+
+FAIBLES = set()  # mots trop généraux pour suffire seuls (rempli depuis config.json)
 
 
 def cle_titre(t: str) -> str:
@@ -147,6 +151,15 @@ def main():
     sortie = Path(args.sortie)
     sortie.mkdir(parents=True, exist_ok=True)
     regles = {cat: compiler(m) for cat, m in cfg["mots_cles"].items()}
+    FAIBLES.update(m.lower() for m in cfg.get("mots_faibles", []))
+    exclues = {x.lower() for x in cfg.get("sources_exclues", [])}
+
+    def pertinent(art, indice="auto"):
+        """Catégorie si l'article est pertinent, sinon None : il faut au moins un mot-clé « fort »."""
+        if art["source"].lower() in exclues:
+            return None, []
+        cat, tags, nb_forts = classer(art, regles, indice)
+        return (cat, tags) if cat and nb_forts else (None, [])
 
     # historique
     fichier_json = sortie / "news.json"
@@ -154,7 +167,10 @@ def main():
     if fichier_json.exists():
         try:
             for a in json.loads(fichier_json.read_text(encoding="utf-8")).get("articles", []):
-                ancien[a["id"]] = a
+                cat, tags = pertinent(a)  # les changements de config.json s'appliquent aussi à l'historique
+                if cat:
+                    a["cat"], a["tags"] = cat, tags
+                    ancien[a["id"]] = a
         except (ValueError, KeyError):
             print("! news.json illisible, on repart de zéro", file=sys.stderr)
 
@@ -170,8 +186,8 @@ def main():
             continue
         gardes = 0
         for art in lus:
-            cat, tags, nb = classer(art, regles, flux.get("categorie", "auto"))
-            if cat is None or (flux.get("filtrer") and nb == 0):
+            cat, tags = pertinent(art, flux.get("categorie", "auto"))
+            if cat is None:
                 continue
             ident = hashlib.sha1(art["lien"].encode()).hexdigest()[:16]
             kt = cle_titre(art["titre"])

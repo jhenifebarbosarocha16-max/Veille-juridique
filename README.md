@@ -38,9 +38,12 @@ Pour l'automatiser : planificateur de tâches (Windows) ou `crontab -e` (Mac/Lin
 
 ## Personnaliser
 Dans `config.json` :
-- ajoutez un flux : `{"nom": "...", "categorie": "DED" | "DS" | "auto", "filtrer": true, "url": "https://.../feed"}`
-- `filtrer: true` ne garde que les articles contenant au moins un mot-clé ;
+- ajoutez un flux : `{"nom": "...", "categorie": "DED" | "DS" | "auto", "url": "https://.../feed"}`
+- un article n'est gardé que s'il contient au moins un mot-clé « fort » (pas dans `mots_faibles`) ;
+- `mots_faibles` : mots trop généraux pour suffire seuls (associé, dirigeant, fusion…) ;
+- `sources_exclues` : noms de sources à ignorer, ex. `["Nom du site"]` ;
 - complétez les listes `mots_cles.DED` et `mots_cles.DS` (les sigles en MAJUSCULES sont sensibles à la casse) ;
+- les changements de mots-clés s'appliquent aussi aux articles déjà collectés ;
 - `jours_conserves` : durée de l'historique (180 jours par défaut).
 
 Une source en panne n'arrête pas les autres : elle apparaît en ❌ dans « État des sources ».
