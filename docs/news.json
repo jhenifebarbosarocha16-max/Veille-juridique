@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T15:51+00:00",
+ "maj": "2026-12-13T18:11+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -29,7 +29,7 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 4
+   "nouveaux": 5
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -39,8 +39,9 @@
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -1397,6 +1398,23 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "90b969f11b94fd7a",
+   "cat": "DS",
+   "titre": "La clause de préemption en droit des sociétés (statuts et pactes d'associés de SAS et SARL) : conditions d'exercice, notification du projet de cession, purge du droit et sanctions de la violation (2022-2026)",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc09rNU9MZVdYYkdvT0xVOEJKbnZTV1Z0VUw4bDhkeXpuSU8zS0NPSlRPb1RENEhHRkNqRWlnWDVDazRDU2RGWHpRdHI0RFNacjVvZ1BpUG1wcTVYQ0gzbHItOUFyQV9lb2VRTFdwS3R0bkh6M0toOUl5TVc5d29RQ3ZUX1BhTExhcE8yejFldXZBM2ZjYmxGbktjNDFpdDFkOUhZVlRVX01MajZCM1E4d2FFZWtRTmIwNVR4VVlLTElBa0U?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "droit des sociétés",
+    "SARL",
+    "SAS",
+    "statuts"
+   ],
+   "date": "2026-08-20T07:00+00:00",
+   "ajoute": "2026-12-13T18:11+00:00"
+  },
+  {
    "id": "5b2526e86b26f35a",
    "cat": "DS",
    "titre": "Le pacte d'associés dans les sociétés civiles immobilières (SCI) : validité, exécution forcée et jurisprudence récente",
@@ -1478,6 +1496,19 @@
    ],
    "date": "2026-08-13T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "1ae16deba1f8c3ea",
+   "cat": "DS",
+   "titre": "L'abus de majorité à l'épreuve des augmentations de capital…",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb2plSnVKMFB4YkpHM1Ixdkt0UDE4VVItOTBMcGZHVmpmUHBZcUVSbGpVcV9kZ3B5WHZjRWFEQVBlZmdzZEpSUkZoZFRoRThWbUJPOWIxX3JjNXBIWTFXTktLZmI5RjRGaFZXOXh5eXhwdUFqZ0d5RWowRl9reXVvemNRNmpsTGVPVF9MUk1QQXlwYzIyQ3BxdkJMd2hUdmswemczVGtCR0k3WHVHR1Vzdmo1N3d5Z0dBU0wxeXlRVjU0ZXRXMFhKSExMX2hCM1ZkSGJDeE5HdlJYSEtKQnY0b1lqbkstTldVczJfNGxOaEhJVHJOT1prX3luT0ZqaUNVQVFIbVVPcWFYX29NeWt2ci1ELXo?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "abus de majorité"
+   ],
+   "date": "2026-08-12T07:00+00:00",
+   "ajoute": "2026-12-13T18:11+00:00"
   },
   {
    "id": "cf7c0ec10fb90dc1",
