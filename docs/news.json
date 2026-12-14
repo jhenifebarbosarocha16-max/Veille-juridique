@@ -1,28 +1,29 @@
 {
- "maj": "2026-12-14T07:11+00:00",
+ "maj": "2026-12-14T12:52+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 40
+   "nouveaux": 41
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 89,
+   "lus": 87,
    "nouveaux": 69
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 62
+   "nouveaux": 63
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 19
   },
   {
    "nom": "Google Actu – Droit des sociétés",
@@ -34,7 +35,7 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 31
+   "nouveaux": 30
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -270,6 +271,21 @@
    ],
    "date": "2026-11-25T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "c613cf9f9260c16f",
+   "cat": "DED",
+   "titre": "Mandat ad hoc : confidentialité, durée et rémunération, ce que le dirigeant d'une entreprise en difficulté doit savoir",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXUxY25EUkR0SjZTRHpidldma0cxY1VuRklycGhCSUNJQ2wtUnF2aFlsMUctOGlfelhjQ2VGTldhcklmRGN1SGdjMWRIQTFBTFlVQlVZVTlBaklwMGNTUHJnc2Y3OGpFb1Q4MHFWM2l5bmZ4LTZVZUxJR1pyVUk4NkRBVlNwdF9fUmxjdDM5NFo2YXh0WTdpZWVraHZ5VHFibzRRMm40Nk9KZw?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "dirigeant",
+    "entreprise en difficulté",
+    "mandat ad hoc"
+   ],
+   "date": "2026-11-25T08:00+00:00",
+   "ajoute": "2026-12-14T12:52+00:00"
   },
   {
    "id": "e2e3ff01e409a1f5",
@@ -530,6 +546,19 @@
    ],
    "date": "2026-11-06T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "74dc4bcd545518e0",
+   "cat": "DED",
+   "titre": "GiFi en redressement judiciaire : des magasins laissent place à Grand Frais",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUjAtaUhrUnV6YjZqaXIza1dlRHlvbnZMYWoxN3pqRVNlRjBXYXFCeTVsRjRhRU12M2V2OUl3X1FZYXNfUEF3cF9kRURuOWhuQlQtVzRGYXVWVWExYWNleFRIeUdlQ0pqcmMyVkF6bEZ6aFZFdkxBSXhYWmtXOEZSVWxsNDNrdi1pTUk4cmVUYWVNalE?oc=5",
+   "resume": "",
+   "source": "Enerzine",
+   "tags": [
+    "redressement judiciaire"
+   ],
+   "date": "2026-11-05T08:00+00:00",
+   "ajoute": "2026-12-14T12:52+00:00"
   },
   {
    "id": "2fb2d4d575c67a2d",
@@ -1096,6 +1125,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "99cd16f2f6322398",
+   "cat": "DS",
+   "titre": "Les participations croisées en droit des sociétés",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWEhOLUtxR1Z1UURHZnBZM2J5dnM5UFEtN18tdGpkQi1kUVUzS29qQm5OQ3JXUl9Vd0RjTmMxVEJPRklKQTNaYXJfNnk5NlFDNW14SnkydUVZYUdzVnp1WWMxQnB6WGZBUjBwRVppdnFOd1FSamRPY1N0MVFFaTl5UmIyUjJzbEpEcWRZRnh6RDZjX2pkbVAyQ216LVozeTd5U2JSREx1YTBOQ3NhMXpvMFRQTUxfS2xOU19nZTg3N3lPdENqWEg2Y3NkNklxNUpYc240VG04RXhnbUtmUm04S0pGN0paRzFBMmJESl82UEU?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-09-13T07:00+00:00",
+   "ajoute": "2026-12-14T12:52+00:00"
+  },
+  {
    "id": "0471b162dda6810f",
    "cat": "DS",
    "titre": "La révocation du liquidateur amiable en droit des sociétés",
@@ -1560,6 +1602,19 @@
    ],
    "date": "2026-08-10T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "7f52663a6d880326",
+   "cat": "DED",
+   "titre": "L'extension de la procédure collective pour confusion des patrimoines ou fictivité : l'unité patrimoniale au service du gage commun des créanciers (2023-2026)",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbXRpd0dBRWZKNVZXQ3dSRFRYbHdQZ2ZMbGJId0xZdjJXRmRLQ1Zla2hQeWRkcVVSU0x6TUZVN0NPQzBIVTZRN0pLOGVMcGJUXzQtdFI0YTVjSlVrLVpIYU1wNFY2djNvd2EtUmx5SWZRRUk1RVlURF9wVkNWanFhY3lNZVlkUWlHUktMNlBYemduNHFiQWFrcllJQ2hRUElHd1JacldKekp3bFBXNTlYSWV2RzhUOEdDY1U2eG9kN21GTFhVTFZLNVA0Q3RqMU9BNmNaRGYtRE80NGpPRUxPTTV2RUhMV1RiR3lmM3VpQQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "procédure collective"
+   ],
+   "date": "2026-08-09T07:00+00:00",
+   "ajoute": "2026-12-14T12:52+00:00"
   },
   {
    "id": "a2fefd5395f5e9f4",
