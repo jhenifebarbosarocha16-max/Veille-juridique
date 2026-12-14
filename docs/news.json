@@ -1,16 +1,16 @@
 {
- "maj": "2026-12-13T18:11+00:00",
+ "maj": "2026-12-14T07:11+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 39
+   "nouveaux": 40
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 87,
+   "lus": 89,
    "nouveaux": 69
   },
   {
@@ -21,9 +21,8 @@
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": true,
-   "lus": 50,
-   "nouveaux": 18
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Droit des sociétés",
@@ -35,13 +34,13 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 29
+   "nouveaux": 31
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 45
+   "nouveaux": 46
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -57,6 +56,19 @@
   }
  ],
  "articles": [
+  {
+   "id": "ccb75717ab4afd72",
+   "cat": "DS",
+   "titre": "Clause de changement de contrôle en SAS : que faire si la holding d’un cofondateur est vendue",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUkF5Um5Genp3MDlpTmhHeVdqWGEyekc3bnRlZVdhNTZ4V3llbUs4X3NPLTVVWU5ieVFwS0swTjlnSDlCWVQ4b3FEYkZHQ2wxRVBvOEF2b1h4eUVONmtleEh0SEdXcktSTWYtclN2Q09ncE1SUnRkN2JoaWVRanpIR2lZZjhOSk5oOUE?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "SAS"
+   ],
+   "date": "2026-12-13T15:15+00:00",
+   "ajoute": "2026-12-14T07:11+00:00"
+  },
   {
    "id": "ed2efae12f3d6da0",
    "cat": "DED",
@@ -1590,6 +1602,20 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "593bdb6f6841c1bc",
+   "cat": "DS",
+   "titre": "La nullité de l'assemblée générale de SCI pour défaut de convocation : formalisme légal, sanctions et enjeux de prescription (2024-2026)",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZkgtMjJhMDJDcnNJMWJuN09NT01SMWx6X0gxZnRDdjlIMzNzNHhOODNGcERIVF9JRHVsMnRUWnVsb1Rmc0l5RTBiSmFvS0g1T21jNFRiMERkWUxuelRCWDRuMUlaTHN3SmRVRnZudjFsVzVlQWV5WmFFYVpNTHpFNQ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "assemblée générale",
+    "SCI"
+   ],
+   "date": "2026-07-29T07:00+00:00",
+   "ajoute": "2026-12-14T07:11+00:00"
+  },
+  {
    "id": "3de8f674e5a19e88",
    "cat": "DED",
    "titre": "Annoncer la fin d’un concurrent en liquidation judiciaire et de ses produits peut constituer un dol",
@@ -1830,6 +1856,19 @@
    ],
    "date": "2026-07-02T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "e3522590d694abf0",
+   "cat": "DED",
+   "titre": "Procédures collectives : la Cour de cassation réaffirme la rigidité du passif",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpnMEFUNmNPcG1GTWJ4S0JQbzdob3lxcGJGMVljeGhJTEstbHowVkg1U1V1TWZpMVdFT3N6NkQtNGdYcmQwenFvY1R3MWt5czJfcFhkUVJvbE9ldUVQVi1mWHJRRXp1RWdmM0xIbm1yZDgteWRVVXdSU2VmM1Y5VjhLNU1kWXNTaE1GSUNZbHBpNUF2R3pHemZRRQ?oc=5",
+   "resume": "",
+   "source": "JSS.fr",
+   "tags": [
+    "procédures collectives"
+   ],
+   "date": "2026-07-01T05:04+00:00",
+   "ajoute": "2026-12-14T07:11+00:00"
   },
   {
    "id": "7d0e22a65d3ed32a",
