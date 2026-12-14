@@ -1,16 +1,16 @@
 {
- "maj": "2026-12-14T12:52+00:00",
+ "maj": "2026-12-14T18:30+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 41
+   "nouveaux": 39
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 87,
+   "lus": 89,
    "nouveaux": 69
   },
   {
@@ -23,7 +23,7 @@
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 19
+   "nouveaux": 18
   },
   {
    "nom": "Google Actu – Droit des sociétés",
@@ -53,10 +53,36 @@
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 0
+   "nouveaux": 1
   }
  ],
  "articles": [
+  {
+   "id": "1a1f89e4718f82b9",
+   "cat": "DS",
+   "titre": "Bornes de recharge en copropriété : comment le « droit à la prise » piège les syndics et redistribue le pouvoir en assemblée générale. Par Manuel Raison, Avocat.",
+   "lien": "https://www.village-justice.com/articles/bornes-recharge-copropriete-comment-droit-prise-piege-les-syndics-redistribue,60629.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "resume": "Pensé par le législateur pour accélérer l'électrification des parcs de stationnement résidentiels, le « droit à la prise » bouleverse les réflexes habituels du droit de la copropriété. En substituant à l'autorisation préalable de l'assemblée générale un mécanisme d'opposition judiciaire enfermé dans des délais couperets, les articles L113-16 et R113-6 et suivants du Code de la construction et de l",
+   "source": "Village de la Justice",
+   "tags": [
+    "assemblée générale"
+   ],
+   "date": "2026-12-14T18:30+00:00",
+   "ajoute": "2026-12-14T18:30+00:00"
+  },
+  {
+   "id": "5b8de82e925283dd",
+   "cat": "DS",
+   "titre": "SARL : la détention d'un compte courant par personne interposée est risquée",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeEFHN3BoY2NFSWNDdjJaVWxFSTdHdjlJbkVGNmU0X0pISlUwR1dCc2w1MzA0YmZVdVNWLU5FNnhWNUhBTkxsdTJsVWlHT2JidWFjRXRMRHdVTEhlejN4c2Q5TTNseUdFU1Nkd3hzOHpoN3BmbUdwQWlJRU1LRnY0bWY3SFpLaHBPWWdpYkRzYkkxZWxoSVJualZNX2dYSGFwOXFBMUFWZFB3WVBGbTZ4cVN6R0hpa1B1QlUwRTcxajZUdw?oc=5",
+   "resume": "",
+   "source": "Revue Fiduciaire",
+   "tags": [
+    "SARL"
+   ],
+   "date": "2026-12-14T15:00+00:00",
+   "ajoute": "2026-12-14T18:30+00:00"
+  },
   {
    "id": "ccb75717ab4afd72",
    "cat": "DS",
@@ -300,6 +326,19 @@
    ],
    "date": "2026-11-24T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "9bfd0ab4989ba13e",
+   "cat": "DED",
+   "titre": "Prix de cession séquestré : effet de la liquidation judiciaire du cédant",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWHN3dzVZMldFUzQ4UnkxWnRZZzc0WW4tOGRKaTBBenRiTVMyUVI5VEpnR2VCMkFMT0VqYnV6ZUxNX3ZFc2IwZVhkZVNjS3lOb1JLN2pGZDhkUGZuczdPTURHdjJDREVCVy1lb3pxX09tNzJpcG5Cb2g2Y2pJZWFxdXI5dkNzQ1JpMWc3SW1BNkdZeDF2WGFKTFppTDIwRHBzRmlVZC16VVI3QTNSaXduN25IamE2eHkyY3FVeDlyYW1QaG0tUXJRanREZGM0Yk1BeW5pcWs2M1dBMFotV2pmX0hn?oc=5",
+   "resume": "",
+   "source": "Le Monde du Droit",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-14T18:30+00:00"
   },
   {
    "id": "4828a593effea126",
@@ -1911,6 +1950,21 @@
    ],
    "date": "2026-07-02T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "ef37e1a6b9d35431",
+   "cat": "DS",
+   "titre": "La clause d’inaliénabilité dans les statuts de SAS et les pactes d’ associés",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXN2THoxbkRydXJEa3lZYzJKVHZ2UUtLeDhxT1pMcDNmYXh4M0M1YjZGcTBhaHEybDhKbF9KXzM0dlJxaGtibGFXQm5uLXN5X1dPcVVJLUxMSWZ1OXBYRGJadXBTUXZxVWU4Yy1TVG5pVG05UW0xWGdBTFQ4cU9jYXVZSkxNc0FQUW02dHRBcXRhNUlVM3J6aXRJVGxYT3c?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "SAS",
+    "statuts"
+   ],
+   "date": "2026-07-02T07:00+00:00",
+   "ajoute": "2026-12-14T18:30+00:00"
   },
   {
    "id": "e3522590d694abf0",
