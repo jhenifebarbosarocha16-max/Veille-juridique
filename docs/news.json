@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-14T18:30+00:00",
+ "maj": "2026-12-15T06:47+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 39
+   "nouveaux": 38
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 89,
-   "nouveaux": 69
+   "lus": 88,
+   "nouveaux": 67
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -29,19 +29,18 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 5
+   "nouveaux": 9
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
-   "ok": true,
-   "lus": 76,
-   "nouveaux": 30
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 46
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -53,7 +52,7 @@
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 1
+   "nouveaux": 0
   }
  ],
  "articles": [
@@ -95,6 +94,20 @@
    ],
    "date": "2026-12-13T15:15+00:00",
    "ajoute": "2026-12-14T07:11+00:00"
+  },
+  {
+   "id": "c60f00a3a13f3751",
+   "cat": "DS",
+   "titre": "N'est pas nul l'engagement pris par un gérant de SARL en violation flagrante de l'intérêt social",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTUpBZHJHejB0MHN1NVpjYWhaQi00S3VTakJBUEdTSm8tNTNoMTBueHVXRmpxOUFKQWROMEhPNzVUcmFobjhhZjctRnZLSkNfRllYdC1rekJRenk0amZMWTZGWXNYY2xFaE5GbGR0a2RyNk1IYURGQmM1S1NEYklTM2FRdHhtRHNxVkZ5WEp5ZkhKVC1nNDRiS09PaFdpdHQ2TWRkR0pkdllRNk5UeUtzTVIwOFA5ZHgzekRWUTFvMFM3Q0Z5TWY0cVlvSmFxbDlsSTNHV215aEhLNzI1a2Q2NGFScnJZMFdPSE0zeTVGM2M3MFk1ZTlv?oc=5",
+   "resume": "",
+   "source": "Open Lefebvre Dalloz",
+   "tags": [
+    "gérant",
+    "SARL"
+   ],
+   "date": "2026-12-07T18:19+00:00",
+   "ajoute": "2026-12-15T06:47+00:00"
   },
   {
    "id": "ed2efae12f3d6da0",
@@ -1025,6 +1038,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "4f5ba080a782bdba",
+   "cat": "DS",
+   "titre": "La convention de croupier en droit des sociétés : l’association occulte face aux exigences de l'affectio societatis",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmlTY3pKUi1Vd08yWVl1TGdjYlV6ckctTklmRWJSUjJGVmt0VXN5TnJuYjlER0NpSEdLTmFFRk9nbEZYQXg5aThzVnpsUHlDSVRwQmNpd0x3WktxTW85VmxobUp0ZDlXZDE2SlhYaFdqckUwZW0xbTUtVTdOLWRzU3RJX3VyTW5hR3pIQ2NWa3hxQkdwZWhRTTJZQ3pWVG1vVDhhZGhUZWxhWEsxdkozTXFKQWlWLTFWRzdhUlpYOVY?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-09-21T07:00+00:00",
+   "ajoute": "2026-12-15T06:47+00:00"
+  },
+  {
    "id": "51f338058eaa6c50",
    "cat": "DED",
    "titre": "Cessation des paiements : déposer le bilan dans les 45 jours, demander une conciliation et éviter la faute du dirigeant en 2026",
@@ -1384,6 +1410,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "14634a330ed68e97",
+   "cat": "DED",
+   "titre": "Holding et filiale en difficulté : une convention de trésorerie suffit-elle à étendre la liquidation judiciaire",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRwclhxYzFWMXhhVlBTOHJ2TUZpcHV3eER4aVdaTTdEU0c0c2VXcTB1dlhzaGp3b0tDSzdBQ1lDSjRMdEYzQmVQQW41S0NUQkRqLVhQNDZZNVpTZUdmQkIwOGxVMnNuT1FoUjR1Vy1LaHNYS2pkYVlPSC1vVTdpUUZfenllaWdCdTRyMUVxa2JqVVEtLWVmdUU0bmVic0o4R0tWajZXaDA4QUZaOXJpRE5IZlJNUTlv?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-08-29T07:00+00:00",
+   "ajoute": "2026-12-15T06:47+00:00"
+  },
+  {
    "id": "96aeb2a01d93a2d2",
    "cat": "DS",
    "titre": "Les conventions de vote en droit des sociétés : validité",
@@ -1409,6 +1448,20 @@
    ],
    "date": "2026-08-28T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "16b1c3f8b2c9497c",
+   "cat": "DS",
+   "titre": "La clause léonine en droit des sociétés : pactes d'associés",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXRhcUtkYUFydVZWRk5mTnhWT1Y3TWZqVGxDaVltVnFDdGdieEdBNUZMLWpTOUFLeE5LN2EzNUFpb2xHQ0tySFVVOThvdndSczZVZnMySWhQbkFuN3lXaklGRHd5U0x1UVdzUUlEc1FrMnRqa3EwSjBfMzZFdjFCS1ZHYWxNcUlXNXdaeF9TSE53dnpiaUVQT3lxZG8zTmJVdEc5TklYZXV4OEVaa1BEUlpueGhZeHNHWDl0UG9SU2ZuUXQ1?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "droit des sociétés"
+   ],
+   "date": "2026-08-28T07:00+00:00",
+   "ajoute": "2026-12-15T06:47+00:00"
   },
   {
    "id": "76abb5d03a64c8a7",
@@ -1978,6 +2031,19 @@
    ],
    "date": "2026-07-01T05:04+00:00",
    "ajoute": "2026-12-14T07:11+00:00"
+  },
+  {
+   "id": "1322365fa11dbda3",
+   "cat": "DED",
+   "titre": "Entreprise en difficulté en 2026 : que faire depuis la fin de la procédure de sortie de crise ?",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTBaMjJ4dWRmU1FmdzV2VUFuLVF4ME9sVEhNM19RdDZLYXE2TG5LYTlPazBKY1oxb0k2RzdVYkk3djJ1cXdHZy0zS2lzY0JhZmRqZFF5OGJlWjUyaEhINUpFNkN0YkZxaHh3ZWpEa08zSnI0NWZhMjZudU1hbmJKZUZCVkhpbFVjRHFHZE9QOUhNUXJrUjJfWVh3aUhhdGRTOElzajFzUFF1aXJhSDFsdA?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "entreprise en difficulté"
+   ],
+   "date": "2026-06-29T07:00+00:00",
+   "ajoute": "2026-12-15T06:47+00:00"
   },
   {
    "id": "7d0e22a65d3ed32a",
