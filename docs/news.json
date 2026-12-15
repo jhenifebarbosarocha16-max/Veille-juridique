@@ -1,23 +1,22 @@
 {
- "maj": "2026-12-15T06:47+00:00",
+ "maj": "2026-12-15T12:40+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 38
+   "nouveaux": 40
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
    "lus": 88,
-   "nouveaux": 67
+   "nouveaux": 68
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 63
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,18 +28,18 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 9
+   "nouveaux": 4
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 76,
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 45
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -148,6 +147,19 @@
    ],
    "date": "2026-12-04T09:16+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "46994553d26e52df",
+   "cat": "DS",
+   "titre": "Les déplacés climatiques. Quand le changement climatique bouleverse le droit des sociétés",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnoyOFZBV3NUU3JFVjFGSlJVVDY4TEcyVGVRQkFfcWVhenBtOGY4UHJDZXVIekN3ZEJIVUtkQnhGMmtOdkhRdHRsSFBqaWZGbWt1S1dkTk8wYnR2ZlE0cXBEVHc5eFd2UDdBWGp6YXBlVkNscVJmWmEwS2VxbWJJN1VmY0thd1lmOFFxaHFwbGVuTDdxSGI2aFZzay1JQ0ZaWjhELVk3UzBRN2VWTV9fNjVDMW9ydjhrSzMzZXZib2JOUThsc1VVWFBOY2lNcVYyTWNva2tTbFJzUQ?oc=5",
+   "resume": "",
+   "source": "Université catholique de Louvain",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-12-03T20:25+00:00",
+   "ajoute": "2026-12-15T12:40+00:00"
   },
   {
    "id": "7637ef995b18eab9",
@@ -284,6 +296,19 @@
    ],
    "date": "2026-11-26T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "5fce54f3938b0a4a",
+   "cat": "DS",
+   "titre": "Droit des sociétés: Elisabeth Margue ouvre trois chantiers",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGhEVVdBTnRpMGRfcjgyc2NsWHR5dmc3Rzc1bjNjUzMwdzNwZzEtRkpkRUVPVEJMa0VIVUg5VWJnN1FCbHpCUFRIN2VIaW5zZnFlaTEzVUlDanNtQ1ktV3R1TkR6S0I3MEZOVlFXeGdFRktMRGo4SFRYWU5nQndnaXI3bFB0V0FQMGdPeFRR?oc=5",
+   "resume": "",
+   "source": "Paperjam News",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-26T08:00+00:00",
+   "ajoute": "2026-12-15T12:40+00:00"
   },
   {
    "id": "d8f7deb8bbbf2129",
@@ -466,6 +491,19 @@
    ],
    "date": "2026-11-16T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "f1b7a17726a2dfd0",
+   "cat": "DS",
+   "titre": "Soutenance d'une thèse de doctorat en droit privé sur « Le contrôle des opérations intragroupes en droit des sociétés commerciales OHADA », le 07 novembre 2026 à Saint-Louis (Sénégal) — Actualité Sénégal",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQWtQZ3YtRDlSY3JOSExTM3lmUXhuenlsNnpmN29yd1BqUU5ic25YejgxZGlnQldudkxJRGg2R3gwemtZWU9yTENMTHpQODUyM3JhUTdnSUF3MjdrTlpOWUpSaHNIaFRCY0ljRUhpWnFWbFFhMTdCbktRSjNoa1U0VThWaUpDM05XU2xIRzIxbVdqTWM4RzQzdXN2UXZRWldNT3RYTGtvaUlxeG00U2R0dkRfVGl3RVRuRkFQa3AzSGRDTm4tVFA1azU5T0Q3Smhy?oc=5",
+   "resume": "",
+   "source": "Juris-Intelligence",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-16T08:00+00:00",
+   "ajoute": "2026-12-15T12:40+00:00"
   },
   {
    "id": "ad4f1c6349fbbb86",
@@ -799,6 +837,19 @@
    ],
    "date": "2026-10-08T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "f17448b4b7fac87c",
+   "cat": "DS",
+   "titre": "Modernisation du droit des sociétés et renforcement du droit au compte : deux projets de loi adoptés à l’unanimité par le Conseil National",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdWFvNHJIMnAyOFROR0pweko2ZFlHZGlmazFxTHZ3eUtONEtNTkJ6dTY2SDVpemp2ZGpHcWt4cW01NVFUM1JSZjg3dTBiTTNwZUl5S0xqd3BBdHo0QV9ibUJjbTF0cW1ncXB3WFZkU0FMTnFHbXk4RXFHWVRIZXFZbjNicURadlozNUtfVWhnTTVRVjAtREFLZFlnQ3ZSMG5TQU9WNUhnM2xGSk9zZ2Q3TnlsN2c0VFdCOWg2dkN4UzFVU0JEZm1jRzFkS3ZMLWk1ZDlXT1dEZUdvYXJRS2E2TlBUWTFodVdoSDFPYWRkRGwwb00zV2N1WUlHTQ?oc=5",
+   "resume": "",
+   "source": "Gouvernement Princier de Monaco",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-10-07T09:19+00:00",
+   "ajoute": "2026-12-15T12:40+00:00"
   },
   {
    "id": "5ba3969c6ee3f812",
@@ -1657,6 +1708,21 @@
    "ajoute": "2026-12-13T18:11+00:00"
   },
   {
+   "id": "896e443549adfe3c",
+   "cat": "DS",
+   "titre": "Le pacte d'associés et les statuts de la société par actions…",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbEs1bEJuclh0SmdWQ1h5NGpuTl9SSHNrbG5JS1BteDNFUXdrdExVMndhQnlSSTdxbFFQLUFQM2NDWHdIOVo1MHpmYWpmZTNZUmNRNkg4eWgzZzhaZHhCV25vN2M5emsxNVlHcHZzcG9oTlpNSzBqQndFYUpjdUtjMXhIX0hkOTdnN0FQWm1Ddm5rWnlHbm9uNzZjM1BDVmVzQTd6T1BMRllxa250VmhvNlFyNDFQWGdoMFFwOXJEdXhLanU2X1FtenBIWXpFcldqRzJrSEhmaF9TMnpfTTJOenNNNnFwaWpid1NVYU1qeUxxaVNqQ0Q1cWhrTHNtWDRYR0J3V2RSckdIZXM?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "pacte d'associés",
+    "statuts"
+   ],
+   "date": "2026-08-12T07:00+00:00",
+   "ajoute": "2026-12-15T12:40+00:00"
+  },
+  {
    "id": "cf7c0ec10fb90dc1",
    "cat": "DED",
    "titre": "La compensation des créances connexes dans les procédures collectives : l'exigence d'un ensemble contractuel unique et le sort du recours subrogatoire de la caution (Cass. com., 6 mai 2026, n° 23-23.937, publié au Bulletin)",
@@ -2125,19 +2191,6 @@
     "SARL"
    ],
    "date": "2026-06-20T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "8f16b76aed29666f",
-   "cat": "DS",
-   "titre": "Droits humains : Amnesty International choisit Toulouse pour son assemblée générale",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmRqcXAzaGFGQmVfVmpZbnhSQkstNXdCSjh0cWJCMGRMdVh4YXRHTGc2QXFqeU51QnVqX3lUc3VQaHl1OUpJbWJBbUw4UmtKSllzdDhVUTVQaGpTSWh3M2V3Q1oya1Z2REpJTm44UGFjanphR003V1Mzckc1S0trS1o2aUF5NHNPYlVPaWphREFOck1uNmdlMnM1WU03bi1MQ2VnWHBhc1YtRGxwblExdmdxNkExdktWSllJSmpSVllRT0JtLXYzeElR?oc=5",
-   "resume": "",
-   "source": "ladepeche.fr",
-   "tags": [
-    "assemblée générale"
-   ],
-   "date": "2026-06-18T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   }
  ],
