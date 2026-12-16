@@ -1,45 +1,53 @@
 {
- "maj": "2026-12-16T11:53+00:00",
+ "maj": "2026-12-16T17:44+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 40
   },
   {
    "nom": "Google Actu – Procédures collectives",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 87,
+   "nouveaux": 64
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 63
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 19
   },
   {
    "nom": "Google Actu – Droit des sociétés",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 4
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 76,
+   "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 44
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 0
   },
   {
    "nom": "Village de la Justice",
@@ -989,6 +997,20 @@
    ],
    "date": "2026-10-02T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "984416da4603d67d",
+   "cat": "DED",
+   "titre": "Mandat ad hoc et conciliation en 2026 : comment restructurer les dettes de son entreprise en toute confidentialité",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Qa2JEaWNUMXJEckQ2cTBHZVI4SjE0elpKallDc0tKNlpiUkJuanRKN01Oak9wZmJpM2pCMlNsck5fLXdrVTFrMnE2cC1SYTJNaWUwU0FBcU9kYUUzWFNjU1R5SEtlSFF6dUhEenFKUkljbTROaHd5Mkl3?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "conciliation",
+    "mandat ad hoc"
+   ],
+   "date": "2026-10-02T07:00+00:00",
+   "ajoute": "2026-12-16T17:44+00:00"
   },
   {
    "id": "765b705baf9dadb9",
