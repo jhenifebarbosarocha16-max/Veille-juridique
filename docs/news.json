@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-15T18:27+00:00",
+ "maj": "2026-12-16T05:49+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 38
+   "nouveaux": 40
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 90,
-   "nouveaux": 68
+   "lus": 88,
+   "nouveaux": 65
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -29,19 +29,19 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 5
+   "nouveaux": 9
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 32
+   "nouveaux": 31
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 44
+   "nouveaux": 43
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -57,6 +57,19 @@
   }
  ],
  "articles": [
+  {
+   "id": "8c7a2d4a137a1dee",
+   "cat": "DS",
+   "titre": "Fès : Le droit des sociétés appelé à accompagner la dynamique de la régionalisation avancée (Rencontre) | Page 2431",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzdXUEk5cnhJTEpNU0dDbmdpZlhVNWcwXzhueVU5Y3JzTk5FLXBueDZpZGVlOXdlVGpRU3Z3TXZXdjA0aGM2WS1DTkdrWUhmTU0yMFpzYjF2aDJPaDlmdVZqTmNpb05XVUZlZUgwUW8wdUhEeXZGcmZ0OXphOEVzYVZKN0YtUnhMUldSYk1MQmxnTmZwa0djbzFPUWRlTmttSG5UeFpmX1owS1VwUXE5LURBNzNEc2FOZ1V0RHk3eXhNU1QtRzBzWXNyZ1ZUQjdOaXBhZ1FkME1iRGl6b1ZWbko2U2FQUQ?oc=5",
+   "resume": "",
+   "source": "| MapNews",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-12-15T23:09+00:00",
+   "ajoute": "2026-12-16T05:49+00:00"
+  },
   {
    "id": "1a1f89e4718f82b9",
    "cat": "DS",
@@ -82,6 +95,19 @@
    ],
    "date": "2026-12-14T15:00+00:00",
    "ajoute": "2026-12-14T18:30+00:00"
+  },
+  {
+   "id": "d0bcb70853db5da9",
+   "cat": "DED",
+   "titre": "Procédure collective et honoraires d'avocat : irrecevabilité de l'intervention volontaire du contrôleur",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWkRyZ3BILUFVTDZpOTNBYWstUi1LYm81aDhqc0h3SmVGZkpoVUp5ZGp0LTluSENZdzBhd1Y1ZFBOd2dKUERPRXJSQUZESW5seGhMRTRLWXJZRTlvME80a0JDQVFDcXRubC0yZ3MtYXh0TkJCcG1pbWJkV2dyVTVDN1lYbWRBUFBSS0RPZzJ6a3ZIOWlFV1V0Nm1uNnFZX0xUMm1EMW9YdUp6cUM4UXJYcW1zUkhkTkhUcHFtZmY4Q3d4Tjk0OGt0Xy01MnNSMnN6Nl9Vamg5LVRhdVRWUVhvSU8zMUxEZE5VMXVVa0dSdVhKSm4waGdzTHM2dWVHQXNPbE1ya29hOEIzSjBuc3Fz?oc=5",
+   "resume": "",
+   "source": "Le Monde du Droit",
+   "tags": [
+    "procédure collective"
+   ],
+   "date": "2026-12-14T07:39+00:00",
+   "ajoute": "2026-12-16T05:49+00:00"
   },
   {
    "id": "ccb75717ab4afd72",
@@ -216,6 +242,20 @@
    ],
    "date": "2026-11-29T08:00+00:00",
    "ajoute": "2026-12-15T18:27+00:00"
+  },
+  {
+   "id": "27f8b24306866fd6",
+   "cat": "DS",
+   "titre": "La dette PIK (PIK loan et obligations PIK) en droit des sociétés : capitalisation des intérêts, anatocisme, subordination et gouvernance LBO",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVpDei1ZTDlHRTBFc3c4c0JRLTJKczJyU2MwYjBiOVdoV0ZXMUg5eWd4NXNCQjBlbFFlUGludmQ0alBER2s2WW5wV0Q5Y2dFVFBwZ2k1WmpUMndhX0lLd2VpYnVqODVZVE1LbVFVcWdaYXJyaXgzTER3bjlDaU5OQ3FkZXNEbTBPZEFDQXFMcUI4cTVYcDlQZ2JiZmpuLTBOQ2VYdHJFWUxKTm5qV21Yc1VqQ0RlbFg1OUlXOU5rZ0lOQU9RVndsU0pBR0ZyaTFoVGVzUTNGSThUUmhUMk5SVUVCOU5nSlNUQmc?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés",
+    "gouvernance"
+   ],
+   "date": "2026-11-27T08:00+00:00",
+   "ajoute": "2026-12-16T05:49+00:00"
   },
   {
    "id": "52f1063f72f06517",
@@ -1076,6 +1116,34 @@
    ],
    "date": "2026-09-25T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "7261801321028b80",
+   "cat": "DED",
+   "titre": "Arrêt Acciaierie d'Italia de la CJUE et aides d'État à l'énergie : exclusion des entreprises en difficulté, insolvabilité et voies de droit en France",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYnB4cW1tTnJrTDhhSVVHdkVSWWEwOE5kckRBWm5TTmpSM0d2ZDlfUllHZ2ZOWUZWalpUUnFXcERfWnJLUG1WaTBDaUdqTWhtQ2pXdlBvMU5hdXBGeE03a0dINjZSMWM1ekt2RE5nc0p3QnljcTFJend0ZTR6QWdjNjMzbGExczdETGkzSUhfZ2RZYTdnZHRIbGIzUlJpLTQ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "entreprises en difficulté",
+    "insolvabilité"
+   ],
+   "date": "2026-09-25T07:00+00:00",
+   "ajoute": "2026-12-16T05:49+00:00"
+  },
+  {
+   "id": "fe714ddc3c3df156",
+   "cat": "DS",
+   "titre": "Vos associés refusent l'agrément de l'acheteur de vos parts de SARL : obtenir le rachat et fixer le prix (2026)",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjRnUHlWLWsyNHhJY3R1Qm9nbFlKb3JOQk95YUtlY0N2WUxNM0d2LW1naEFCdUNvX1JIZ05MVm9pN1lvTzBwb2pxYlV0RDlKSTVmU1FLYXc0NWV2clRjaWhiMlJYR2pUX2pWamNEM2tLRVFMX2p3U3NHdE5EY1cxY3dpVzcwYW9hMHhIdk1pX1hqbktHZV9ES0s5SnJ0RUJndU9IZ1FlRlgzQnBRc1NQU2xnVQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "SARL"
+   ],
+   "date": "2026-09-25T07:00+00:00",
+   "ajoute": "2026-12-16T05:49+00:00"
   },
   {
    "id": "85fcb3be4bfdbab5",
