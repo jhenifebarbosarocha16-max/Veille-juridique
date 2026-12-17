@@ -1,23 +1,23 @@
 {
- "maj": "2026-12-17T05:50+00:00",
+ "maj": "2026-12-17T11:47+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 40
+   "nouveaux": 41
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 85,
-   "nouveaux": 66
+   "lus": 86,
+   "nouveaux": 64
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 60
+   "nouveaux": 61
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -35,13 +35,13 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 34
+   "nouveaux": 31
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 45
+   "nouveaux": 44
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -1722,6 +1722,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "20df3882596ac807",
+   "cat": "DED",
+   "titre": "Redressement judiciaire : quels intérêts la banque peut-elle encore réclamer sur un prêt ?",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXhnUjJmTWozRl84ZnVZQnZvWVV2SURFUWNfUF9ucUcxbzNTeVlVa1B2MmJjZjNSRmM5ZjNXeHB2UF9yU1gzS1ZHMTZXYzY4MzZqTkw3WFJaWlh6NjlUY0ZFZWFKX1VUVVp0MjNGUUhLeS1KNTdoTDF4dHE4S2JWOEtPRFVhUGFiMTNTLUtHbVFSQ1ZvSVJJd1BQTTZpMlZKQ2pEdk5aX0U5alFlRHc?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "redressement judiciaire"
+   ],
+   "date": "2026-08-27T07:00+00:00",
+   "ajoute": "2026-12-17T11:47+00:00"
+  },
+  {
    "id": "dd3ce2d1e13893a0",
    "cat": "DED",
    "titre": "PROCEDURE COLLECTIVE – Procédure collective : quand une créance fait-elle l’objet d’une instance en cours",
@@ -2007,6 +2020,19 @@
    ],
    "date": "2026-07-29T07:00+00:00",
    "ajoute": "2026-12-14T07:11+00:00"
+  },
+  {
+   "id": "39b8a6f248ad41a4",
+   "cat": "DS",
+   "titre": "La nullité de la cession d'actions contraire aux clauses…",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbk9WS1g4QkJ4eE9scDFfRkxTZXhuRkN3emlQSGhGZEMtT0ptOXVQUnBjMEt1RUxodUdLUlU2THgteEhMU0NrTWlCZ1R4UzA4UXcwUkRrNjBWVWJPRE5mRUdXb3Z3c25aY1BDNDNGRnVZc2FLeUhpT3VDQTFOUjRyY1d5YzB0eUg0eTNtbW83QWk4NlFJdC10TFhTYldBYjE3NWVoYzlB?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "cession d'actions"
+   ],
+   "date": "2026-07-29T07:00+00:00",
+   "ajoute": "2026-12-17T11:47+00:00"
   },
   {
    "id": "3de8f674e5a19e88",
@@ -2371,20 +2397,6 @@
     "conseil d'administration"
    ],
    "date": "2026-06-24T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "c0fee66c2629b83a",
-   "cat": "DS",
-   "titre": "L'obligation de loyauté du gérant de SARL et l'interdiction de principe de créer une société concurrente : l'arrêt de la chambre commerciale du 17 juin 2026",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM2ZORXpobFRFNU40a2JwZE9MYjZJcldGLUhwbFBrMzdtZlBxVEpTUkZVbkZuLWc2SUhPN09mQTVfeUt1TVVZVGp4dUMxd2FVZlVFeUZkVnplVXZ2UEREMGZ2MVhhRkhSdURBa1FKN3VpRTNTbVhMQkR3VzdYU1g0LUpKNGtFQWxQVWtna3c1Y1RycFE1ekNiQUlaY2d5b1ZwYmZFczNsZWFwWU5VajMxazZrZFA0WmJNZ0Q4cXFB?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "gérant",
-    "SARL"
-   ],
-   "date": "2026-06-20T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   }
  ],
