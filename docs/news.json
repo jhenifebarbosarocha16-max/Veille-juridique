@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T17:44+00:00",
+ "maj": "2026-12-17T05:50+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,38 +10,38 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 87,
-   "nouveaux": 64
+   "lus": 85,
+   "nouveaux": 66
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 63
+   "nouveaux": 60
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 19
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 4
+   "nouveaux": 7
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 33
+   "nouveaux": 34
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 44
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -69,6 +69,20 @@
    ],
    "date": "2026-12-15T23:09+00:00",
    "ajoute": "2026-12-16T05:49+00:00"
+  },
+  {
+   "id": "3f9409a0a3baafc0",
+   "cat": "DS",
+   "titre": "Convention réglementée en SAS : comment faire indemniser la société après un vote de refus",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUjZGa3l6WUd5SktYNlRlYk53Yzh6NVliOGdPMF80OWh4MjVRR3VHTGNkclpaTkJrLW9seWtTMV9BY0NscnVZU1FXbXJoZmw4TUdlNnd6X2dzRFVJdWI0eElMbWhkTi1mNGtBUXg2NFJicGZNZmd0Y2RaWVdhb2tTejdSN3V0ZjN4NlYtZg?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "convention réglementée",
+    "SAS"
+   ],
+   "date": "2026-12-15T21:16+00:00",
+   "ajoute": "2026-12-17T05:50+00:00"
   },
   {
    "id": "1a1f89e4718f82b9",
@@ -190,6 +204,20 @@
    "ajoute": "2026-12-15T12:40+00:00"
   },
   {
+   "id": "00fcd4405dea4317",
+   "cat": "DS",
+   "titre": "Assemblée générale extraordinaire de SARL : majorité des deux tiers, convocation et nullité des délibérations en 2026",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmxuZTE5UWtYYWp0UnVHbEFOQVpROGlSMVdNNjlCVHpLN3cwOXZpUWNTazBldUU4UlhpZFViOTNCWUU2N1d5WlRoSV9ydlZRSWJfNEVkM3FERmRXR1dWbFdpUXZVZlZfRTZjc0dHcEpQYnZSdzB6T0pKcGtXNTNJWGx3dlBtRVZSYmJIWTFZckwwNGp1QnBpSGdpc2J1Tk1yUzNxcHdUNF9YeE5FVElGbVk3NHRudlY0dS1V?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "assemblée générale",
+    "SARL"
+   ],
+   "date": "2026-12-03T08:00+00:00",
+   "ajoute": "2026-12-17T05:50+00:00"
+  },
+  {
    "id": "7637ef995b18eab9",
    "cat": "DED",
    "titre": "Liquidation judiciaire de l’avocat : exclusion de la reprise de l’exercice professionnel en société en qualité d’associé unique",
@@ -242,6 +270,20 @@
    ],
    "date": "2026-11-29T08:00+00:00",
    "ajoute": "2026-12-15T18:27+00:00"
+  },
+  {
+   "id": "c7e5d541da2ef53e",
+   "cat": "DS",
+   "titre": "Pacte d'associés inexécuté : exécution forcée en référé, prix déterminable et sanction des cessions irrégulières",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcC1nNkp3VVFfV1NGQnMybnZFSjhxRm5XallkM3B6aTE1LUpESExtS1J4bUkxdkNCMU1GcWlCazd3dWMzV040eXNtT1c0Y2ViSnZBMlBoX2NxNUUtWW5JYUkzZm5RV0FKRktMTklBbEZOVVlVcUtUM3ZFSThUNWVWUmhiWWNsc0VjYzAtNTg4cVRZNWR6N2Z4alNPRmJ4MUpxSWJNVHdfOA?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "pacte d'associés"
+   ],
+   "date": "2026-11-28T09:18+00:00",
+   "ajoute": "2026-12-17T05:50+00:00"
   },
   {
    "id": "27f8b24306866fd6",
@@ -880,6 +922,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "01c108a715a865f2",
+   "cat": "DED",
+   "titre": "LADYBIRDS en liquidation judiciaire : ce que la procédure change pour le bailleur, les fournisseurs et les prestataires",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGhMdHlqM1doVEhzd0QyUVotUk5GV0U4VmN6aFVzbTUxb0dmWTlnSFFtTjRLODhmSHNJS1p2Ukp5U3dkSXJrdmNEY2RKN2hDd0EwQVVyMHd6MzRSSTNoVGJ4eEZERDBjcGdGblAtYXg2TzFPb1o3NzVzSE9xdkJzTERHMUxfd2w5cC1LdDVGUkkzOElYSzU3UzdaMy1WTGQyNTJBaWJVcHdNTUwyT0dlSA?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-10-10T07:00+00:00",
+   "ajoute": "2026-12-17T05:50+00:00"
+  },
+  {
    "id": "0f175d0613daf6ab",
    "cat": "DS",
    "titre": "Cession de parts de SARL : même approuvée à l’unanimité des associés, la cession peut être annulée !",
@@ -1171,6 +1226,20 @@
    ],
    "date": "2026-09-24T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "81ae7993e527d9ec",
+   "cat": "DED",
+   "titre": "La résolution du plan de sauvegarde ou de redressement judiciaire",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEtwdXA5OXB2c2lRYm92cklLUnpIYWc5aVJKcE1QV3BIUXBrellNVE9MM0wyd2ExcFlveDN4TnZkRXRpS252UUNBUDNsa1hUNnEzMWpYOHh6bVJ1R1lleFQ3bW9MMjRoc2dtamV6YmVhZkQzbFRCM3JUNVhfUHV0VXNocW5YYjNxWXdTVDVtTHMtRUdEekQyUHdYQzBHdFlibERFbm5QX2tqV1FfellpdDNB?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "plan de sauvegarde",
+    "redressement judiciaire"
+   ],
+   "date": "2026-09-24T07:00+00:00",
+   "ajoute": "2026-12-17T05:50+00:00"
   },
   {
    "id": "586cebd984cb67ef",
@@ -2030,6 +2099,20 @@
    ],
    "date": "2026-07-18T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "5f414eaffdf4aceb",
+   "cat": "DED",
+   "titre": "La contestation de créance au passif des procédures collectives : de la déclaration de créance à l'arbitrage du juge-commissaire",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVlISklqeUxtNnVLUG1EOEJTaDZuYWU3YkFjNXdlVFctcjEwNkZfYm1IY2pqR0tjVDUwVXY1UDBXaEw0VEVINC1iZ1BXMWF1SnY2SnhWWGNwMVplV0I0djd0cFJlaHk4VU5UMlpMS3FsY1VPUUhWTGJVWHRMdGNaNGw2MlZkeTNnaEJVNjRPQnVRdw?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "déclaration de créance",
+    "procédures collectives"
+   ],
+   "date": "2026-07-17T07:00+00:00",
+   "ajoute": "2026-12-17T05:50+00:00"
   },
   {
    "id": "c313dd6ac699aa11",
