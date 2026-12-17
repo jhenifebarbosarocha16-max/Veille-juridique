@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T11:47+00:00",
+ "maj": "2026-12-17T17:44+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,26 +10,26 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 86,
-   "nouveaux": 64
+   "lus": 83,
+   "nouveaux": 65
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 61
+   "nouveaux": 60
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 17
+   "nouveaux": 16
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 7
+   "nouveaux": 10
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 44
+   "nouveaux": 47
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -51,9 +51,8 @@
   },
   {
    "nom": "Village de la Justice",
-   "ok": true,
-   "lus": 3,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "The read operation timed out"
   }
  ],
  "articles": [
@@ -855,6 +854,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "ef1bc6424c9c6831",
+   "cat": "DS",
+   "titre": "Publication d'un nouvel ouvrage de référence consacré au droit des sociétés commerciales dans l'espace OHADA, par la Professeure Angéline-Florence NGOMO — Actualité OHADA",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcktibnJkdk00UUpTSExwR1FvN3JkWFM1RWJGUjFGcGYtUmo0LWZxLVc1RXBoLW5GSFlEZ3ZXbkNtYjl1dzFqcm9vRF8wU1dfTkRKb2ZOaDF2YXlvellqVG53bGluenlScVZGUmEzZFZvak9WVGQ2M2ZoMzIxbHRFV3dKOXJYNl9rZVFuTlZZS1BsZlp4LUUwYTQ4aGdmOWZGaG1vWkFtRVU3c3ZCTXh5bFduZTM2T1NIMzlFVW5pOEJuWFJCc0c2VmRjdFJKQ1RU?oc=5",
+   "resume": "",
+   "source": "Juris-Intelligence",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-10-26T07:00+00:00",
+   "ajoute": "2026-12-17T17:44+00:00"
+  },
+  {
    "id": "01afddcd8d90f34a",
    "cat": "DS",
    "titre": "Préemption bafouée en SAS (2026) : la cession est nulle même sans fraude du cédant et de l'acheteur",
@@ -920,6 +932,20 @@
    ],
    "date": "2026-10-14T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "0845a2eb6fefbbe5",
+   "cat": "DS",
+   "titre": "Cession de parts de SARL à un tiers annulée sans notification",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnJrbXk4RHgxVFFDZFBoZGJvXzhlc214TXR5Y3RxY04zRE94NHB0c0I4Q0JObmRZNmt6SEJFNkhzcG5Sd3JOeUV2RC1ESk5BajdiZDdMU2YxS1k3NTREZ3JEeXhDNTdlQ1lvdUtndEt5YlNZdTlUVWt5NG5Mejk1Mm1HMmVENF9fTDAwYmpDeV91d0oxX0VJYk5aam9YTWVFQS11WjF1ejdGVWltV2tiUw?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "cession de parts",
+    "SARL"
+   ],
+   "date": "2026-10-11T07:00+00:00",
+   "ajoute": "2026-12-17T17:44+00:00"
   },
   {
    "id": "01c108a715a865f2",
@@ -2384,6 +2410,19 @@
    ],
    "date": "2026-06-25T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "1db1acf6ab04ff33",
+   "cat": "DS",
+   "titre": "Webinaire sur l'évolution du droit des sociétés dans l'espace OHADA le 28 juin 2026",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGdEc2lPOEcxZ2RtakRSRDVPNnlXRFdOZUFTb2NsbFBISVpkYXNCZVRRMkRGWWZlQ3lOcWgyVU96OUNvLWZGQU43MXo0T0Jfa29vc25hRGNxUGNsbTRCblBhbEtjSVNDS081OXpFOWhyd2NjSWRVZjdnY0FKS1k3MngtTmZmUU1zRE9lVmhzTWxzZ19RemxTeWFuV21EV1E4U245anVmS0M2NzNZVHpqSVVWRkFnaDhRZm9JRGExMUc?oc=5",
+   "resume": "",
+   "source": "OHADA.com",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-06-25T07:00+00:00",
+   "ajoute": "2026-12-17T17:44+00:00"
   },
   {
    "id": "ec9eb76d249d3221",
