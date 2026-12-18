@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T05:50+00:00",
+ "maj": "2026-12-18T11:48+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -17,19 +17,19 @@
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 61
+   "nouveaux": 60
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 15
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 10
+   "nouveaux": 11
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 46
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -517,6 +517,33 @@
    "ajoute": "2026-12-18T05:50+00:00"
   },
   {
+   "id": "10e03330a9a3485e",
+   "cat": "DS",
+   "titre": "Le comité des rémunérations et des nominations en droit des sociétés : comités du conseil d'administration, compétence exclusive du conseil et contentieux de la rémunération des dirigeants",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWHlPdGdOaU0zdDgyd0EwMWdMWlFPZlRrSXVxNVpBSVkybGVoQWJjNjA5NjVSenNmSXJaenlCNEtidlF3aHFyeUZKSVhOVlFGS2YzVWNCcDQ0WHd2akV3SndxeUlYYWNfWDNSVmtUZlhXWlgwZzhwb2tPRTN6TkUzOTh4QjU0eXhaWmtjQTR0ZXBlRnA0Z3Z0NEJwQjZnMlZsWml1bjhnbUZCSXM4TVRhXzFRZmpaR0hhTF84aEdXTGVvWk50V3JHZGdyX19nbVJXR0dCR3g2WDlEQ1RJUzFGQ2EwaWhuUjhs?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "conseil d'administration",
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T11:48+00:00"
+  },
+  {
+   "id": "0d0d3f2f1510fd69",
+   "cat": "DS",
+   "titre": "Le certificat de valeur garantie (CVG) en droit des sociétés : émission, garantie de cours, engagement d'indemnisation et contentieux des acquisitions",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGNsal9GRy1XUkp1U1RuWVgxYmlwdGMtaWFmZFlPVTdjMjdFSkRNS1c2ZjRfa2dheVR4Rm1KZUJNXzVsUmlGeDhYM1Q1OXAyUHBoa3ltQjJwUlc1UmFnbk5ickE1TUM4M2JMVnllcDVEQkc0c1psdVl4M19UcDZ1bHpyWVUyWENKNHI2TGtLSUkybFVldi11SlZYRkRPMHZiQzl2SGJDWTJzUjdqV2Z3OGx5RXgzSG5EaERBTTk2TzRGbG9TQmFJUUN0d1Qtd2t1YlhDRkdIUmg?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T11:48+00:00"
+  },
+  {
    "id": "4828a593effea126",
    "cat": "DS",
    "titre": "Le bulletin de souscription en droit des sociétés : mentions obligatoires, contrat de souscription en augmentation de capital, libération des fonds et contentieux de la nullité",
@@ -544,6 +571,19 @@
    ],
    "date": "2026-11-22T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "db45d21d9ac0b0a4",
+   "cat": "DS",
+   "titre": "Les titres nominatifs et le nominatif administré en droit des sociétés : forme des valeurs mobilières, inscription en compte, conversion et contentieux",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOXzJUd1c2Q1ZzTS10QjNKdmdkZWJBYzFLVjd2c1RhT3hjT2twRFBLdWE1WE5WQjlWRmtsVklwZ3BmSXR5cDlld2xRY2pYNTdqdEp2UlZjRnFiSU1veGl1SHFXemZIZmNDZVluYVJvS05KcHhpWWZVcXdmaGcwTXNEZy1EWmhUcHhwU1hGVFlfNng5bzk1MEVsS1dIVnVKeWt2a1ExcE5TQm41Y0Y4RE10amRYS3k5VEwtYm5lOTRZamo0cnpYV0NQQ01xMjMtZ0JxTGh2eXJCOHYwNEVubWlEYXgyQW9sdkg2dWZqbQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-22T08:00+00:00",
+   "ajoute": "2026-12-18T11:48+00:00"
   },
   {
    "id": "71a7d3903742686b",
@@ -1814,6 +1854,20 @@
    ],
    "date": "2026-08-27T07:00+00:00",
    "ajoute": "2026-12-17T11:47+00:00"
+  },
+  {
+   "id": "9f7a5824f1607903",
+   "cat": "DED",
+   "titre": "Horizon Oblig en redressement judiciaire : déclaration de créance et recours de l’investisseur",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTF9jY0JNUy1sY0p4SS14R2x6eXI2aC1lTUJPWFhDREtmTlhpbEsyc2xpR2NYbVctckh6eVpmYkw2eVRWRlNrX1hSQWpJLUF6cllYNHJOSXQxd2NWVEtTS2JmVjdTMmR3dXNiYXQ5OE5RMVpIa2hGaTJSNEEzNS1QZWFsZHlZX2hlNmRGeHl3UGZWMWtYSHhvUWJ1ck9iWVA0MUtORWI0aUxyRlg1ZVdIdVk4RXA?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "déclaration de créance",
+    "redressement judiciaire"
+   ],
+   "date": "2026-08-27T07:00+00:00",
+   "ajoute": "2026-12-18T11:48+00:00"
   },
   {
    "id": "dd3ce2d1e13893a0",
