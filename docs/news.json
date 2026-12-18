@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T11:48+00:00",
+ "maj": "2026-12-18T17:42+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,8 +10,8 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 84,
-   "nouveaux": 64
+   "lus": 86,
+   "nouveaux": 65
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -23,25 +23,25 @@
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 17
+   "nouveaux": 16
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 11
+   "nouveaux": 14
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 32
+   "nouveaux": 34
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 46
+   "nouveaux": 47
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -218,6 +218,21 @@
    "ajoute": "2026-12-17T05:50+00:00"
   },
   {
+   "id": "d82aa667f18e969e",
+   "cat": "DED",
+   "titre": "Caution du bail commercial et procédure collective du locataire : suspension des poursuites, plan de redressement et liquidation judiciaire",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV3RjWGJFa0ZfMVpDekhJS2FSbTlUeVpwSGowVVlLOWFkZGRCNm9yQjZYLXFrMzZnMEVQTWJxdHplRnEwNmd0QUlfS1NDZXMtb2QzYzNMZEdoWVpxeWRPUThjWDZRSkR3a2JXYlh4WHphVWM4YnBYTFJKSjhCcjh3V25RaUVKYmZ1LUxyY1B4S292c29xczl2OGdNVFdsNVNjNjEwQjZiV1BhY1d1SlU1dnpZRlFjOFZvR3QzUGFhTTJsRktYN2VpZw?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "liquidation judiciaire",
+    "plan de redressement",
+    "procédure collective"
+   ],
+   "date": "2026-12-03T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
+  },
+  {
    "id": "7637ef995b18eab9",
    "cat": "DED",
    "titre": "Liquidation judiciaire de l’avocat : exclusion de la reprise de l’exercice professionnel en société en qualité d’associé unique",
@@ -298,6 +313,20 @@
    ],
    "date": "2026-11-27T08:00+00:00",
    "ajoute": "2026-12-16T05:49+00:00"
+  },
+  {
+   "id": "67a09b9952788c90",
+   "cat": "DS",
+   "titre": "L'equity cure en droit des sociétés : remédiation aux bris de covenants financiers, apport en fonds propres, subordination et gouvernance sous LBO",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTmpoQ3p3bmtNSGFuYW5xWTlfSnhPTkp0SXdsaEFHb2lEdG5pcWVoZVRTTnlVcjhYWHBEdnowYVdlUEpQTHVQaUlfMnF4YmtHWHpCdFlRRy05QXFzcFlvWFBMRGl5SU9EZzlKLThYR0xRTGZHdkVMZldYSGFGMmVnMGVnSDFvOG5xUFBJWVFRMDNvbUlwRWtIbk9ZTW9CcV9hVW96aFJnVWZNcVJlRGlEbFBjZzBUclNyM2lMVXdWclB4Sl9EOGVJbFlxZTlfRjZjM0pTM3Nnc0ttTXV4Rkg1MDl4MVAyMnhDVDlr?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés",
+    "gouvernance"
+   ],
+   "date": "2026-11-27T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
   },
   {
    "id": "52f1063f72f06517",
@@ -462,6 +491,33 @@
    "ajoute": "2026-12-18T05:50+00:00"
   },
   {
+   "id": "c627609a4007850f",
+   "cat": "DS",
+   "titre": "Le traité de fusion en droit des sociétés : mentions obligatoires, arrêté par les organes de direction, dépôt au greffe, publicité au BODACC et contentieux",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMDhiYmszLXFWbUNYLWFFSFVPcEtQVVMwQ1VSNlpCQlcwM3I1Z0c0SGdlcWFpM1FVOFpSRXVlb3NEeFNPY2JMNnRVb3FGWDdmVTZXaF9Cdzg4eE0zaWhTVjE4amNCT0xKVXFJc3JNYXllRHpwaEJ5blhlNEV6bjVta2dreVlFUkVaZG1idEVyS21sMXNiNFVIaU8wLUJEQnREbFY1NzBZQWpCd251aXJzSC1ody15V05EdFBMY292aEZzc2NueHBsRGVIZ1NDaVFGSnBqZnQ3aF85QQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés",
+    "fusion"
+   ],
+   "date": "2026-11-25T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
+  },
+  {
+   "id": "1860387fae50b426",
+   "cat": "DS",
+   "titre": "Le syndicat de placement et la prise ferme en droit des sociétés : garantie de bonne fin, placement garanti et responsabilité des établissements garants",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU2VEVHA5QUExMEZEUlo5cmJDRTJ1SzR0NGF6NGlPSXI0S2JJTFRzT2kzYW0zNTVtNUV3RlNueU1lekkzRWk3VGpPcFpJTGdTdUROUXFSWWRZZXhqNFlTRE0zVXk1SkU1WVNKR2kyXzFhaG1mMzBqNWI4VENzWHlQY0JiRHhiTTN4cFZUT0lnQi1rYVVlTi1RU3dWaWVmMG9VYTYtM09FZ1dWdDR0NXVMVmJXTldwdkpUSFJ0TXU5V1hFUk8tTFJsVEU5WS1UTEtYLTlTR1RnTQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-25T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
+  },
+  {
    "id": "e2e3ff01e409a1f5",
    "cat": "DS",
    "titre": "SARL : une infraction pénale intentionnelle peut engager la responsabilité personnelle du gérant",
@@ -542,6 +598,47 @@
    ],
    "date": "2026-11-24T08:00+00:00",
    "ajoute": "2026-12-18T11:48+00:00"
+  },
+  {
+   "id": "7a1a3453436fe293",
+   "cat": "DS",
+   "titre": "Le commissaire à la scission en droit des sociétés : nomination obligatoire, rapport sur la parité d'échange et les apports, dispense à l'unanimité et responsabilité",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWHJwQXhWMEdMREM2TXQxUnFaaE5fVEpnNnNpS21mb0F0M2xNRDAyTTRwM2pUU1lWbHUzSm1HNVpGNWpKMkVwVFBZSkkwOTMtdGR0U0wzN2h3VDVDc292WkJ5TzVWQnNjazBHOTBSWmJSaWozOWVlWGdqMDhRSFpCbUZ1WWw2WjVEZU5FN0RGU3ZOa2l0MVlWR3VFQlE4MTJVbUFOS0JHbE96UklHRHZaMC1DcHk4a1l3VjhtVk15aUU2U2FvSlMtemc2VnhiUEgtLXBFSUJVdnJZRk9ZRzR1R3BpMWVrNjQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés",
+    "scission"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
+  },
+  {
+   "id": "fcfa7a5d7a34b817",
+   "cat": "DS",
+   "titre": "Le co-commissariat aux comptes en droit des sociétés : seuils des comptes consolidés, désignation, exercice conjoint et responsabilité",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMHZHejQ4SEdhVEVjRmlIMDRmeUpaTVpJNllkLWZwbUxyTGhTV3VRVVZVZGd6Y1dzcFRHUDRUYmt6eWU0clI0OG93LWU3QUxmd2toSnZIaG1SMFk2eFp2Zm1vYkNXZURuLXNXU013cXk3MmRNNTB3YVd4bXlIMmhfNnppbUpwNzRUVFNjQm55TUV6dTluTldiTVJucjI5YWdaVGJCVUFndU96UWt1WjlEaXI3ZUVyaXBxUTI1SWZoa09CQTZ3M0JBZnhVQjFUVWx3V3Vjemt6OGo3TExBYkNqTzk1SF83dFRv?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
+  },
+  {
+   "id": "c1e9ce12c6ceb5a0",
+   "cat": "DS",
+   "titre": "Les frais de constitution et d'augmentation de capital en droit des sociétés : amortissement quinquennal, imputation sur la prime d'émission et interdiction de distribuer des dividendes",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQzVCcGZtOXo4ZDkwX0RfeU1wUFlDSzlQZS1QamprLUtUZGhfVS1kRFVZdjVrSkhpQURWS1g5alVYcVNJZmNGRHVjMHNiRjZUOWptMk9udzZ2WnFRd09hSFY3cE1oV3Jpb2lWQnBLUmVqYjRnNW80MjdqcDVjbnMtT0xHSUt5Q0J4Z1Y2eFNvSUFNMFgwR1dtaFJnZkZLQzhOYkpMOTAxUXM3OEF2UldPTUFybjdZcFJ5OFVzTGI1NWNzSDdBSlVFajFYQzNtbTJGQmg4aFBNNkUxWDF0dTAw?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "augmentation de capital",
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
   },
   {
    "id": "4828a593effea126",
@@ -1403,6 +1500,21 @@
    ],
    "date": "2026-09-20T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "75876efd1fd9a0f4",
+   "cat": "DS",
+   "titre": "Divorce d'un associé de SARL ou de SAS : qui garde les parts, qui entre au capital et comment contester (2026)",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGJiQTF0V0tuWE9iNTB0SlQ5anBvYkhWTlg3TE9Nbm83S0hxWGgyVFJlREpTOFZ6QTZ5TW1YNzM5dWd6cml4X2o4WHprS0tYQVFDeTA1ZFBfTUZxdHBoVkx1cnVpXzFPbjZEQTZwZHlxZmNGQXU0MTExalRncC1sVUpxX2RodEd1MHNrSjlfd3RQeERjTmtVWnBNWmI3TEJwR2VfaXdKSQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associé",
+    "SARL",
+    "SAS"
+   ],
+   "date": "2026-09-20T07:00+00:00",
+   "ajoute": "2026-12-18T17:42+00:00"
   },
   {
    "id": "7a66080e309b42bb",
