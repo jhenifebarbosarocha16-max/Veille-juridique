@@ -1,29 +1,29 @@
 {
- "maj": "2026-12-17T17:44+00:00",
+ "maj": "2026-12-18T05:50+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 41
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 83,
-   "nouveaux": 65
+   "lus": 84,
+   "nouveaux": 64
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 60
+   "nouveaux": 61
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 16
+   "nouveaux": 15
   },
   {
    "nom": "Google Actu – Droit des sociétés",
@@ -35,7 +35,7 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 31
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -51,8 +51,9 @@
   },
   {
    "nom": "Village de la Justice",
-   "ok": false,
-   "erreur": "The read operation timed out"
+   "ok": true,
+   "lus": 3,
+   "nouveaux": 0
   }
  ],
  "articles": [
@@ -448,6 +449,19 @@
    "ajoute": "2026-12-14T12:52+00:00"
   },
   {
+   "id": "b33b0b56eb389062",
+   "cat": "DS",
+   "titre": "L'action sociale ut universi en droit des sociétés : exercice par les représentants légaux, mandataire ad hoc, interdiction des clauses d'entrave et allocation des dommages-intérêts",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY3d5REpmZ3FMLUQzU2tfam9TTU9RSnBZdkZac290Nmk1UjQ3RERBNGFfZDhjZXkzNGxHaVVIYjljZXoweURQREFWZ3N6NHpSNFVZQXdVVm5XQ2lrelVJUmhFV05jSjhnNzVyeEdKWVRHdXZuR3M0VXQweG9yelNoRnNERkJPckg5akgwVG9fTzNxTkhmNTBXMXRaeFYxUXluNHBlVDZva250QUZDTGRmQ3BYMThHb1cxVTg2eUJnOGhJOFdpeFFORXRodzZZbnhieHBrZWVjaEs5cEc4bWZRdy04bE5WV2hER2c?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-25T08:00+00:00",
+   "ajoute": "2026-12-18T05:50+00:00"
+  },
+  {
    "id": "e2e3ff01e409a1f5",
    "cat": "DS",
    "titre": "SARL : une infraction pénale intentionnelle peut engager la responsabilité personnelle du gérant",
@@ -473,6 +487,34 @@
    ],
    "date": "2026-11-24T08:00+00:00",
    "ajoute": "2026-12-14T18:30+00:00"
+  },
+  {
+   "id": "e73bda7f05b4be82",
+   "cat": "DS",
+   "titre": "Les actions à dividende prioritaire en droit des sociétés : régime transitoire des actions sans droit de vote, assemblée spéciale, rétablissement du vote et conversion en actions de préférence",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM0dPX1BwX3hKY0hvSzd1UjY2SG9DRGxWWWljX1Z4SG9aQUVUMFc3ZU9rMjJJNjZSZmthS2hJekZOeXB1SkZUX2VwNFd1cnZaeWhkelFrcDNtekdIeDJHdWZyRXJOQ0ZBZ25TcnFXczRfbWpod1lOYnh5NGc1cHIwVmtXdmtEbDdxNDRBUG81SC1mZnZSbXhNaFdaOGhydElyeEtfd2tBT1dwV0NWWE9WOTR4VGxFcUhHelJfeGcwcDJweURiU1gtWlJwNnk1VzRQX3NGZ2R6eWhZbVZpWHltNWdhUXV0ZVktel9uZ01pTHhZQnB4QkxJQUJWUzBvUHBjalcxZQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "dividende",
+    "droit de vote",
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T05:50+00:00"
+  },
+  {
+   "id": "0c6ac60bb70690e3",
+   "cat": "DS",
+   "titre": "Les actions traçantes en droit des sociétés : création par voie d'actions de préférence, dividendes indexés sur une branche d'activité, émissions de groupe et protection des porteurs",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMGJ5bGVfQm05Z2VfcGpqTFJpNzN6aDNYdE1oeUd4RmlSVDFpSHNKaEs2UV8xM1FpaXRpakMxVWxfSXRIcU5lSzAwaWh3cmdSVUk0MTNuRUpRR1kwSVRndXFBVThqeG9IRlpCX1Y3NDJvZE5XYVpHTTRuUlNZeDU1OXlXWG93QzlkV21Pem9WdVFKMy1iVmtFakh5dEVYazVhY2VMcGs4YjBZSFphOUIxYTVLSlJxa3Y3T3ZmZzZwUWM3X19NWWxoNGh4SE5CN2t4clVHX1F2ZjdGdGxibjhoc1E5TVlfaWM1ZEFvWHB4cHg?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-18T05:50+00:00"
   },
   {
    "id": "4828a593effea126",
@@ -1335,6 +1377,19 @@
    ],
    "date": "2026-09-19T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "ef2fa0f9315c23b0",
+   "cat": "DED",
+   "titre": "Fournisseur en liquidation judiciaire et acompte déjà versé : récupérer votre argent et déclarer votre créance en 2026",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTBLMlRPOExvUllnLS11RkVjckxhRERvNlUzMTA4UzVVQkNRVW9GTEdQNHlFZkRWVUNUR2ZlUkJTUFVWSVFaeUJMUHlhVDlOemNJbWV0NmhSN2ZZUDlLUnJJaENDRzUxeHNkMldVTmZrUlFYSFZWMFFFSVJVWnU0WGdFcEQ5TzF4MVNvREdtbnc5S19XUFZiWnBvMjVsVklnQm1ZT3lxNVdDQlFG?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-09-19T07:00+00:00",
+   "ajoute": "2026-12-18T05:50+00:00"
   },
   {
    "id": "e5d268b79c6b9e8e",
