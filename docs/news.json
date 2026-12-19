@@ -1,29 +1,29 @@
 {
- "maj": "2026-12-18T17:42+00:00",
+ "maj": "2026-12-19T05:43+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 45
+   "nouveaux": 44
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 86,
+   "lus": 88,
    "nouveaux": 65
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 60
+   "nouveaux": 59
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 16
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Droit des sociétés",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -329,6 +329,20 @@
    "ajoute": "2026-12-18T17:42+00:00"
   },
   {
+   "id": "5cf77384e8c243ea",
+   "cat": "DS",
+   "titre": "Le search fund (fonds de recherche) en droit des sociétés : structuration juridique, véhicule d'investissement, acquisition de PME et gouvernance",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYmpGMmoxUkUyeXQxMHoxZ09aajhDemlLbklDcWR4WjlvSzRUS0pSUngwZFhobkFFZEJlUFlOMTRkUGpFQWFKZnYtQ1FWQzE5SmJ1SjdLdnloQVFoNjJfVHd1RVh4cm1mMmxkVmNWQlU3Vk1MZW9sX0NGUHBmSjJsZUExVFoteEl5R1Bjay1NbnFlWFNVZXJ6bmJENmcxQUxubDZHVXNLQVVRaUpFa1A2YVVBMWpTRkh5eVpuM0xIMzBjUDZveTNnYVZyNGY5MFcyZG1nUl9aLUJKX3Z0UG9xc2sxV2xReWZEZGNSVVRFOTZHN1k?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés",
+    "gouvernance"
+   ],
+   "date": "2026-11-27T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
    "id": "52f1063f72f06517",
    "cat": "DS",
    "titre": "L'information memorandum (info memo) en droit des sociétés : mémorandum d'information dans les cessions d'entreprise, devoir d'information précontractuelle, clauses de non-garantie et responsabilité pour dol",
@@ -518,6 +532,20 @@
    "ajoute": "2026-12-18T17:42+00:00"
   },
   {
+   "id": "084dedb949b26ce2",
+   "cat": "DS",
+   "titre": "La communication de la liste des actionnaires avant l'assemblée générale : délai légal de quinze jours, droit de prendre copie et référé injonction",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFNjTlB1amMwQ1o0b3h3aDlGc3M4R3RIcWxOalRKQVRITzJoTjlEQTd5YzZQOW5Ydm9HOVVwWi16a1g1dHZJZnA0T2xwVXVPZ1FHS1BlTS1seEU4UHFSc3gxUkNOT2t4V2dtMVJETk1iUUl2RENraUF1SlBuaHgwZVJSN3dldWk5TjNNYWxYRDdfZTZIVzBJc2VEaE4zbW9jY0x3aWc1cEN5RG5lN0VzX1FDdjlYN2lQVWNNRF9OTWZQcE92cGkxQnlGSjFzMU0?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "actionnaires",
+    "assemblée générale"
+   ],
+   "date": "2026-11-25T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
    "id": "e2e3ff01e409a1f5",
    "cat": "DS",
    "titre": "SARL : une infraction pénale intentionnelle peut engager la responsabilité personnelle du gérant",
@@ -641,6 +669,48 @@
    "ajoute": "2026-12-18T17:42+00:00"
   },
   {
+   "id": "01fd14dff6bcd67f",
+   "cat": "DS",
+   "titre": "Les documents de gestion prévisionnelle en droit des sociétés : seuils légaux, établissement, communication au commissaire aux comptes et responsabilité des dirigeants",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTzBGamFwQzR4Wkdxc0EwSGY4QWg2ZmRBaVdMeldnaE9MRDFqSmlNSUlFRGZfcDkzUERpWWRVRmxJTGQtbEFONUVPT3JKbjJndkdIaE0yU25FeXpsYTc4VFF2M1dQM0VBSDc1WVIyc21IT3dkTmJrYVN6SnR3bDNndjlFeGlUU3g5NzJXdVl0a0JFSkZlWDFOOXNVb096RElWaDNrM2V0UzdXVVB1azdBLTlzd2x2Y05SUkhIdmlTTFEyNzJHNm1hRkdoMDh5NHVjYTVXZkZWaklRbW9BVURuVmYtRDBtWWlrWkVaZXFtVm82dEU?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "commissaire aux comptes",
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
+   "id": "5f63a027edc86b06",
+   "cat": "DS",
+   "titre": "La valeur nominale et le pair comptable des actions en droit des sociétés : fixation statutaire, actions sans valeur nominale, modification du nominal et opérations sur le capital",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb2pQR3VPSlM2a0VWNXZZMXVrcl9uc0hsR3dONWNNYk8wZHhwd1hnWjVEN1Z5eTBnV1RzeGhRXzBDalc1Ri1hUGNkWjlobUp3RFpuS2I2SHNYWDZjekxXd0R0aGhzNGpQNGFqbGtDVlp5bXJlZlFMY0dWQVpoZmw3MG9lVlVwYVZzRENoZVlEUXVmc3htQ3dPSVhuYUoxUmNlcFpqb0tDT3BzbTBOdWUzN1piVEtOLUN0TlN4cHVMR2lFMlROV2lrOVROaU8zUkU?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-24T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
+   "id": "821751794442a11d",
+   "cat": "DS",
+   "titre": "L'offre publique de rachat d'actions (OPRA) en droit des sociétés : réduction de capital non motivée par des pertes, égalité des actionnaires et annulation des titres",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNenZ1ek1PQ2I5VVNQdk16UnlMT0NrSlUtSWZKLW9jdWNLWjJuUzE4NlhDYkpMOVRaS2VnbHlMb1FSWC0zU1dkQVJOREtFcUVyUmJtTmJiTkRtb1REV0t6QzdYN1ZTR3ZBdVBhRW5CQlNIOXpjWTVPNF96ZUctaEFDUE9HTFpGamNDcm5fTXRDeFVxQmFwa1hGdk9zdlF0ZXRiYjhzM0pJVUQ3cFNwNjc2N21TZUtVSVJqREdlbXFOMG8zNFVuS3hVcDItbkExQVdEU09rZ3FNWVZjVnhMenNqMVdpYl9qdw?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "actionnaires",
+    "droit des sociétés",
+    "réduction de capital"
+   ],
+   "date": "2026-11-23T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
    "id": "4828a593effea126",
    "cat": "DS",
    "titre": "Le bulletin de souscription en droit des sociétés : mentions obligatoires, contrat de souscription en augmentation de capital, libération des fonds et contentieux de la nullité",
@@ -683,6 +753,49 @@
    "ajoute": "2026-12-18T11:48+00:00"
   },
   {
+   "id": "61d52fe2b2f12a23",
+   "cat": "DS",
+   "titre": "Le registre des délibérations en droit des sociétés : cotation et paraphe, tenue dématérialisée, conservation des procès-verbaux et communication aux associés",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaEFkanRNZi1YUHpQOW5jRmNwLW5VRGVGQmFhLUU2NS1FMUdLcVBaOHRhdUppZHMxdTNJY1V1LXBrUXdKWndEUnpjamxlZm5iY25LemVMM1ZjU0RUNXdZcWNGdXBOU3pfblhnSWlkMTlHdWtPeTd6QTFMTlczNko4MFZjTjg1T2gweGdTUlpqNHBoXzJTYTEtZUl0Z2hOMDUwTW02Qm9oUzNSdU0zS3JQVnVXQlVqQXBMdnFNSkI2RVlPTFVvSVRtYkpaZlowazJHUUtJOTBCZDM?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "associés",
+    "droit des sociétés"
+   ],
+   "date": "2026-11-22T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
+   "id": "fa52d939da95d913",
+   "cat": "DS",
+   "titre": "L'administrateur personne morale et son représentant permanent en droit des sociétés : nomination en société anonyme, présidence personne morale de SAS, responsabilité solidaire et contentieux",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb2lFOWxhbHZpV0pla0E2bFI2SXBKQzVtb2xiMS1rdHZBVkdkTm9kaDFWbFZobDV1a1BLeG9jSlpxMjFVT3BTUmY5eFd1MURGcWRqZWNFN2xLbEtFU0NQODlEM05BblhGQmk0OGVvVHNHR2JEbDBtMThUMzlqV2pIcjN2WkFHVTlGXzB6VVRlU2lrRzhfSWR5aXYyTXphVmU2b1ctNHZ0REUyWkJyeV9tZ25OYjA3QUppN1kzMXlNS2x2ZnJvU3pvaGpWQVlIQ2FjczUtNFRIaUI1OEJEX29HMGdBM2ZNMDE5S3RYNA?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés",
+    "SAS"
+   ],
+   "date": "2026-11-22T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
+   "id": "151add4b19ceb59d",
+   "cat": "DS",
+   "titre": "Premier actionnaire et révocation du PDG : ce que peut décider l'assemblée générale d'une société anonyme",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSml0ZjNjcXdYdGZrcThlSXdBaTllRm52TUJUZ3psamEwQjBZeEdralZtR1FfWGRNSi1HdURDcFNNSVVxbjFBdlNVUm9nMXhCV0lBWjVXTkRSRGlxQlpiMVd6Mm40MUF4ZU5EdkVmNERhai1aQmVqUUdUZGwtV0hoZzhSZjZxS2J1blpmaEttNjlWLXZ4amNMd3JHWWxmemdKRjZyUjR4NjVrbXVxSm5WX3dsaDQyanFVZjhOS0hYX1I?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "actionnaire",
+    "assemblée générale",
+    "révocation"
+   ],
+   "date": "2026-11-22T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
    "id": "71a7d3903742686b",
    "cat": "DS",
    "titre": "La soulte de fusion en droit des sociétés : plafond légal de dix pour cent, ajustement de la parité d'échange, traitement des rompus et contentieux",
@@ -695,6 +808,19 @@
    ],
    "date": "2026-11-22T00:56+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "244a9715a6f30b2a",
+   "cat": "DS",
+   "titre": "Le fractionnement et la division d'actions en droit des sociétés : modification statutaire, droits attachés aux titres et protection des porteurs de valeurs mobilières",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2VpSkZ0WEluV05kaTE2Y19ZbFlQSnM0VEttVURnZ1F4NDdGX1E3Tmlud3RYWEpWQnhxWDIzb2RLZ2tGQUdER0NNSzM4NVE4eUhfcEQxamRGbEVRXzBwakRJeWNXM0gyVld3dHQ4eTdNZllXemlFZmVtYk5odEZ5QUlZX0lWeU9pVzkyb1VNdzlidXNvTVBiZDM2U0ZQb09mNU9xWXZKOGZWOWZSQTYta3BSODl6N2FfengtRmx5S09NVVl0S0xnVkZ5T1pZTlJF?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-21T08:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
   },
   {
    "id": "c6a3e0df3ea234fa",
@@ -1138,6 +1264,19 @@
    ],
    "date": "2026-10-10T07:00+00:00",
    "ajoute": "2026-12-17T05:50+00:00"
+  },
+  {
+   "id": "025ae5e0d34a59f1",
+   "cat": "DED",
+   "titre": "Smala en redressement judiciaire : ce que la procédure change…",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVmFrVU5nSkJ0NGNtZE5fV0QtTE1VLVkxeUszUVJ5c3NUWHg2ZkFFcVBVYXcyRV9zb1ZXTzBlalZrOVpEV0tObzFvbkZLYkJSalRJTlRXSi0tcDlOUmpjQXhCaUVmY05QdXB0MWZpS2lOeUFuR0sxb1lpMTRzWE5LWXVseWtwcmYxRlEtYmhvS2VfUWc4clRXZS1abjFKcllIOGV1NVRGenBKdDgtWGtPTmdTRTB0QWE2TFdHeHZQdUphVUZpVDlXbUZBdHJOai1s?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "redressement judiciaire"
+   ],
+   "date": "2026-10-10T07:00+00:00",
+   "ajoute": "2026-12-19T05:43+00:00"
   },
   {
    "id": "0f175d0613daf6ab",
