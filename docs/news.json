@@ -1,52 +1,45 @@
 {
- "maj": "2026-12-19T11:40+00:00",
+ "maj": "2026-12-19T17:37+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 44
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 61
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": true,
-   "lus": 50,
-   "nouveaux": 17
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – Droit des sociétés",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 9
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
-   "ok": true,
-   "lus": 76,
-   "nouveaux": 34
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 46
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTP Error 503: Service Unavailable"
   },
   {
    "nom": "Village de la Justice",
