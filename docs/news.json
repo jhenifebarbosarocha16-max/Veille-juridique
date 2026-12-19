@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T05:43+00:00",
+ "maj": "2026-12-19T11:40+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -9,15 +9,14 @@
   },
   {
    "nom": "Google Actu – Procédures collectives",
-   "ok": true,
-   "lus": 88,
-   "nouveaux": 65
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 59
+   "nouveaux": 61
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,7 +28,7 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 14
+   "nouveaux": 9
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -41,7 +40,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 45
+   "nouveaux": 46
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -546,6 +545,19 @@
    "ajoute": "2026-12-19T05:43+00:00"
   },
   {
+   "id": "4ed54fe0a5515518",
+   "cat": "DS",
+   "titre": "La prime de conversion en droit des sociétés : conversion d'obligations en actions, inscription aux capitaux propres, distribution et contentieux",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2paekZ0OFZxT2g3MEYwdDQwOGxBNzhXQ25YZTlZMk1wenUwb0NxV2tmdFRBeXJLbUJaY29WQWZ5Q0ItbVdhZFZuenVaQWFmX3U1dUhvZHpUb1B4bnNkbF9kck9DYjBQalVObWZaeVg1TkJDc0R3OWRKcHNITi1WZmdzcHZkTFlUVmpiVW9Gd3J4eF94MDkwRFp1N1Z0NFlPaFloRHJ6N1ctVnh2Wkc4UkNSaGVlYnpPTksyUklLeWZ2VnBRTk1oa3pmYkZEWmVoZzNHNUgtRnhRRDBiYlYwUA?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-25T08:00+00:00",
+   "ajoute": "2026-12-19T11:40+00:00"
+  },
+  {
    "id": "e2e3ff01e409a1f5",
    "cat": "DS",
    "titre": "SARL : une infraction pénale intentionnelle peut engager la responsabilité personnelle du gérant",
@@ -796,6 +808,19 @@
    "ajoute": "2026-12-19T05:43+00:00"
   },
   {
+   "id": "2772ffa40e861023",
+   "cat": "DS",
+   "titre": "La période intercalaire et la clause de rétroactivité en droit des sociétés : date d'effet des fusions, gestion de la société cible en cession de contrôle et contentieux",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjZucmRQV0xpdENDMnUxWEQ5TUlhU3g4SHRaZ2Rsa0d1MXN0QXVJZlowZG1hVTAzcmJBRUM0c0pwYWp6MlNtaFp4SUpKYUhHcHlxSzZWaG1GVHhac3ZMaWgzODRyTnY3MTRpSnM0UXo5N3NpbEprQWRUWTRFcVBFTl9iVUlSYTZXc05GekFGNEdvbWdFRW9Ecl9pUUVCeUJOWEZ3VWRDbS05Z3VDcExjaFdDQ1dWT3ptQlUxWDUwQVBqOGh5b2RHYndRQTQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-22T08:00+00:00",
+   "ajoute": "2026-12-19T11:40+00:00"
+  },
+  {
    "id": "71a7d3903742686b",
    "cat": "DS",
    "titre": "La soulte de fusion en droit des sociétés : plafond légal de dix pour cent, ajustement de la parité d'échange, traitement des rompus et contentieux",
@@ -971,6 +996,20 @@
    ],
    "date": "2026-11-12T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "b16518a6f8502eeb",
+   "cat": "DS",
+   "titre": "Assemblée générale du 20 novembre 2026 : comment un associé impose un sujet a l'ordre du jour",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2hIMWNmcnlBZXh6TmNKWnhfX3BxOXFna00zUlFxM0hGV1JodU5yNXFnWjE1WHU1U1B6eHdyeDRDMFdPeUN3dlpmRGdENENreE9aTWl3MEFVVFY0NFBSRkRKcTU3YVl6RUl5V0NYTGFTVUZGSmNpSW83d082WGp3UFN5OEppOUJVTE5oTEYwNWdleWdENTdJeDNzbG9RZmRSWmFwSFk0T2o4M1BHbDZVbFR3?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "assemblée générale",
+    "associé"
+   ],
+   "date": "2026-11-10T08:00+00:00",
+   "ajoute": "2026-12-19T11:40+00:00"
   },
   {
    "id": "ec6e611bd4f22426",
