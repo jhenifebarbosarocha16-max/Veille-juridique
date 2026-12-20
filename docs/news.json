@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T11:40+00:00",
+ "maj": "2026-12-20T17:55+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,14 +10,14 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 90,
-   "nouveaux": 68
+   "lus": 88,
+   "nouveaux": 67
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 57
+   "nouveaux": 58
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,19 +29,19 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 31
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 48
+   "nouveaux": 47
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
