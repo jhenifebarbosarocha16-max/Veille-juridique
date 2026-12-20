@@ -1,45 +1,53 @@
 {
- "maj": "2026-12-19T17:37+00:00",
+ "maj": "2026-12-20T05:43+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 43
   },
   {
    "nom": "Google Actu – Procédures collectives",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 90,
+   "nouveaux": 69
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 57
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Droit des sociétés",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 9
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 76,
+   "nouveaux": 31
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 46
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": false,
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 0
   },
   {
    "nom": "Village de la Justice",
@@ -333,6 +341,22 @@
    ],
    "date": "2026-11-27T08:00+00:00",
    "ajoute": "2026-12-19T05:43+00:00"
+  },
+  {
+   "id": "069f0ca475e23fbb",
+   "cat": "DS",
+   "titre": "Le corporate venture capital (CVC) en droit des sociétés : véhicule d'investissement corporate, prise de participation minoritaire, pacte d'actionnaires et gouvernance",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPclVQQlRYbWFtRVJwdk82aFNybHVvdy1KcVFuUDN4YUU3elJZZ3pxaUl1ejByTjZLNi1qY3dwVkVRcjd1cnBfNUJUMnU1MlMxRm9vVkpJNmdEWUJmQnJwMFdhMi1vNVlVQ0twMFpjcDh2VFRjMm9DU2dLTUNjenFmdlplSm9oenh0b3NxVlQtMkhubzJIQ2hjbVBCU0t6Sl9aNVROMWRkSDlKTmRSYVFjeXFTNnpFZHJxUFlBcUJPVUk4NUFNVTIzeGxpaUZFS0lsMkpocjY1Y1dpQ2IxLWpzY3BEcVczV0U4UEpTb2NfYW0tcVNDOE4xOUpOa0JZZS1E?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "actionnaires",
+    "droit des sociétés",
+    "gouvernance",
+    "pacte d'actionnaires"
+   ],
+   "date": "2026-11-27T08:00+00:00",
+   "ajoute": "2026-12-20T05:43+00:00"
   },
   {
    "id": "52f1063f72f06517",
@@ -814,6 +838,19 @@
    "ajoute": "2026-12-19T11:40+00:00"
   },
   {
+   "id": "31c60d765e84126c",
+   "cat": "DS",
+   "titre": "Le changement de date de clôture de l'exercice social en droit des sociétés : modification statutaire, délais d'approbation des comptes et incidences sur les dividendes",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcXR6NmJtV0czZEc3elNMVHNLV1pEczZGYmZSdGpram1kSkJQYjBkcVNDNTNCb2Y4WVpSM3VibDBRNThpYVZHQVY0NUpEcUI1d051am5yaGZudFJlX01aaTJNWXc0aE9qXzllcGdFenhMeUoxcWF4YTJ0ZjU1WEtuWUFXbDZyRVk5cUtyVGdINzkwMkdVbDN6QW1LRUpLUFVtYVAxelBmT3M1cWxfWWJQbjl6cEZrbDFEOXQ1bDV3SjFfWkt2RWdJYkJDaklLTTlRYTdmSnB0WF9yMEhYVXc?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-22T08:00+00:00",
+   "ajoute": "2026-12-20T05:43+00:00"
+  },
+  {
    "id": "71a7d3903742686b",
    "cat": "DS",
    "titre": "La soulte de fusion en droit des sociétés : plafond légal de dix pour cent, ajustement de la parité d'échange, traitement des rompus et contentieux",
@@ -923,6 +960,19 @@
    ],
    "date": "2026-11-16T08:00+00:00",
    "ajoute": "2026-12-15T12:40+00:00"
+  },
+  {
+   "id": "68fbfe22dd8ec4c8",
+   "cat": "DS",
+   "titre": "Le règlement intérieur en droit des sociétés",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRWFvY1FyX3V6SDMteDJubGV4LUNVbDNSMFExMzRNNUUtcVQ5Z0h4Ujc4UzFJNGUxN0NaemlVM0Zsc1VqeUtmbFZkMkJlQUhuMndWYVRka05PT0VuX1ZjNXhXaEpPT1FiakxNVFhjekc3dXJmSGRYWDRUUVRxT3JFRTRocldtZ2RxOUVGbkRsUmUyMWZvNVZGM25XNU9ra2JyVFFLNmNXQ2NCZEtFVzJ6Nk9DNlhXVloxRG9zVzRlUml0M1JrYmVwUEd3?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-11-14T08:00+00:00",
+   "ajoute": "2026-12-20T05:43+00:00"
   },
   {
    "id": "ad4f1c6349fbbb86",
@@ -1618,6 +1668,19 @@
    "ajoute": "2026-12-17T05:50+00:00"
   },
   {
+   "id": "0a30d2a775afad33",
+   "cat": "DS",
+   "titre": "\"La loi sur la fin de vie est votée mais nous restons très vigilants\" : l’ADMD tient son assemblée générale à Nîmes",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtESWFMSENLazd0QUo1WjFucU9BYkpQLWJyLXhpVEtZM3JWNC1NQTZqLUpwOE1OamZNS2RBeEwydnUwc3BzakdGUHI1UjZfbGpFVk5ydVh1LURVd0gtX0FOZ3ZGekV1WVI5Z2dMU1FhclpYRzVBR0Y1QXVDTlpLbVNwWGxLUWhONy1TbzNRbnJuaW1sXzV0TGxsSG9sdkZXeldBQ3BCWmxJaU9sN2g4cmhkMG5ackxqUWNneXR5cDFvQlQ0c2sxNUZBcGhSMENFeVp5NkYwM2VVdHdCMkltODRWZDh4dEJSWnd3OXhwcDk?oc=5",
+   "resume": "",
+   "source": "Midi Libre",
+   "tags": [
+    "assemblée générale"
+   ],
+   "date": "2026-09-23T07:00+00:00",
+   "ajoute": "2026-12-20T05:43+00:00"
+  },
+  {
    "id": "586cebd984cb67ef",
    "cat": "DS",
    "titre": "Votre associé décède : cette clause oubliée peut coûter très cher à votre SAS",
@@ -1920,6 +1983,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "e9020ef5f1160d82",
+   "cat": "DED",
+   "titre": "Liquidation judiciaire et passif d’1 million d’euros : quand tout s’effondre, comment rebondir ?",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnB3b2trem1WTEJDOVdMTWRfd1dLYURrLWtRQWJ0VEt5NURXOXNjNTA5S2xfcmh6MlhMRldGdXBQWEpJdXJuSGdmMkRYQ21DLTUxWUtOZlBpdHVHYTVrTWF0V1NMU0ZlNFdpdDN3MDktUTRFQlFwN0VndzlQSElyYWpCZTBxdXJPTXEzUEVZM2FKUTc3akY0YjI2d3pEV0ZkbW5qcFUwTlRGMFdyam5fQ1laVHpSZw?oc=5",
+   "resume": "",
+   "source": "business-times.fr",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-09-09T07:00+00:00",
+   "ajoute": "2026-12-20T05:43+00:00"
+  },
+  {
    "id": "f547a0143d83c819",
    "cat": "DS",
    "titre": "Mon gérant refuse de convoquer l’assemblée générale de ma SARL : comment forcer la réunion et faire annuler ce qui a été voté sans vous",
@@ -2151,6 +2227,20 @@
    ],
    "date": "2026-08-27T07:00+00:00",
    "ajoute": "2026-12-18T11:48+00:00"
+  },
+  {
+   "id": "245ec3ebdca22e24",
+   "cat": "DS",
+   "titre": "L’abus de majorité en droit des sociétés commerciales",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeFBJdTVwY1JaZnhtT2VLVm55ak9TLUFfeU9uakstR3NraEQ4QmhVY0x6eXlQdUYxTVFLcVNQTmRuYm92TW55ejZSRjFhdkVPR3M0ZG5lLUVoNzJsaUo0MERDa0N2LV9lcmI0dDMwRlgtOXFjQS0tVUMydEVyY01Mc3VqMnYxTTJ6YzM5elo4SzVfTEdRSU13eVVJQmMtVEotNUcxc3ktV2hERGFweWZFLXVhNUZGNm5XYmlSUVZycS1zQS1vSF9adWdKODNRSDZDaFFFQm85OUpnbUpVRno3dERQN1BIUldmdlNrMThESTZZOGc?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "abus de majorité",
+    "droit des sociétés"
+   ],
+   "date": "2026-08-27T07:00+00:00",
+   "ajoute": "2026-12-20T05:43+00:00"
   },
   {
    "id": "dd3ce2d1e13893a0",
