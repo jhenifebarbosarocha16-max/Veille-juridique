@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-20T05:43+00:00",
+ "maj": "2026-12-20T11:40+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 43
+   "nouveaux": 42
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
    "lus": 90,
-   "nouveaux": 69
+   "nouveaux": 68
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -29,7 +29,7 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 9
+   "nouveaux": 1
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 46
+   "nouveaux": 48
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -1308,6 +1308,19 @@
    "ajoute": "2026-12-15T18:27+00:00"
   },
   {
+   "id": "c0f942bd27c64e5f",
+   "cat": "DS",
+   "titre": "Droit des sociétés : Un siècle d’évolution, de 1926 à l’intelligence artificielle, débattu à Fès",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYV9lWkhIUy1US0tfVWVxQTk1U1NfaGRoaWRGdXhOOS1qalQtOU1hdFA5bTBiamRfOVg0bkdKb0pFV2NPa3dEQ1ZzcGpFcEpZZ1VrMlkxU09QRkJYRmMtZFppU2tzcDB0bHExY0ZjdnIzTDQ1bjNDZnRQSi1PVTB1ekl2QXlWSG5DTHZuRU5vZEFnLXNNaDZkR2FpeXRGUS1ZaUdXSWNZWjVUeFRSMEhRNVZSbmxXU29sc1Y2UEZYcXJEaU02YVhEa1BoTQ?oc=5",
+   "resume": "",
+   "source": "L'Economiste",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-10-15T07:00+00:00",
+   "ajoute": "2026-12-20T11:40+00:00"
+  },
+  {
    "id": "691425e7ca821666",
    "cat": "DS",
    "titre": "SARL : le fisc peut maintenant vous réclamer, à titre personnel, les impôts que votre société n’a pas payés",
@@ -1598,6 +1611,19 @@
    ],
    "date": "2026-09-26T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "316abd486995fad0",
+   "cat": "DED",
+   "titre": "Plateforme en liquidation judiciaire : peut-on encore porter plainte, pour quelle infraction et pour récupérer quoi",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLS1aRmRpQlJNQlFuZkF5cEs2SndPTExBa25OUTM1dU14dENSTE8ybE54bUktMWNqeHFrTWhEaUtvbXNOUWMzaGg0aUFSNldJbVJwa2lQUHNETTNqN3VMYi1BZTNyOTE4ZmFfRVBEczBQeVNmWjFjSEJCZmtHTmhhb1Z5LUdsdVRnN21YSkxhODNhQldHNHdVZE9abjVSdzUxenVwUHpqU3E2MVEteldQTERBbXhtemtfOFdsdVFRT3JQNk4zRFhhTi1EWG1TWWFTSXBwTU05V0VPdw?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-09-26T07:00+00:00",
+   "ajoute": "2026-12-20T11:40+00:00"
   },
   {
    "id": "1451b6f3cd156f5d",
