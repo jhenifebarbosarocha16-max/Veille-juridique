@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T17:55+00:00",
+ "maj": "2026-12-21T06:04+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,20 +10,20 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 88,
-   "nouveaux": 67
+   "lus": 87,
+   "nouveaux": 66
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 58
+   "nouveaux": 56
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 17
+   "nouveaux": 18
   },
   {
    "nom": "Google Actu – Droit des sociétés",
@@ -35,13 +35,13 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 32
+   "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 46
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -57,6 +57,19 @@
   }
  ],
  "articles": [
+  {
+   "id": "27dc9542eeaa0574",
+   "cat": "DS",
+   "titre": "Actionnariat salarié par FCPE : qui vote vraiment à l'assemblée générale ?",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3E1dVI4S0NXRDJJNHNGRk5yM1R5dmNuMFMtRXJ1cVJlU0diZ054bEl5ekNDS0M4LXpfeUstMHlRTVlZVmJLc1RVUllYUklQaTFkQUIzTEpmcll0ZnltVW40US14Q1V4ODQyeTNSanduTl8tcjZ0VnZCZEk3dHhnUTZ5dVcyTXRkZ3NVcWdvWU5USFU?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "assemblée générale"
+   ],
+   "date": "2026-12-19T15:07+00:00",
+   "ajoute": "2026-12-21T06:04+00:00"
+  },
   {
    "id": "8c7a2d4a137a1dee",
    "cat": "DS",
@@ -1428,6 +1441,20 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "58fd6b3ec187a03c",
+   "cat": "DS",
+   "titre": "Cession de parts de SARL : la rigueur formelle imposée par la Cour de cassation (Arrêt du 7 octobre 2026)",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXJzc1RhSGtUYXZ4VHZWNlp0YXhpZENLUWx6ZnZGZnBjSjRDUHhsQ3RwMVJYWThpWmxSNXhrbUptamg5UUREbkg1MEd1Mk1mTU1VZkNGcUxqZG16ejdYVGpjeGdvN3g5a0N4d19vLXdCUTc5WXNHYVFTQUhNcUFPMzlyWi1vWHlqaVVneEVxMGloTnBGSGtvRFJBYmRXeENPNXhB?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "cession de parts",
+    "SARL"
+   ],
+   "date": "2026-10-07T07:00+00:00",
+   "ajoute": "2026-12-21T06:04+00:00"
+  },
+  {
    "id": "e0d77b34d3e29398",
    "cat": "DS",
    "titre": "Modernisation du droit des sociétés à Monaco : ce qui va changer pour les « professions du chiffre » en Principauté",
@@ -2632,6 +2659,20 @@
    ],
    "date": "2026-07-24T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "f0e54678c09d678d",
+   "cat": "DS",
+   "titre": "La responsabilité du gérant de SARL à l'épreuve des conventions intra-groupe : les leçons doctrinales de l'arrêt de la chambre commerciale du 6 mai 2026 (n°24-22.639)",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDJEZWlHTDNsX3JzY0E5dWZPd1hhc3R1c3h2NWhKMEpiY2FmZEhab0ZMMU4xWFhqTUQ1YnVQRHBiZFdya294UFVKS0RLY1ZUTVpVZ2ppOVpzV2ltQlNZcWwwa0x0NXRQOUdvTUMzYWNJYWxsVndfOXh5T0QtcEw1X2hjYk5qblh0bDA2djJvRVdOV2doQ0xWQk5tVXc4LTB6X3lWdGJwcEM4VDIxUW1HTjhRcWlma3Ew?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "gérant",
+    "SARL"
+   ],
+   "date": "2026-07-24T07:00+00:00",
+   "ajoute": "2026-12-21T06:04+00:00"
   },
   {
    "id": "5d95bf12a7a61163",
