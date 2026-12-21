@@ -1,16 +1,16 @@
 {
- "maj": "2026-12-21T06:04+00:00",
+ "maj": "2026-12-21T11:52+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 42
+   "nouveaux": 41
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 87,
+   "lus": 89,
    "nouveaux": 66
   },
   {
@@ -35,13 +35,13 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 33
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 46
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -2972,20 +2972,6 @@
    ],
    "date": "2026-06-25T07:00+00:00",
    "ajoute": "2026-12-17T17:44+00:00"
-  },
-  {
-   "id": "ec9eb76d249d3221",
-   "cat": "DS",
-   "titre": "L'extension de l'abus de majorité au conseil d'administration",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRDdaQkVzQnBfeWN5VGdUcE05c1VWd0p1c0hUd1h0djExRzU5WlZnX3M5SXR5UjI5QnlmaGM5QWVvS1FrSl8wbnRwU3gtaEFzcDNoVGp0UjN1TWowU19BMDI3aWxPSUFFalhITllaZnBqajRTN1dHbnZFQ2RCVDVSSnkwZDY1OG9ZeEp0YWZ2TG5POWZCb2F4Q1NLM3hfUQ?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "abus de majorité",
-    "conseil d'administration"
-   ],
-   "date": "2026-06-24T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
   }
  ],
  "arrets": [],
