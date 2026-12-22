@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T05:55+00:00",
+ "maj": "2026-12-22T11:51+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,8 +10,8 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 89,
-   "nouveaux": 66
+   "lus": 87,
+   "nouveaux": 65
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -33,14 +33,15 @@
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 76,
+   "nouveaux": 34
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 48
+   "nouveaux": 44
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -52,10 +53,24 @@
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 0
+   "nouveaux": 1
   }
  ],
  "articles": [
+  {
+   "id": "bacd5a36d5e430e3",
+   "cat": "DED",
+   "titre": "La justice à l'épreuve de l'insolvabilité : le droit de se défendre est-il un luxe ? Par Mathieu Croizet, Avocat.",
+   "lien": "https://www.village-justice.com/articles/justice-epreuve-insolvabilite-droit-defendre-est-luxe,60677.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "resume": "Dans deux précédents articles (L'information est le pouvoir (i) : la loi sur les procédures collectives à l'épreuve des « convenances professionnelles et L'information est le pouvoir (ii) : quand la défaillance du contrôle judiciaire engage la responsabilité de l'État), nous nous sommes intéressés au respect, par les mandataires judiciaires, de leurs obligations d'information et à la responsabilit",
+   "source": "Village de la Justice",
+   "tags": [
+    "insolvabilité",
+    "procédures collectives"
+   ],
+   "date": "2026-12-22T12:00+00:00",
+   "ajoute": "2026-12-22T11:51+00:00"
+  },
   {
    "id": "27dc9542eeaa0574",
    "cat": "DS",
@@ -2931,46 +2946,6 @@
    ],
    "date": "2026-06-26T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "51ad99e63f249d4d",
-   "cat": "DS",
-   "titre": "Loi de simplification de la vie économique : la réforme des sanctions pénales en droit des sociétés",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTYxdXhPWHczLThiUUJ4NzlpcmRQVzRGMl9HVlZjRktPM210MGdjSEN1Y2luUzJHNDBMdEJ1X2xfZVllaEJ5TzA5TkEyMjNNejRoZkt6MTVfQko4aDk1X3N0WjFydlNicGVwN0hidVJicldFLWo4WGljUnBNZVFnelM4ajJmcTZvQ1ByZG9HWjMwVGl1dW81WjR6ZHpxMFFzSGdxbVBIOWt5eG11SGpONUwxaHRvSC0tNmJsUDNrVE1YV2FETXN1dE9hZ045ZEtyS3RraS0teW1ReFJQ?oc=5",
-   "resume": "",
-   "source": "Lefebvre Dalloz Compétences",
-   "tags": [
-    "droit des sociétés"
-   ],
-   "date": "2026-06-25T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "5ff929d3df7059f1",
-   "cat": "DS",
-   "titre": "La cession de parts de SCI à l'épreuve du nouveau formalisme légal : l'acte sous seing privé n'est plus une option",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkI2RmpHZm8tM3NUZ1g2bWZEeTRyZWVqcGFWWTJ5T0ppLXh0SDE1enQ4T21xLS1LNGdEblQ0ZVRtYWRHcWxjbE1SZ3RaM195dmxUcTI1SWpzMXctdndHY3lfNHBYTVh3S295NVB1bHpHVVAwdzFuRVZvV1Y4WTR3RUVTX2JjQWVSLXJsaDlCbWY2ZmM?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "cession de parts",
-    "SCI"
-   ],
-   "date": "2026-06-25T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "1db1acf6ab04ff33",
-   "cat": "DS",
-   "titre": "Webinaire sur l'évolution du droit des sociétés dans l'espace OHADA le 28 juin 2026",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGdEc2lPOEcxZ2RtakRSRDVPNnlXRFdOZUFTb2NsbFBISVpkYXNCZVRRMkRGWWZlQ3lOcWgyVU96OUNvLWZGQU43MXo0T0Jfa29vc25hRGNxUGNsbTRCblBhbEtjSVNDS081OXpFOWhyd2NjSWRVZjdnY0FKS1k3MngtTmZmUU1zRE9lVmhzTWxzZ19RemxTeWFuV21EV1E4U245anVmS0M2NzNZVHpqSVVWRkFnaDhRZm9JRGExMUc?oc=5",
-   "resume": "",
-   "source": "OHADA.com",
-   "tags": [
-    "droit des sociétés"
-   ],
-   "date": "2026-06-25T07:00+00:00",
-   "ajoute": "2026-12-17T17:44+00:00"
   }
  ],
  "arrets": [],
