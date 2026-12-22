@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-22T11:51+00:00",
+ "maj": "2026-12-22T17:50+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 40
+   "nouveaux": 39
   },
   {
    "nom": "Google Actu – Procédures collectives",
@@ -17,7 +17,7 @@
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 58
+   "nouveaux": 57
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 44
+   "nouveaux": 45
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -53,7 +53,7 @@
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 1
+   "nouveaux": 0
   }
  ],
  "articles": [
