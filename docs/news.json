@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-23T11:50+00:00",
+ "maj": "2026-12-23T17:52+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 42
+   "nouveaux": 40
   },
   {
    "nom": "Google Actu – Procédures collectives",
@@ -17,7 +17,7 @@
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 61
+   "nouveaux": 59
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
