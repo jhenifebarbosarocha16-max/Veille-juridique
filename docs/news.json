@@ -1,23 +1,23 @@
 {
- "maj": "2026-12-23T05:55+00:00",
+ "maj": "2026-12-23T11:50+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 40
+   "nouveaux": 42
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
    "lus": 83,
-   "nouveaux": 62
+   "nouveaux": 63
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 60
+   "nouveaux": 61
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -34,19 +34,20 @@
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
-   "lus": 76,
+   "lus": 77,
    "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 46
+   "nouveaux": 47
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 0
   },
   {
    "nom": "Village de la Justice",
@@ -2930,20 +2931,6 @@
     "abus de majorité"
    ],
    "date": "2026-06-28T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9bf07e998862a2bd",
-   "cat": "DS",
-   "titre": "Devoir de loyauté -Le gérant d’une SARL peut-il créer une société concurrente",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUTJZekh0cXBPNS1MQlh2WTVJYm9PQlY0dlF6ZENDWTlldzdLZEM5LW01cmVvNXc1ZVlhSkZXbTR2NUhkamR1UWJvYkRwb0dQTlpYWFFkakxoeWpjaG1mOXVVNHhQcy1ldlY0X3dn?oc=5",
-   "resume": "",
-   "source": "Entreprendre Service Public",
-   "tags": [
-    "gérant",
-    "SARL"
-   ],
-   "date": "2026-06-26T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   }
  ],
