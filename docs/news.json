@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T17:52+00:00",
+ "maj": "2026-12-24T05:56+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -17,7 +17,7 @@
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 59
+   "nouveaux": 60
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 48
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
