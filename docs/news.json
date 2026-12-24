@@ -1,23 +1,23 @@
 {
- "maj": "2026-12-24T11:52+00:00",
+ "maj": "2026-12-24T17:49+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 40
+   "nouveaux": 39
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 84,
-   "nouveaux": 64
+   "lus": 83,
+   "nouveaux": 63
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 58
+   "nouveaux": 57
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,19 +29,19 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 1
+   "nouveaux": 7
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 77,
-   "nouveaux": 33
+   "nouveaux": 31
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 48
+   "nouveaux": 47
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -944,6 +944,20 @@
    ],
    "date": "2026-11-18T08:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "e6f4dd38b82441dd",
+   "cat": "DED",
+   "titre": "Insuffisance d'actif et faute de gestion : dirigeant assigné en liquidation judiciaire, comment contester et limiter la facture",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS20waDI0ajJLN1dhQ3VwMWZzSGJlT0ZiM2dSamplUUduQzAzSk9Db1hlN1d2cnpMZDUtT0FWaHl5WVl4cVRnUDd1YTJJajJqVXM1a0N5SmhMaE9wdVNWLTd5RGN4eFNrX1lIYmZtVzNYdHZTLTRuVE8yeDdvanEzVS1vZmVXUUIxRjJaeThSOA?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "dirigeant",
+    "liquidation judiciaire"
+   ],
+   "date": "2026-11-18T08:00+00:00",
+   "ajoute": "2026-12-24T17:49+00:00"
   },
   {
    "id": "a35272c5c07d3ea3",
