@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T05:56+00:00",
+ "maj": "2026-12-24T11:52+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,14 +10,14 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 83,
-   "nouveaux": 63
+   "lus": 84,
+   "nouveaux": 64
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 60
+   "nouveaux": 58
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,7 +29,7 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -162,6 +162,19 @@
    ],
    "date": "2026-12-13T15:15+00:00",
    "ajoute": "2026-12-14T07:11+00:00"
+  },
+  {
+   "id": "0a27d04c044333c5",
+   "cat": "DED",
+   "titre": "En cas de liquidation judiciaire, le pas-de-porte indûment versé peut être réclamé",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeDRXclNNbkJqTEwyeW13cTdTeW43a19GU1pmQWVFVy1WYzBMaFRLZTJoa2p0ZFpuNXNvSk5aZm1FdmFzd2lIaUwtUVEydFYwUXFMQVRXbzEtbkhySmk2aU5XWTQ2SXVHcW8tZTJUS1NlT2hiZlZBdVB4blBGN2JrMzZVUHZPcTc5aFowOWt5RXA0OEJwbDdCWDdVRnZmLTRnVkx6VFpydVhnZV9rOFBwTTNyWmdEcDZXWUhXSEpIYTV4MWhhX2dIZUUtbklmUnhIWDlMWkJIMlBXaWxLYWQ5dNIB5gFBVV95cUxQeTdmWFl0dVQ4dFJZaXVlQi1QZm41THJUWTlvbHIwVWZjWV9BWWFtSFp5U0JEN3JDMzEzR2tUN1VJQUVkNUZ1VnFfZVkxX0EzOUVkVjZzZWhlVmtiaDNnZ2ZZT1lBempvSUdxZ040WWZRcFNfM0JTcG1ieDItZERRRFVYM04wT3NoNlVYWVM1VHZ2bVhxZUxDSXRGZ2x6M1I5RG1INm1ETWctdFU0QlN5dmRwMzNjN0ZFVEtqNGtvb0pGTGVYcnY2MERCd2pIZGlhN016TnN1Mjdhc1BCWTFWaVQ0elM4UQ?oc=5",
+   "resume": "",
+   "source": "La France Agricole",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-12-10T08:00+00:00",
+   "ajoute": "2026-12-24T11:52+00:00"
   },
   {
    "id": "c60f00a3a13f3751",
@@ -1519,6 +1532,20 @@
    ],
    "date": "2026-10-04T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "90a839fd39e092ec",
+   "cat": "DS",
+   "titre": "L’abus de minorité en droit des sociétés : délimiter l’entrave et sanctionner le blocage",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObUdVQ05ITUFwUU1odnVDaWh3bU9HZ1NsckVvWkZyV0JPbHpZUUVXTnhxQkFZVDR4bFVjRnRDb3h1NU1FdG4xcmlOZFVza0tMWlhSaEpZX0JFeFBpVnFFbUJOal94c0FiSGxJVjRoXzNPbmQxT2Q2czJSMjZWV3lFdm5rdWZzTXhxbUpZczluMzJNaHg3RGVr?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "abus de minorité",
+    "droit des sociétés"
+   ],
+   "date": "2026-10-03T07:00+00:00",
+   "ajoute": "2026-12-24T11:52+00:00"
   },
   {
    "id": "4ae5412d8e723769",
