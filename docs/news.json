@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T17:49+00:00",
+ "maj": "2026-12-25T05:58+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -17,25 +17,25 @@
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 57
+   "nouveaux": 56
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 17
+   "nouveaux": 16
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 7
+   "nouveaux": 9
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 77,
-   "nouveaux": 31
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -1776,6 +1776,19 @@
    "ajoute": "2026-12-17T05:50+00:00"
   },
   {
+   "id": "f676644b115cbb3d",
+   "cat": "DS",
+   "titre": "Réforme juridique : le nouveau régime des nullités en droit des sociétés",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS0NZd0hlaEdxYWswWHdfZThNRmRuUjB5NVdzZE1DanVxZE0tNEhnSVY5MnV5QmpIWW1JbkVEZUIwRzlBTUoxMWtiX212LUlpblloVDRCR3BXMk9VbmY1ZnRvTDdNaENZNHdkQUxqY2hJaU9KVlJFWDlOVUxmd29TV1ZRQTJfdzNVcWUtWko1T09KVm1QWFBScWFkN09TRHQtaXFlZ1FNRjFqMzdRNUc3cGQxZmR1Q1Y5SUN2TlRiZ2lqUFNOWkZJNW1oR0hLT0JvSnVRejJUSHM3WmdzVXBjNUhqRXE4VHFKTzZnb1luLVhJWDhiUjVnXw?oc=5",
+   "resume": "",
+   "source": "Legal 500",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-09-23T17:55+00:00",
+   "ajoute": "2026-12-25T05:58+00:00"
+  },
+  {
    "id": "0a30d2a775afad33",
    "cat": "DS",
    "titre": "\"La loi sur la fin de vie est votée mais nous restons très vigilants\" : l’ADMD tient son assemblée générale à Nîmes",
@@ -1787,6 +1800,19 @@
    ],
    "date": "2026-09-23T07:00+00:00",
    "ajoute": "2026-12-20T05:43+00:00"
+  },
+  {
+   "id": "5ff40f6d442989af",
+   "cat": "DS",
+   "titre": "Obligations vis-a-vis du comite social et economique (« CSE ») dans les societes par actions simplifiees de plus de 50 salaries pour les operations relevant du « droit des societes »",
+   "lien": "https://news.google.com/rss/articles/CBMihANBVV95cUxOOEZFcllkbHdCRG1pNGt6SF9YSkZzWmhPaVhVb2VCV0QtMF9aSC1jTGZPOHdWNmtCNFNyZHZieGNGaksxZF9IREhWRXR3VWVxWjB0WG9TVThqVTIwZFJ2S05rTlRTNkpfa0FfRjNuZ2dhSmRzSXNCNktmSmRuSjZzUk5XZWthd3FJYlpGdmVETXQwS096c1JWbTN2TTNlSXktdzA1dE5VRWRUUDhjcTluSEtILXBzTWJvYWpydkM2VlBMQ3ZtS3RyMk1VeTF4d1FLZ0dRZUsyUmpUdjBFT0V4X2t4UjByYUhYS0gxX1RDT1U2MF9MdmUxX21NLTdOaWxMeDhqSmdhc0E5a3FzdE14ZzZNelROV3pUUG14RTJGeXZWWnpQT3NjTzF2VWdKdE00ci1XdEFYb3R0ZjRQTG9ldUVDZ0ItQTYtN0w5U3hULTVEZWNmM3p1OF94S2ZtaFQ4VGsyUk1PZnhCVmYtcmtmc2lLekZodUxTVmVibm4xWHRXWnRr?oc=5",
+   "resume": "",
+   "source": "Legal 500",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-09-22T23:44+00:00",
+   "ajoute": "2026-12-25T05:58+00:00"
   },
   {
    "id": "586cebd984cb67ef",
