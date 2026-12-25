@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T05:58+00:00",
+ "maj": "2026-12-25T11:46+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,8 +10,8 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 83,
-   "nouveaux": 63
+   "lus": 85,
+   "nouveaux": 65
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -23,25 +23,25 @@
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 16
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 9
+   "nouveaux": 6
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
-   "lus": 77,
+   "lus": 76,
    "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 48
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -2986,19 +2986,6 @@
    ],
    "date": "2026-06-29T07:00+00:00",
    "ajoute": "2026-12-15T06:47+00:00"
-  },
-  {
-   "id": "7d0e22a65d3ed32a",
-   "cat": "DS",
-   "titre": "Point de départ de la prescription de l’action en réparation d’un abus de majorité : illustration",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONkJmMmZkbjNGZ2JQb1E4c21HendCc3ZSNTJ2ckFld2Q4WTkzeGRkejEtNDdReGp2cEc0b3U1MTAyUWc2R0ZpSjNkX2Z2dmdUR1pwN1ZLTVNsNnNvRzljc09sVm96c05ZRm04R2E2eU0tMm9XRTRBRWpiTGFnNFNjOUZIWFpCMVZWempPYUNueV80VU84UVJDdnpGSndUWnhTNGljWWpXNGRLeVFzaTJMZzBGZVU2Z1RuQVdVSER4VllZZW5jbzNFUEJQMXlkRUROZmUyLUcyaE14YVVhbDQ2LTRwemlvSkItSFlZTk1lclBqUQ?oc=5",
-   "resume": "",
-   "source": "Open Lefebvre Dalloz",
-   "tags": [
-    "abus de majorité"
-   ],
-   "date": "2026-06-28T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
   }
  ],
  "arrets": [],
