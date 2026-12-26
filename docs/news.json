@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T05:48+00:00",
+ "maj": "2026-12-26T11:40+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,8 +10,8 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 86,
-   "nouveaux": 68
+   "lus": 87,
+   "nouveaux": 67
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -35,7 +35,7 @@
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 33
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -795,6 +795,19 @@
    "ajoute": "2026-12-19T05:43+00:00"
   },
   {
+   "id": "a92914f87ef469ff",
+   "cat": "DED",
+   "titre": "Maison de la Literie redressement judiciaire : ce que juge l'arrêt du 12 novembre 2026 sur les redevances, l'enseigne et l'astreinte des franchisés",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSUtxTno2ZURSenZnTHYzbWpoZURiNHU4MGU3Wnp2dEpqM1JTODlZTkgxa3U0cVk1ODBqR1RtUmg5RkhvWUxma3FHenZvclpJcXRBX3R0VEFpZVA3NDFMbGxsUUh1OEFIa2lfeE9DWHAzUURtSGJyRG1QWE84RUM1U2VveWQ1SEhlek00V3F1alZ1SnAwdXVHUlo1eWFrejZlaXpJYzl6dWc4blNLRTJWTGZ6a0hGd3EwZVVDZkZSZ2JFQjA5MElhVllGSXVhQWVtOS1CVGJid3lud3JY?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "redressement judiciaire"
+   ],
+   "date": "2026-11-23T08:00+00:00",
+   "ajoute": "2026-12-26T11:40+00:00"
+  },
+  {
    "id": "4828a593effea126",
    "cat": "DS",
    "titre": "Le bulletin de souscription en droit des sociétés : mentions obligatoires, contrat de souscription en augmentation de capital, libération des fonds et contentieux de la nullité",
@@ -1456,6 +1469,20 @@
    ],
    "date": "2026-10-09T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "cddf784ab370fa7b",
+   "cat": "DS",
+   "titre": "Validité des actes du gérant de SARL accomplis au mépris de l'intérêt social",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS3JCODE3amRBZVJvVEFVcENIdVRTNnJERXA0MEQxSzFlZUNWd0pjdmNUQXJETTdQeS1aUkVsSVJ2RHM3QjZfelB3cjdPamJUelNYMFoweFFjdUFLYkllQ3FraDVEWnJUMTRxSmVvZENzUWltb1ppZjVBdWJBQ1JUMUVCdUlZb0hFVlBvR3R3bDczQVNQU0dLWkJYT2o1THNHZERMQ0dPQkx5c0NxWERuZnhlX0o4STBOOHRTaUlpZnZPaG9qbm5RV0EwU2VvckJoY3gzWHVlZw?oc=5",
+   "resume": "",
+   "source": "Le Monde du Droit",
+   "tags": [
+    "gérant",
+    "SARL"
+   ],
+   "date": "2026-10-09T07:00+00:00",
+   "ajoute": "2026-12-26T11:40+00:00"
   },
   {
    "id": "ec683e51b93380eb",
@@ -2638,6 +2665,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "d10515c06bd0717d",
+   "cat": "DED",
+   "titre": "La compensation des dettes connexes en procédure collective : régime juridique, conditions de fond et opposabilité",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWxSeGV1aGY2b19TT1BBOGJNWHlDM1N1MUs3clozYTB6RFhqOUgyY2R4TGVjanJoUmJQZEtxQm5aalZ4am1aVF9pdVZiNk51WFg3bGhqd0ZIUlRSdFhRQXh0TWtMOGo5Rk44TFZkS25YLWRtUGp5OTl4Y1RRNHlxSmVqX0hiNjJIRkVRMA?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "procédure collective"
+   ],
+   "date": "2026-08-06T07:00+00:00",
+   "ajoute": "2026-12-26T11:40+00:00"
+  },
+  {
    "id": "2284d03dee8b6618",
    "cat": "DS",
    "titre": "La prohibition des clauses léonines en droit des sociétés : fondements et applications contemporaines",
@@ -2988,19 +3028,6 @@
    ],
    "date": "2026-07-01T05:04+00:00",
    "ajoute": "2026-12-14T07:11+00:00"
-  },
-  {
-   "id": "1322365fa11dbda3",
-   "cat": "DED",
-   "titre": "Entreprise en difficulté en 2026 : que faire depuis la fin de la procédure de sortie de crise ?",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTBaMjJ4dWRmU1FmdzV2VUFuLVF4ME9sVEhNM19RdDZLYXE2TG5LYTlPazBKY1oxb0k2RzdVYkk3djJ1cXdHZy0zS2lzY0JhZmRqZFF5OGJlWjUyaEhINUpFNkN0YkZxaHh3ZWpEa08zSnI0NWZhMjZudU1hbmJKZUZCVkhpbFVjRHFHZE9QOUhNUXJrUjJfWVh3aUhhdGRTOElzajFzUFF1aXJhSDFsdA?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "entreprise en difficulté"
-   ],
-   "date": "2026-06-29T07:00+00:00",
-   "ajoute": "2026-12-15T06:47+00:00"
   }
  ],
  "arrets": [],
