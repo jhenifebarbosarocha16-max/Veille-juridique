@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-25T17:45+00:00",
+ "maj": "2026-12-26T05:48+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 39
+   "nouveaux": 38
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 84,
-   "nouveaux": 64
+   "lus": 86,
+   "nouveaux": 68
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -57,6 +57,21 @@
   }
  ],
  "articles": [
+  {
+   "id": "0da758d83d2db004",
+   "cat": "DS",
+   "titre": "Pacte d'associés, BSPCE ou statuts mal rédigés par votre avocat ou votre expert-comptable : prouver la faute et être indemnisé",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWF6YzJnTUgyMGRDd1U4ZS1oVHFEcF9jVmhrMnZzcEVsUGFFTGdQRWF1SF8yRXN1bGxteEZDNm5wSDZwQkItRUZfbUpvUm1oQmU3V0t5d0dGX200MGN3R2dHTFRtU3pxcm1JTEViUVQ3WkdQQmZZQnJzRVJCMkg4Q1NfQ3NJeV94TDVUYWxQcVVya0JWLUVCQmhibFVxN1FYd2hKb2NVdEM1aGhPWkFJ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associés",
+    "pacte d'associés",
+    "statuts"
+   ],
+   "date": "2026-12-25T06:49+00:00",
+   "ajoute": "2026-12-26T05:48+00:00"
+  },
   {
    "id": "bacd5a36d5e430e3",
    "cat": "DED",
