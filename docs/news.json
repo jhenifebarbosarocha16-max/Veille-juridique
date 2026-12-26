@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T11:40+00:00",
+ "maj": "2026-12-26T17:40+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,14 +10,14 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 87,
-   "nouveaux": 67
+   "lus": 86,
+   "nouveaux": 66
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 55
+   "nouveaux": 54
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -53,10 +53,25 @@
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 0
+   "nouveaux": 1
   }
  ],
  "articles": [
+  {
+   "id": "618d14da8df1a2dd",
+   "cat": "DED",
+   "titre": "Liquidation judiciaire et protection de la résidence principale : l'insaisissabilité de plein droit à l'épreuve de la jurisprudence. Par Joan Dray, Avocat.",
+   "lien": "https://www.village-justice.com/articles/liquidation-judiciaire-protection-residence-principale-insaisissabilite-plein,60526.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "resume": "Vous êtes placé en liquidation judiciaire et vous vous demandez si votre résidence principale est protégée ? Votre logement familial peut-il être vendu par le liquidateur ou saisi par une banque, le fisc ou un autre créancier ? Depuis la loi dite « Macron » du 6 août 2015, la résidence principale de l'entrepreneur individuel bénéficie d'une insaisissabilité de plein droit. Mais cette protection, l",
+   "source": "Village de la Justice",
+   "tags": [
+    "créancier",
+    "liquidateur",
+    "liquidation judiciaire"
+   ],
+   "date": "2026-12-26T15:30+00:00",
+   "ajoute": "2026-12-26T17:40+00:00"
+  },
   {
    "id": "0da758d83d2db004",
    "cat": "DS",
