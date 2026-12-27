@@ -1,41 +1,38 @@
 {
- "maj": "2026-12-27T05:50+00:00",
+ "maj": "2026-12-27T11:45+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 39
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Procédures collectives",
-   "ok": true,
-   "lus": 86,
-   "nouveaux": 66
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 54
+   "nouveaux": 59
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": true,
-   "lus": 50,
-   "nouveaux": 16
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 11
+   "nouveaux": 7
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 33
+   "nouveaux": 35
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -45,9 +42,8 @@
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Village de la Justice",
@@ -1404,6 +1400,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "91d244a088ee651e",
+   "cat": "DS",
+   "titre": "Fès : Le droit des sociétés appelé à accompagner la dynamique de la régionalisation avancée (Rencontre)",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOE9ERERpcG9ldEdzWU5Ya1dUaVFtZzk1d3ZtT0J3b2lpWnRHOTBJQTdsZzFQTlVsbW9mR0VWYk9peXVlTUVBZkhTbmJnaHN6QnFZeTJpeElqRXdYcHQ1ZGZUcjJWdnhqbVVxbkZsVjFCS2R4YzM2UU5xNUlkYWNKWXRIRTItd1lIQm9mMW1TRjVuNU5jYVBVZGhvQ0lYalR6TEdWd2hLaXpEYi0wVzJ0VS1VR0lwNldDRVhka2ppTFM1ZmxvY3JvWmlRdWgxUWs1Xy1R?oc=5",
+   "resume": "",
+   "source": "MAP Express",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-10-17T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
+  },
+  {
    "id": "7d28fb0fe75f03fe",
    "cat": "DS",
    "titre": "SOCIETES – Cession de parts sociales : l'agrément des associés ne dispense pas des formalités de notification",
@@ -1442,6 +1451,21 @@
    ],
    "date": "2026-10-14T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "d752fbc680dd6ea6",
+   "cat": "DS",
+   "titre": "Clause d’exclusion d’un associé de SAS : validité, droit de vote et contestation",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnVfWnRCU2dDd0UtODdQVTQzc3lodzNLT2R0R0JITXY5R0MzMzE0MGlFRzBIb0MwbGVLNmF5LXk4Z3BMbTVmaXJHNU5nS1FwWmdrVDRPbEtfbEQzdlBpNUtXRG40a09rUkZvQTZPYWwxbUh0RDNZc1VRVXdTMzh3ZlhNLVdnMnI2ejNOSmsweHE?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associé",
+    "droit de vote",
+    "SAS"
+   ],
+   "date": "2026-10-12T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
   },
   {
    "id": "0845a2eb6fefbbe5",
@@ -2063,6 +2087,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "84f7afd7ec703e38",
+   "cat": "DS",
+   "titre": "L'action sociale ut singuli en droit des sociétés : conditions de recevabilité, formalisme procédural et responsabilité des dirigeants",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalRjVTRjdGxnaUJEb20yQXVMU0tYLXk3TjdlSVdYNjgtRk05aE9KWkNrT0VLOUdDS182YXNLZ1RRdjQ5MGJqSHRXbzFzeGF4amJOQkUzTkZ4NDdMbnQxaUs5akJPam9YcHVZR2xoQW5CTzhTVUNrTVBkOU1ua25TOTNlX1JuYnJCbWRpWE1ZS1JhN2E0bW5ObnE5ZS1GQ3NibHBWdW9scEk3YkJYbWt5WA?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-09-16T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
+  },
+  {
    "id": "9a28943b3d17ce82",
    "cat": "DS",
    "titre": "On ne m'a pas convoqué à l'assemblée générale : comment faire annuler les décisions en SARL et SAS (2026)",
@@ -2532,6 +2569,20 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "6866a69131b7403c",
+   "cat": "DS",
+   "titre": "L’opposition des créanciers à la fusion-absorption de sociétés : procédure, délais, effets et gestion du contentieux devant le Tribunal des activités économiques",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHlDQXh5SWxwT2dFcERGMjJ6Sm5VVjB4TnFkOV9id1daRnZ2YlJvLUxlMWp1dXdvbm9EbjdNMlkyMjdsR2YyeWUyRG5CcnZZQUEwN0JKVVRuN2JUUUp2WDhfelIzM1hzdzEyX3Q1d29LaF9UTUZRZzZLNXk5T0VsQ2FoYWxYSGk3cEJWVkFET0doQ0o1bUk2QUhFWUVtaDJ3M0E?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "fusion",
+    "tribunal des activités économiques"
+   ],
+   "date": "2026-08-18T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
+  },
+  {
    "id": "5c103757c2829892",
    "cat": "DS",
    "titre": "L'abus de majorité dans les décisions du conseil d'administration…",
@@ -2628,6 +2679,21 @@
    "ajoute": "2026-12-15T12:40+00:00"
   },
   {
+   "id": "59d9b233d5f9a33e",
+   "cat": "DS",
+   "titre": "L’exclusion d’un associé de SARL : validité des clauses statutaires, droit de vote et rachat des parts sociales",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZdzN2TGlybk5iMkZsUGFQaDR2YlVQTzNETnR1UWlJanByQmNvWFVFZGpoc291dm9rR2p0UHk4U2JuNk1mSlhpR0htR2x6UFlQdVBPcEcwTDVJV3p5c0cteGM0RHNsS0RWRkVscmQ3aU9wcmF6NTF3?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associé",
+    "droit de vote",
+    "SARL"
+   ],
+   "date": "2026-08-12T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
+  },
+  {
    "id": "cf7c0ec10fb90dc1",
    "cat": "DED",
    "titre": "La compensation des créances connexes dans les procédures collectives : l'exigence d'un ensemble contractuel unique et le sort du recours subrogatoire de la caution (Cass. com., 6 mai 2026, n° 23-23.937, publié au Bulletin)",
@@ -2693,6 +2759,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "596fc5df4d6ede2d",
+   "cat": "DS",
+   "titre": "L'action oblique en droit des sociétés : conditions d'exercice et articulation avec la responsabilité des dirigeants",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWZLcHVVcUxuUGEzaWpfRS13ejIzR3M1VFNzVlNEeUp1X1ZCeU1DQkphRHZKTmRmdVM4TjF3aU9xcEhPLTZWODNlT0gyQ2dTOTlNQ1pOS0t0WmtNVHRreldNR0g2aG1lVUxReEFxRE80cm1fdVpjOTdaaVMzU0xRV0wxTjNrV3hMazlic09BckVmUDl2QjNRWjlBMV81alBwWjY0LXZmQ1I?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-08-08T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
+  },
+  {
    "id": "d10515c06bd0717d",
    "cat": "DED",
    "titre": "La compensation des dettes connexes en procédure collective : régime juridique, conditions de fond et opposabilité",
@@ -2731,6 +2810,19 @@
    ],
    "date": "2026-08-03T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "7097731a3526a849",
+   "cat": "DS",
+   "titre": "La prohibition des clauses léonines en droit des sociétés (article 1844-1) : contours et sanctions",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWk92X2lkbGMxTlo1dWFNTEkzc0Jjb2l1Y1dKV2ZnTXBaVXB3SW9GaWxCN1NnakVWSDhKRUlaM3VYRlBhM1VKZGxvVVF2cElMcWhlRHNERVV1dV81LUdVYWRaMG9qYzMzWFVOT3BCdnI1YW4xanZuMlMyUFpEZjNpV3lYQkpONlJ5LUlUQUtINEd2RWZ0RG5QaGxuMzMzRHFKeG1xbmZOSDA4QTZMZnpMWW9iUQ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-07-30T07:00+00:00",
+   "ajoute": "2026-12-27T11:45+00:00"
   },
   {
    "id": "593bdb6f6841c1bc",
