@@ -1,32 +1,35 @@
 {
- "maj": "2026-12-27T11:45+00:00",
+ "maj": "2026-12-27T17:39+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 37
   },
   {
    "nom": "Google Actu – Procédures collectives",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 87,
+   "nouveaux": 68
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 59
+   "nouveaux": 55
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 16
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 7
+   "nouveaux": 0
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -38,12 +41,13 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 46
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 0
   },
   {
    "nom": "Village de la Justice",
@@ -2570,7 +2574,7 @@
   },
   {
    "id": "6866a69131b7403c",
-   "cat": "DS",
+   "cat": "DED",
    "titre": "L’opposition des créanciers à la fusion-absorption de sociétés : procédure, délais, effets et gestion du contentieux devant le Tribunal des activités économiques",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHlDQXh5SWxwT2dFcERGMjJ6Sm5VVjB4TnFkOV9id1daRnZ2YlJvLUxlMWp1dXdvbm9EbjdNMlkyMjdsR2YyeWUyRG5CcnZZQUEwN0JKVVRuN2JUUUp2WDhfelIzM1hzdzEyX3Q1d29LaF9UTUZRZzZLNXk5T0VsQ2FoYWxYSGk3cEJWVkFET0doQ0o1bUk2QUhFWUVtaDJ3M0E?oc=5",
    "resume": "",
