@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-26T17:40+00:00",
+ "maj": "2026-12-27T05:50+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 38
+   "nouveaux": 39
   },
   {
    "nom": "Google Actu – Procédures collectives",
@@ -29,13 +29,13 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 7
+   "nouveaux": 11
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 32
+   "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -53,7 +53,7 @@
    "nom": "Village de la Justice",
    "ok": true,
    "lus": 3,
-   "nouveaux": 1
+   "nouveaux": 0
   }
  ],
  "articles": [
@@ -232,6 +232,19 @@
    ],
    "date": "2026-12-07T11:48+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "14580bfd07f64603",
+   "cat": "DED",
+   "titre": "Le dessaisissement du débiteur en liquidation judiciaire : portée de l'inopposabilité patrimoniale, exercice des droits propres et voies de recours",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOODRDZWNXbkdsZTQySmVHS0pqYTJQbmdqNVNtWHY2aE1QeTVzV0lKM3dNaldjb2tGOHdxdkFTcE9HTVJGdU1HM0dZcWZJOUZvbHdadEJMY3hKZExzWDZXbU4tMDUtbEN0MGU3NEs4V1dtdjFnNzdEaXFZWkdnSWNtUXhiazdYNkNzU2t3aVdHcmo4b0RVOTlaemJSWEtDcXlHTE00WTItT280QkxiTUNLUXV5RlE5TERGbUUtWQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-12-07T08:00+00:00",
+   "ajoute": "2026-12-27T05:50+00:00"
   },
   {
    "id": "d8a993e62b6f514b",
