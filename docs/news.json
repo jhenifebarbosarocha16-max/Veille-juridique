@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T06:06+00:00",
+ "maj": "2026-12-28T11:55+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -11,13 +11,13 @@
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
    "lus": 88,
-   "nouveaux": 69
+   "nouveaux": 70
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 56
+   "nouveaux": 54
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,13 +29,13 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 14
+   "nouveaux": 16
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 33
+   "nouveaux": 32
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -57,6 +57,19 @@
   }
  ],
  "articles": [
+  {
+   "id": "40cae48b7138a522",
+   "cat": "DS",
+   "titre": "Parts diluées par une augmentation de capital pendant le divorce : contester l'assemblée et défendre votre part au partage",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDQ4elliMk95RUo1ZGEtVm1Jb25jdmlyVERaVXpHR3FZcWpCZlZGenpWTlhJUGUzRXBEdTk5STNaMU80N05fbFZFdnNlS1VuWGhxb3VUMmNaRTdWYXBucFFIc0FKSFhBeHpwVUtPMmhqSThSUkRLcjc4MmhiRGhHLUZxMzFqY0RWR1M0VFVCTXFtd2c4bmNYSk10S0xQdFVEanVNQ2FSdw?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "augmentation de capital"
+   ],
+   "date": "2026-12-28T06:02+00:00",
+   "ajoute": "2026-12-28T11:55+00:00"
+  },
   {
    "id": "618d14da8df1a2dd",
    "cat": "DED",
