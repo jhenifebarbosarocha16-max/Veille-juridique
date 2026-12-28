@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T11:55+00:00",
+ "maj": "2026-12-28T17:52+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,14 +10,14 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 88,
-   "nouveaux": 70
+   "lus": 89,
+   "nouveaux": 71
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 54
+   "nouveaux": 56
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,19 +29,19 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 16
+   "nouveaux": 2
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 32
+   "nouveaux": 35
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 47
+   "nouveaux": 48
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -3018,6 +3018,20 @@
    ],
    "date": "2026-07-16T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "3ff8dfca6e36baa5",
+   "cat": "DS",
+   "titre": "Cession de parts de SCI et sociétés à prépondérance immobilière : le nouveau formalisme de la loi anti-fraude du 25 juin 2026",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2JTMWJFUTIwMlh1bDNaMUc4LUJWcU9PeHVFdHcxS19WTFA0MFU1ZXhlcmtfQmh1UC1MUmFhalZkZzB3QlRDbGxPN3piV1BULWZhMXg5MUZjNEY3VWJkR1RKY2d6NldjZ1ExSTRfbFNyaUE5RWFXS1RNU2pObkJaV2dXTzhIYTRHY2VUYThjd0tJdmc0Q3c?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "cession de parts",
+    "SCI"
+   ],
+   "date": "2026-07-16T07:00+00:00",
+   "ajoute": "2026-12-28T17:52+00:00"
   },
   {
    "id": "b0444c4c537045ce",
