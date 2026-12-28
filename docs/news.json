@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T17:39+00:00",
+ "maj": "2026-12-28T06:06+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,14 +10,14 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 87,
-   "nouveaux": 68
+   "lus": 88,
+   "nouveaux": 69
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 55
+   "nouveaux": 56
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -29,19 +29,19 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 0
+   "nouveaux": 14
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 35
+   "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 46
+   "nouveaux": 47
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -3139,19 +3139,6 @@
    ],
    "date": "2026-07-02T07:00+00:00",
    "ajoute": "2026-12-14T18:30+00:00"
-  },
-  {
-   "id": "e3522590d694abf0",
-   "cat": "DED",
-   "titre": "Procédures collectives : la Cour de cassation réaffirme la rigidité du passif",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpnMEFUNmNPcG1GTWJ4S0JQbzdob3lxcGJGMVljeGhJTEstbHowVkg1U1V1TWZpMVdFT3N6NkQtNGdYcmQwenFvY1R3MWt5czJfcFhkUVJvbE9ldUVQVi1mWHJRRXp1RWdmM0xIbm1yZDgteWRVVXdSU2VmM1Y5VjhLNU1kWXNTaE1GSUNZbHBpNUF2R3pHemZRRQ?oc=5",
-   "resume": "",
-   "source": "JSS.fr",
-   "tags": [
-    "procédures collectives"
-   ],
-   "date": "2026-07-01T05:04+00:00",
-   "ajoute": "2026-12-14T07:11+00:00"
   }
  ],
  "arrets": [],
