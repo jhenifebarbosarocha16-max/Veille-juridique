@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T17:52+00:00",
+ "maj": "2026-12-29T06:33+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,32 +10,31 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 89,
-   "nouveaux": 71
+   "lus": 93,
+   "nouveaux": 75
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 56
+   "nouveaux": 55
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": true,
-   "lus": 50,
-   "nouveaux": 16
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 2
+   "nouveaux": 1
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 35
+   "nouveaux": 34
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
