@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-29T06:33+00:00",
+ "maj": "2026-12-29T11:53+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 37
+   "nouveaux": 38
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 93,
-   "nouveaux": 75
+   "lus": 91,
+   "nouveaux": 73
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -21,20 +21,21 @@
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 15
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 1
+   "nouveaux": 2
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 34
+   "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -2268,6 +2269,21 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "1459dae9b24f50fc",
+   "cat": "DS",
+   "titre": "La clause compromissoire en droit des sociétés : pacte d'associés, principe compétence-compétence et transmission",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaEtxRU5KYzRaaVo5NmRjTEhVdGl1ZmJmX2FxVWx3cUxNUzZaSDJLNFFHYU5sQ3RNNjJSQ2M5OEJMSEl1VEFxcDgxZUdZVnFhTDhMV3dQRFhrNkxvdG50NU95SnNLREVMYnVIblVudFotbjNsUkVVN1lYaGxUd3JpQzVWVVhROXdIdkdtMFhaeGQzRnd6ZHZfMllWUmxQOHFfZHFB?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associés",
+    "droit des sociétés",
+    "pacte d'associés"
+   ],
+   "date": "2026-09-08T07:00+00:00",
+   "ajoute": "2026-12-29T11:53+00:00"
+  },
+  {
    "id": "21dfed0062538ce0",
    "cat": "DS",
    "titre": "Les actions de préférence en droit des sociétés : émission",
@@ -2788,6 +2804,20 @@
    "ajoute": "2026-12-27T11:45+00:00"
   },
   {
+   "id": "dc37019bbf027bda",
+   "cat": "DS",
+   "titre": "L’exclusion statutaire d’un associé de SAS : règles de vote, d’évaluation et de nullité",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzVaRm96eGZ4R3JrbjAtYWtKVm83M0xBRWZpZndpVGdyU1J3SUZyWldrWDI4RF9iMEVuZDBnVGxrNy1lanRUSkY1eDZMYjRZWlNUTm1HeWFiS29GRjFhTVYtRmp2TWY3X2FWblJja3ZFVll5M2xYdlNScWZUT3hXZWxENTNRdnJaQXdsNnNZQndOOUU?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associé",
+    "SAS"
+   ],
+   "date": "2026-08-07T07:00+00:00",
+   "ajoute": "2026-12-29T11:53+00:00"
+  },
+  {
    "id": "d10515c06bd0717d",
    "cat": "DED",
    "titre": "La compensation des dettes connexes en procédure collective : régime juridique, conditions de fond et opposabilité",
@@ -3124,47 +3154,6 @@
    ],
    "date": "2026-07-03T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "696436e8e4ab548c",
-   "cat": "DED",
-   "titre": "Le sort de la caution dans les procédures collectives : les derniers arbitrages de la chambre commerciale (2023-2026)",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTVZRC1jUlFFM1NLOVpiSTRCeHVoc0Y0cUQtWlpsTTNuRWtyT0h0MlZVOEVFMm9yMWRVRVBKRU54cVlTTmVmMGtTaXhWLU92WVN3d20wbEtJTzZXM2NXQmRQOFRHUzM5Mmh2UGFXVlc1QTViYV9abjNoRnM4STl3SDA1dzhfUWQ0SUwyZkMwamE1WkpHSGFvZmN3bUc?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "procédures collectives"
-   ],
-   "date": "2026-07-02T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "10bc4f070d37a8b7",
-   "cat": "DS",
-   "titre": "28e régime européen de droit des sociétés : opportunités et enjeux pour les entreprises françaises",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDZnWXdxNU9NUzBsX2NBOGtuUlRSNUZrYVVCOXhfSDNxQVdzZ19sdlVjREdRRmdLUkI2bG5VTjBjN1NTWXlFTUFETWtqdndvUVpjcWJQWko4b2NxelVNaGQxZ2VJOVROQTh2RTU5djZQSXF4Y3JLdDNNRkJocWpMLW1ZTFNQQTFpUmxOeUZTRFkxTlhjM1lxakVxWFM1N3NDZ2Jtc0F6Ri1qcWFSdFM0cHdkUkpERmxhYnZidEMwczVwejl6?oc=5",
-   "resume": "",
-   "source": "Chambre de commerce et d'industrie",
-   "tags": [
-    "droit des sociétés"
-   ],
-   "date": "2026-07-02T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "ef37e1a6b9d35431",
-   "cat": "DS",
-   "titre": "La clause d’inaliénabilité dans les statuts de SAS et les pactes d’ associés",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXN2THoxbkRydXJEa3lZYzJKVHZ2UUtLeDhxT1pMcDNmYXh4M0M1YjZGcTBhaHEybDhKbF9KXzM0dlJxaGtibGFXQm5uLXN5X1dPcVVJLUxMSWZ1OXBYRGJadXBTUXZxVWU4Yy1TVG5pVG05UW0xWGdBTFQ4cU9jYXVZSkxNc0FQUW02dHRBcXRhNUlVM3J6aXRJVGxYT3c?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "associés",
-    "SAS",
-    "statuts"
-   ],
-   "date": "2026-07-02T07:00+00:00",
-   "ajoute": "2026-12-14T18:30+00:00"
   }
  ],
  "arrets": [],
