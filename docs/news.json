@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T17:51+00:00",
+ "maj": "2026-12-30T05:58+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,8 +10,8 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 95,
-   "nouveaux": 77
+   "lus": 96,
+   "nouveaux": 79
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -29,19 +29,19 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 2
+   "nouveaux": 3
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 34
+   "nouveaux": 35
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 50
+   "nouveaux": 48
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -57,6 +57,32 @@
   }
  ],
  "articles": [
+  {
+   "id": "e91c9a9cc3160c8b",
+   "cat": "DED",
+   "titre": "Période d’essai rompue après la liquidation judiciaire : réclamer l’indemnité de prévenance oubliée",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1A0bUtkM0p3Nm5lSWJYQjRncXJHZHVVWGh5dXczdjkwbEFRMXp0dmVhdXZKS1R4MEZ1ZG42TjlwNnBnYUFVbHhZeEhVV0gtWnE0cFBLWkRPbU1qNHhGZmo5Nm1aMnljdUhuUHlFU0gtRTZYV1NmRmxieWwyaUhvaFE1LVk4THBqemh0MDlDMU50Y2xoWHdTbXVCalRQbzQ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "liquidation judiciaire"
+   ],
+   "date": "2026-12-29T18:17+00:00",
+   "ajoute": "2026-12-30T05:58+00:00"
+  },
+  {
+   "id": "476cfea186ad27b6",
+   "cat": "DS",
+   "titre": "Dépôt de capital bloqué, société jamais immatriculée ou augmentation de capital jamais réalisée : récupérer votre argent",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHZGN08wR0duS2pkTmxmWjhCbzd3RWRlNmluX1NTb2tlRGNyTkJCVW8wei0zYVRwNXJ6NXZRd0FWTzRmT280cThNa3Iyb0wtYkZ6Vml1ZkE3VEZQZzl2T0VZV2c3ejB2LVZCRlJHTUR0VVU4MEhRVnRVYkFPSFJIeTRVUXlPN1pwZy1FVWxUaVREZUF3Y0RpWnlPMlFlOEhKZGZmMUh6cFBhSVBqcnZZdEJUUWxBVk02RXByZg?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "augmentation de capital"
+   ],
+   "date": "2026-12-29T10:59+00:00",
+   "ajoute": "2026-12-30T05:58+00:00"
+  },
   {
    "id": "40cae48b7138a522",
    "cat": "DS",
@@ -327,6 +353,20 @@
    ],
    "date": "2026-12-03T08:00+00:00",
    "ajoute": "2026-12-18T17:42+00:00"
+  },
+  {
+   "id": "ba859a0fd45ba293",
+   "cat": "DS",
+   "titre": "Abus de majorité : contester une décision d’assemblée quand les statuts prévoient l’arbitrage",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjVxTm90Ql9qRjRDM1Jxem1RMWFsaks0NFVOaHJmcEc2dFYzUzNta2tpU0lyOE9CVE5ISHZOYUdvNVhIc0N0dHdHUUtaTTMtVlJlS2FQb0piYTRpTllRME1XdHJhLV9kX1dreko4RDNER1VxTm4wR3ZBU2VONkcxZw?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "abus de majorité",
+    "statuts"
+   ],
+   "date": "2026-12-02T08:00+00:00",
+   "ajoute": "2026-12-30T05:58+00:00"
   },
   {
    "id": "7637ef995b18eab9",
@@ -2975,6 +3015,19 @@
    ],
    "date": "2026-07-24T07:00+00:00",
    "ajoute": "2026-12-21T06:04+00:00"
+  },
+  {
+   "id": "b86ea2e63285c716",
+   "cat": "DED",
+   "titre": "L'action en revendication dans les procédures collectives",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMzBMMFB5S2RoZ1RHTGw1UkpGSEhuRW9MSXplVWdLb1RoYmtfWXMtbEJaRFNCN2Z5STUxUXdSVlVERC02clhCcDB5by1DcExTUlB0ZHNjc2dkSmRmcjdVdldaZWN6eHYwWUpLOGVFTUx3N3pSd1dtR0FVYmRSVk4zdGNBS2xwUXpZYkF0U2VyTE5kZy1YSnlWZ1paS2NGY2c3VGJCa1NNdFBQVHN4Y3c?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "procédures collectives"
+   ],
+   "date": "2026-07-23T07:00+00:00",
+   "ajoute": "2026-12-30T05:58+00:00"
   },
   {
    "id": "5d95bf12a7a61163",
