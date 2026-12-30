@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T05:58+00:00",
+ "maj": "2026-12-30T11:48+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,8 +10,8 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 96,
-   "nouveaux": 79
+   "lus": 94,
+   "nouveaux": 77
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -29,13 +29,13 @@
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 3
+   "nouveaux": 4
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 35
+   "nouveaux": 33
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
@@ -1387,6 +1387,19 @@
    ],
    "date": "2026-10-30T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "b890a99085c121a3",
+   "cat": "DS",
+   "titre": "La clause d'inaliénabilité en droit des sociétés : validité, durée et sanctions (2026)",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmpBa0R5MVJJWXNGQnhsMEEwYTExaVdhUEVGQnZjaTYwTE9RQzlmQXV1Q3FnNFhzRS1CdDlpcVpPUkw1U2d0VGdqLWlnR0JtWk1jU3pCOWVMNXpCNVhTdG9mSTlXOTU2Tm50M190UllQZVlEUUVib19wZFFRcDJwTldYS1dCTVJZdThxWXVleVk?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-10-28T07:00+00:00",
+   "ajoute": "2026-12-30T11:48+00:00"
   },
   {
    "id": "b8ac27881afcfc64",
@@ -2858,6 +2871,19 @@
    "ajoute": "2026-12-29T11:53+00:00"
   },
   {
+   "id": "2d0e05b955144b62",
+   "cat": "DS",
+   "titre": "La réforme des sanctions pénales en droit des sociétés par la loi du 26 mai 2026 : entre dépénalisation apparente et exigences renforcées de conformité",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxON08ySGJ1Q2htck5aNlRydjFmUVZmajZyWHR5RF9rNkRKZzd6R1E1QU9HRXQ3Y01rUzhIS3VaOV9aSHE4QmZRWTJaU1M4TEprRzdWYURyazV1NzR0MnFJdUhObkVUTzBZMnZQOWxBb1pfaDhBdHBfano3ZGRZQTJURk1ZX1pfTE9VaFBJczdpbkNiYnBiYXNDWm41MWdxajk0RHJaU215MmVuVV9vNEMyWW1QTUd6SnEwd19jcmtzM1dSbjN5a2M1STAxTDdwQThGM2NSeWRocDZQRy0wVnNTUmE1UUg0bHlib2xfc0VldUNxN2E2Y1RkcmJQQld2bERiSjVQVnU4NGl1SFdObFItMEV2WQ?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-08-07T07:00+00:00",
+   "ajoute": "2026-12-30T11:48+00:00"
+  },
+  {
    "id": "d10515c06bd0717d",
    "cat": "DED",
    "titre": "La compensation des dettes connexes en procédure collective : régime juridique, conditions de fond et opposabilité",
@@ -3193,19 +3219,6 @@
     "SAS"
    ],
    "date": "2026-07-08T07:00+00:00",
-   "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "0b2c6fe94fc31389",
-   "cat": "DS",
-   "titre": "Gaillac. L’assemblée générale de l’ADDAH a reconduit le bureau",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVlYNU9CU1p0MDRrNUN3SEV3dTNxXzJnY2ExVHYxN3dQVnZTTGg1UjhmbHZjM29pVGdqbmVoNXlSTThOMVRBSVNDRUk2LUVnd2w1bWxnWENsVTFxNU5VZzNNVy1pb2lqUnNhbXVRU2hTV0ZDamVmaU9Fd1JDYWV4UUlaUzhoMDdkM1QxdzZKZm5FS19RM3ZfbFVHaDJpVHdROVE?oc=5",
-   "resume": "",
-   "source": "ladepeche.fr",
-   "tags": [
-    "assemblée générale"
-   ],
-   "date": "2026-07-03T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
   }
  ],
