@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-30T11:48+00:00",
+ "maj": "2026-12-30T17:50+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 38
+   "nouveaux": 37
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 94,
-   "nouveaux": 77
+   "lus": 95,
+   "nouveaux": 78
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -21,15 +21,14 @@
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": true,
-   "lus": 50,
-   "nouveaux": 15
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 4
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -2433,6 +2432,19 @@
    "ajoute": "2026-12-13T15:34+00:00"
   },
   {
+   "id": "cb45d50a17d55891",
+   "cat": "DS",
+   "titre": "Le directeur général délégué en droit des sociétés : nomination",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWkVPb3Z1QVBpSEdWbThyTi1yMXdRcUhlc21MaTVRN3VGb1JGc2t6WTFncnpNNGRrSXFjeldYc2xSd29vd0paY2g2UHNDR01SZWpjZTRKaTNWbGFSYnp1ME1xckVxM01CTUpLbW1fSU9yOWE4VXllWXN4RnA3MExtS0UzV2FZcmduNDZkckhmNEtvS3JmNVJMMng3Tk1DRXUtUEZiRDZYc2NDbnQtRDcyWnpxRUdLWmJyV1Q3M0ZkZlVsT0xmNi1iTkhfai1ESlFsd1o2djNPdmt3c2ZDZ3FsRGVjRl9nendIU3c?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "droit des sociétés"
+   ],
+   "date": "2026-08-30T07:00+00:00",
+   "ajoute": "2026-12-30T17:50+00:00"
+  },
+  {
    "id": "8b34bd7d6e7e3d76",
    "cat": "DS",
    "titre": "La démission intempestive du dirigeant en droit des sociétés",
@@ -2829,6 +2841,19 @@
    ],
    "date": "2026-08-09T07:00+00:00",
    "ajoute": "2026-12-14T12:52+00:00"
+  },
+  {
+   "id": "eb92bc13f270e389",
+   "cat": "DS",
+   "titre": "L'action en nullité pour abus de majorité",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjgtN29EeVdXNUd1dzg1Zk1ESmRpdF9WaWdSRk81R2d2dk5ncTJCMHBQWUNaTlFkSFJVWFlPc3NmNkl4T1hUQkpDQmJMd3ZvRE5jb1VlTE1CaUVlaFdKYWhZVHgxSHVzNERTY0lzdnM3bkhEYXh2MVNPSnNMQWg0N0ZmT2JWX19SeVN6eGJJWmlRMVBMdWhHZnRBLXhsTnVHQzBSNWloY2NkcTRoNFJVUnVTWjE?oc=5",
+   "resume": "",
+   "source": "Reda KOHEN",
+   "tags": [
+    "abus de majorité"
+   ],
+   "date": "2026-08-09T07:00+00:00",
+   "ajoute": "2026-12-30T17:50+00:00"
   },
   {
    "id": "a2fefd5395f5e9f4",
