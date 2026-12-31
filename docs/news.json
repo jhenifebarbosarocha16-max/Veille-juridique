@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-31T11:49+00:00",
+ "maj": "2026-12-31T17:51+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 38
+   "nouveaux": 37
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 94,
-   "nouveaux": 78
+   "lus": 92,
+   "nouveaux": 76
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
@@ -23,13 +23,13 @@
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 15
+   "nouveaux": 16
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 18
+   "nouveaux": 17
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -45,8 +45,9 @@
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 0
   },
   {
    "nom": "Village de la Justice",
