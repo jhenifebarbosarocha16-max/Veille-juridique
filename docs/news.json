@@ -1,46 +1,47 @@
 {
- "maj": "2026-12-30T17:50+00:00",
+ "maj": "2026-12-31T05:58+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 37
+   "nouveaux": 38
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 95,
-   "nouveaux": 78
+   "lus": 96,
+   "nouveaux": 79
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 55
+   "nouveaux": 56
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 15
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 17
+   "nouveaux": 2
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 33
+   "nouveaux": 36
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 48
+   "nouveaux": 49
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -2169,6 +2170,19 @@
    "ajoute": "2026-12-27T11:45+00:00"
   },
   {
+   "id": "1f4aa54def7e69aa",
+   "cat": "DED",
+   "titre": "Chronique de droit des entreprises en difficulté : été 2026",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWFqN0dfbjBNc2VYTF9VX1VFMmlRUWhHQkFGOHRvU0NWWm90alRuZ1pTVGJ0ckgyV3FmOGM1cS1aTHlYRGRhQ3BwUGVrbXVFZHlLZ3FsZFR5MFQ4amJocTZyekt6Wk90dy1pbG5uQ2VXUzVuazFfS2VCalBmUmdfS1RaREVYeG9CM2syaEJ5YkVoMFZCajNYb3lzdw?oc=5",
+   "resume": "",
+   "source": "Dalloz Actualité",
+   "tags": [
+    "entreprises en difficulté"
+   ],
+   "date": "2026-09-16T07:00+00:00",
+   "ajoute": "2026-12-31T05:58+00:00"
+  },
+  {
    "id": "9a28943b3d17ce82",
    "cat": "DS",
    "titre": "On ne m'a pas convoqué à l'assemblée générale : comment faire annuler les décisions en SARL et SAS (2026)",
@@ -2920,6 +2934,21 @@
    ],
    "date": "2026-08-06T07:00+00:00",
    "ajoute": "2026-12-26T11:40+00:00"
+  },
+  {
+   "id": "ae8560ded9ad5d67",
+   "cat": "DS",
+   "titre": "Le droit d'information des associés sur la gestion sociale en SAS et SARL : étendue et sanctions",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnRkdlhYXzdmM0c5SU1IdVZJbEJlVUZBRnJKMllJX2RDRmxtVDRtQ29ZblNmUmE3REVXeE9mWkZxQUM5UHhPbmRvU0VmUEMxQWdoREpDVW1YZG1idTZFaHI2NTQzbDhUNHNJX0NmZ2VWNTdMZ0kxN25hcjRVSU1yUExBRi1Eb0NvcEVXOEpqVHBhYkRMZ1pDWnNBRQ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associés",
+    "SARL",
+    "SAS"
+   ],
+   "date": "2026-08-05T07:00+00:00",
+   "ajoute": "2026-12-31T05:58+00:00"
   },
   {
    "id": "2284d03dee8b6618",
