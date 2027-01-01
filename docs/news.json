@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T11:48+00:00",
+ "maj": "2027-01-01T17:41+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -23,25 +23,25 @@
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 15
+   "nouveaux": 14
   },
   {
    "nom": "Google Actu – Droit des sociétés",
    "ok": true,
    "lus": 100,
-   "nouveaux": 3
+   "nouveaux": 18
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
    "ok": true,
    "lus": 76,
-   "nouveaux": 36
+   "nouveaux": 35
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 50
+   "nouveaux": 49
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -57,6 +57,20 @@
   }
  ],
  "articles": [
+  {
+   "id": "ab3fda124e94a1fa",
+   "cat": "DS",
+   "titre": "Clause de liquidité du pacte d'associés non respectée, startup toujours pas vendue : obtenir le rachat de vos actions ou une indemnité",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeENraGtGVGdlRnRLNU1jUy1uTkpJbEZnUUNMZGVRQ3pTY191a25DcEZPMlEyRVJRcDFsV3FKblpYT2piQ1ZhOXhIQ0dyZmNrR2RMQVRKSkpDZUJ4TEhuQlpDZWxWNkxhMTU0Si1DQjhURVMybDRHWXV1aU5Xb0JvWkdPa29lLW1KU1RjVEVYdFQyWWpmbWt0QUFlT2xSV3ZscUpFdXNDd1RiaVdQSVZiVG15X1AxdGlBLTRuTXB1OVI3TXoz?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "associés",
+    "pacte d'associés"
+   ],
+   "date": "2027-01-01T06:41+00:00",
+   "ajoute": "2027-01-01T17:41+00:00"
+  },
   {
    "id": "d5e4d462efe04dcf",
    "cat": "DS",
