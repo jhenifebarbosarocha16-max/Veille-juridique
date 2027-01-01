@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T06:01+00:00",
+ "maj": "2027-01-01T11:48+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
@@ -10,24 +10,26 @@
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 91,
-   "nouveaux": 75
+   "lus": 93,
+   "nouveaux": 76
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 57
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
    "ok": true,
    "lus": 50,
-   "nouveaux": 16
+   "nouveaux": 15
   },
   {
    "nom": "Google Actu – Droit des sociétés",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 3
   },
   {
    "nom": "Google Actu – Gouvernance & associés",
@@ -37,8 +39,9 @@
   },
   {
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
-   "ok": false,
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 50
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -54,6 +57,19 @@
   }
  ],
  "articles": [
+  {
+   "id": "d5e4d462efe04dcf",
+   "cat": "DS",
+   "titre": "Clause de non-dilution non respectée en SAS : comment faire appliquer votre pacte après la levée de fonds",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYjVqNjRDb1Z3TVhlLWk3M2FYYWU4NUsteGFhcDd0NWVxeUV2djdfNkVaclhINndPOXJyTTNJYWl2T2xDLXB3NWpDUzNORTFOTF9aS3k2a1Q3NWxlZWZwSWJrNE9uSFRzUTBSQnZiSjV4Vm8xbi04bzk4ajFncGR5QzcyU012UjM2UkdsbTZfYUQ?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "SAS"
+   ],
+   "date": "2027-01-01T00:17+00:00",
+   "ajoute": "2027-01-01T11:48+00:00"
+  },
   {
    "id": "e91c9a9cc3160c8b",
    "cat": "DED",
@@ -3271,19 +3287,6 @@
    ],
    "date": "2026-07-08T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
-  },
-  {
-   "id": "9eeddad1b80248b8",
-   "cat": "DS",
-   "titre": "La loi du 26 mai 2026 de simplification de la vie économique et les sanctions en droit des sociétés : une dépénalisation en trompe-l’œil",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0k0VnRrNlREUWI4bEdzcmMtcUs2RGYxQkZGeEFzUTBXUl9mU0xKanl2dnktNG9SYlMwenhCT0RvdWpuZlpSYUQ1YTNSS0JrRUotMTlIV0pPOTkwWDRwa0VrMTA0SllJa05RWkhWUTdkTjRrelFSaG56dVpyaWI0aWVhSlFCMGMt?oc=5",
-   "resume": "",
-   "source": "Reda KOHEN",
-   "tags": [
-    "droit des sociétés"
-   ],
-   "date": "2026-07-05T07:00+00:00",
-   "ajoute": "2026-12-31T11:49+00:00"
   }
  ],
  "arrets": [],
