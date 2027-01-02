@@ -1,23 +1,23 @@
 {
- "maj": "2027-01-01T17:41+00:00",
+ "maj": "2027-01-02T05:48+00:00",
  "flux": [
   {
    "nom": "Google Actu – Entreprises en difficulté",
    "ok": true,
    "lus": 100,
-   "nouveaux": 35
+   "nouveaux": 36
   },
   {
    "nom": "Google Actu – Procédures collectives",
    "ok": true,
-   "lus": 93,
-   "nouveaux": 76
+   "lus": 94,
+   "nouveaux": 78
   },
   {
    "nom": "Google Actu – Sauvegarde / redressement (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 57
+   "nouveaux": 58
   },
   {
    "nom": "Google Actu – Réforme Livre VI",
@@ -41,7 +41,7 @@
    "nom": "Google Actu – SAS / SARL (jurisprudence)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 49
+   "nouveaux": 48
   },
   {
    "nom": "Google Actu – Dalloz Actualité",
@@ -57,6 +57,19 @@
   }
  ],
  "articles": [
+  {
+   "id": "22cdafbc81b61437",
+   "cat": "DS",
+   "titre": "Fondateur de startup révoqué pendant un arrêt maladie (président, directeur général de SAS) : contester, garder vos actions et être indemnisé",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLW9SNnduRnYxcVN2cjNZbUM2amV5QmtMU2hIaXU5aDhyUGNJUWlPRFBwN0IzWFUtSFhOYkI0eC1QRFhOZXdaTEdkZklNN0hIbUVqU0JnVVpJaFdJNU1RaTJOVUwtdHhUTUh6bFh3OTJyejR0dVdpSFdsZ0JsU1JpVXIxb1ViV2VqNUdtcmZUMjgtYUdkOGh2NUJCVFR4X0x5YURickhRdlVGWXJ5U19QUWViRVpqVEg1cHZZMGtmVzhpSFdTMWJleVptcFFLejN4X1NZaDVEMA?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "SAS"
+   ],
+   "date": "2027-01-01T15:30+00:00",
+   "ajoute": "2027-01-02T05:48+00:00"
+  },
   {
    "id": "ab3fda124e94a1fa",
    "cat": "DS",
@@ -1645,6 +1658,20 @@
    ],
    "date": "2026-10-08T07:00+00:00",
    "ajoute": "2026-12-13T15:34+00:00"
+  },
+  {
+   "id": "a47dd6007728bf05",
+   "cat": "DS",
+   "titre": "L’abus de majorité dans les SAS : identification, preuve et sanctions jurisprudentielles",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHBib1NCMUQ3RmdBQ1pCRUczRkZnVFBwVzJVZTM3YmNNd0ZQd0xGYUw4SHJqSDNvcmdWV2Fpc0RPTkhsYnRDTGFXR0dDSndaX0ZiVUJaWjhaZmJlNFBPVVBGTkFQWXhjNld2SDU3Z2hJejNXT2d0aUpLRlNFenp0NXVHNng3bzR3YlBVVWYwTjdIYlE?oc=5",
+   "resume": "",
+   "source": "Hassan KOHEN",
+   "tags": [
+    "abus de majorité",
+    "SAS"
+   ],
+   "date": "2026-10-08T07:00+00:00",
+   "ajoute": "2027-01-02T05:48+00:00"
   },
   {
    "id": "f17448b4b7fac87c",
